@@ -16,8 +16,6 @@ EXAMPLE_QUESTIONS = [
     "Show customer-wise spending with their number of orders",
 ]
 
-st.caption("Ask a question about your data in plain English. The AI reads your schema, writes a safe read-only "
-           "SQL query, runs it and explains the result. Follow-up questions keep the conversation context.")
 
 chat: list[dict] = st.session_state.chat
 

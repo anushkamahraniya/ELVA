@@ -37,8 +37,6 @@ pages = {
 
 page = st.navigation(pages, position="sidebar")
 
-with st.sidebar:
-    st.caption("**QueryMind** · AI data analyst  \nAsk questions in plain English, get SQL, tables and charts.")
 
 st.title(page.title)
 page.run()

@@ -6,8 +6,6 @@ from utils.helpers import format_duration, truncate
 
 db = get_db()
 
-st.caption("Every question and SQL query is recorded with its status and execution time. Select a row to "
-           "inspect it, re-run it in the SQL editor or ask it again.")
 
 with st.container(horizontal=True, vertical_alignment="bottom"):
     search = st.text_input("Search", placeholder="Search questions and SQL", icon=":material/search:")

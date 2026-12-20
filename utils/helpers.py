@@ -54,8 +54,9 @@ def dataframe_to_excel_bytes(df: pd.DataFrame, sheet_name: str = "results") -> b
     return buffer.getvalue()
 
 
-def truncate(text: str | None, length: int = 80) -> str:
-    if not text:
+def truncate(text: object, length: int = 80) -> str:
+    # Values from DataFrames can be NaN/None for missing questions or SQL.
+    if not isinstance(text, str) or not text:
         return ""
     text = " ".join(text.split())
     return text if len(text) <= length else text[: length - 1] + "…"

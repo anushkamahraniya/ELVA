@@ -9,8 +9,6 @@ from ui.components import get_db, get_settings, refresh_data_caches, set_setting
 settings = get_settings()
 db = get_db()
 
-st.caption("Connection status, AI behaviour and query limits. Credentials come from environment variables or "
-           "Streamlit secrets and are never shown in full. Changes below apply to your current session.")
 
 connection_col, ai_col = st.columns(2)
 

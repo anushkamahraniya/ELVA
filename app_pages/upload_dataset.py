@@ -23,8 +23,6 @@ from utils.validators import sanitize_identifier
 db = get_db()
 settings = get_settings()
 
-st.caption("Upload CSV or Excel files. Columns and data types are detected automatically; review them, "
-           "then create a PostgreSQL table. Related tables are linked automatically for multi-table questions.")
 
 files = st.file_uploader(
     "Upload datasets", type=["csv", "xlsx", "xls"], accept_multiple_files=True,
