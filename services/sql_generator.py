@@ -1,16 +1,4 @@
-"""The Text-to-SQL engine.
-
-Pipeline for a natural-language question::
-
-    schema snapshot  ->  relevant tables (+ join neighbours)  ->  prompt
-        ->  LLM (structured JSON)  ->  SQL validator  ->  read-only execution
-        ->  on validation / execution error: feed the error back to the LLM
-            and retry (self-correction, up to ``max_repair_attempts``)
-        ->  query history
-
-The same :class:`QueryRunner` is used by the SQL editor, so hand-written SQL
-gets exactly the same validation, limits and history tracking.
-"""
+"""The Text-to-SQL engine."""
 
 from __future__ import annotations
 
@@ -83,8 +71,9 @@ Rules:
 - If several tables have a column with the same name (e.g. region), use the one belonging to the entity the
   question is about (sales/revenue by region -> the customer's region) and state the choice in assumptions.
 - Use clear column aliases in snake_case for computed values (e.g. total_revenue, order_month).
-- Revenue / sales amounts are usually quantity * unit price (minus discounts when such a column exists),
-  unless an explicit amount column exists.
+- Revenue / sales amounts are usually quantity * unit price, unless an explicit amount column exists. Apply a
+  discount column if present: when its values are between 0 and 1 it is a rate, so use
+  quantity * unit_price * (1 - discount); otherwise it is an amount to subtract.
 - For trends over time use date_trunc('month', <date column>) (or week/day/year) and ORDER BY the period.
 - For "top N" questions ORDER BY the measure DESC and LIMIT N. Otherwise do not add a LIMIT.
 - Round averages and money to 2 decimals with ROUND(<expr>::numeric, 2).
@@ -201,7 +190,6 @@ class TextToSQLEngine:
         self.share_sample_values = settings.share_sample_values if share_sample_values is None else share_sample_values
         self.max_repair_attempts = settings.max_repair_attempts if max_repair_attempts is None else max_repair_attempts
 
-    # ------------------------------------------------------------------ prompts
     @staticmethod
     def _history_block(history: list[dict[str, str]] | None) -> str:
         if not history:
@@ -216,12 +204,12 @@ class TextToSQLEngine:
         prompt = f"SCHEMA:\n{schema_text}\n\n{self._history_block(history)}QUESTION: {question}\n"
         if previous_sql is not None:
             prompt += (
-                "\nYour previous SQL failed. Fix it and return a corrected query.\n"
+                "\nYour previous SQL failed. Fix it and return a corrected query. "
+                "The explanation must describe the corrected query, not the error.\n"
                 f"PREVIOUS SQL:\n{previous_sql}\n\nERROR:\n{previous_error}\n"
             )
         return prompt
 
-    # --------------------------------------------------------------------- ask
     def ask(self, question: str, history: list[dict[str, str]] | None = None) -> AskResult:
         question = (question or "").strip()
         result = AskResult(question=question, status="error")
@@ -296,7 +284,6 @@ class TextToSQLEngine:
         )
         return result
 
-    # ----------------------------------------------------------------- explain
     def explain(self, sql: str, question: str | None = None) -> dict[str, Any]:
         """Detailed plain-English explanation of a query (tables, joins, aggregation, interpretation)."""
         snapshot = self.schema_service.get_snapshot(include_samples=False, include_counts=False)

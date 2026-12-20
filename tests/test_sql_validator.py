@@ -17,7 +17,6 @@ def validator():
     return SQLValidator(SCHEMA, data_schema="user_data", max_rows=100)
 
 
-# ---------------------------------------------------------------- accepted
 @pytest.mark.parametrize(
     "sql",
     [
@@ -49,7 +48,6 @@ def test_reports_referenced_tables(validator):
     assert result.tables == ["customers", "orders"]
 
 
-# ---------------------------------------------------------------- rejected
 @pytest.mark.parametrize(
     ("sql", "message"),
     [
@@ -92,7 +90,6 @@ def test_suggests_close_table_name(validator):
     assert "Did you mean 'customers'" in result.error_message
 
 
-# ------------------------------------------------------------- row limit
 def test_appends_limit_when_missing(validator):
     result = validator.validate("SELECT * FROM customers -- trailing comment")
     assert result.is_valid

@@ -1,16 +1,4 @@
-"""Start a local PostgreSQL server without installing PostgreSQL system-wide.
-
-Uses the ``pgserver`` package (pip install -r requirements-dev.txt), which ships
-real PostgreSQL binaries. Data is kept in ``.pgdata/`` next to the project.
-Prints a DATABASE_URL to put in your .env. The server keeps running in the
-background until you stop it (``--stop``) or reboot.
-
-    python scripts/local_postgres.py
-    python scripts/local_postgres.py --stop
-
-Alternatives: ``docker compose up -d`` (see docker-compose.yml) or a free hosted
-database such as Neon or Supabase.
-"""
+"""Start a local PostgreSQL server without installing PostgreSQL system-wide."""
 
 from __future__ import annotations
 

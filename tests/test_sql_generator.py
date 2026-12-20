@@ -132,7 +132,7 @@ class _FakeCompletions:
     def __init__(self):
         self.formats = []
 
-    def create(self, model, messages, response_format):
+    def create(self, model, messages, response_format, **_):
         import httpx2 as httpx
         import openai
         from types import SimpleNamespace

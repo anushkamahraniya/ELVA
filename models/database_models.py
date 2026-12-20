@@ -1,10 +1,4 @@
-"""Application metadata tables.
-
-Business datasets live in the ``DATA_SCHEMA`` schema; everything the app needs
-to run (dataset registry, column metadata, detected relationships and query
-history) lives in ``META_SCHEMA``. Keeping them apart means the read-only role
-used for AI queries can be granted the data schema only.
-"""
+"""Application metadata tables."""
 
 from __future__ import annotations
 

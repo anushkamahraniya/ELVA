@@ -1,14 +1,4 @@
-"""Turning uploaded files (and manually defined tables) into PostgreSQL tables.
-
-Steps for a file upload:
-
-1. ``read_file``          CSV (encoding + delimiter detection) or Excel -> DataFrame
-2. ``clean_dataframe``    sanitise / de-duplicate / fill missing column names,
-                          drop fully empty rows and columns, optional de-duplication
-3. ``infer_column_specs`` detect PostgreSQL types (INTEGER, NUMERIC, DATE, ...)
-4. ``create_table``       build the table with SQLAlchemy (quoted identifiers,
-                          optional primary key) and bulk-insert typed values
-"""
+"""Turning uploaded files (and manually defined tables) into PostgreSQL tables."""
 
 from __future__ import annotations
 
@@ -88,7 +78,6 @@ class CreateTableResult:
     coercion_warnings: list[str]
 
 
-# ------------------------------------------------------------------ reading
 def list_excel_sheets(content: bytes, filename: str) -> list[str]:
     extension = validate_upload_filename(filename)
     if extension == ".csv":
@@ -151,7 +140,6 @@ def _read_csv(content: bytes) -> pd.DataFrame:
     return df
 
 
-# ----------------------------------------------------------------- cleaning
 def clean_column_names(columns: list[Any]) -> tuple[list[str], dict[str, str]]:
     """Return safe unique names and a mapping new_name -> original header."""
     cleaned: list[str] = []
@@ -196,7 +184,6 @@ def clean_dataframe(df: pd.DataFrame, drop_duplicate_rows: bool = False) -> tupl
     return df.reset_index(drop=True), originals, stats
 
 
-# ---------------------------------------------------------- type inference
 def _as_text_series(series: pd.Series) -> pd.Series:
     return series.dropna().map(lambda v: v if isinstance(v, str) else str(v))
 
@@ -270,7 +257,6 @@ def suggest_primary_key(df: pd.DataFrame, specs: list[ColumnSpec], table_name: s
     return None
 
 
-# ---------------------------------------------------------------- coercion
 def _coerce_value(value: Any, sql_type: str) -> Any:
     if value is None or (isinstance(value, float) and math.isnan(value)) or value is pd.NaT:
         return None
@@ -335,7 +321,6 @@ def coerce_dataframe(df: pd.DataFrame, specs: list[ColumnSpec]) -> tuple[list[di
     return records, warnings_list
 
 
-# ---------------------------------------------------------------- creation
 def create_table(
     db: DatabaseService,
     table_name: str,

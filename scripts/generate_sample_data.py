@@ -1,13 +1,4 @@
-"""Generate the demo business datasets as CSV files in ``sample_data/``.
-
-Six related tables (a small retail company) so multi-table questions can be
-demonstrated: customers, products, orders, order_items, employees, departments.
-Output is deterministic (fixed random seed). The CSVs are then loaded through
-the normal upload pipeline (``scripts/load_sample_data.py`` or Settings page),
-exactly like a user upload.
-
-    python scripts/generate_sample_data.py
-"""
+"""Generate the demo business datasets as CSV files in ``sample_data/``."""
 
 from __future__ import annotations
 

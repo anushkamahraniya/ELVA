@@ -1,9 +1,4 @@
-"""Application configuration.
-
-Values are read from environment variables (optionally loaded from a local
-``.env`` file) and, when running on Streamlit Community Cloud, from
-``st.secrets``. Nothing sensitive is hard-coded here.
-"""
+"""Application configuration."""
 
 from __future__ import annotations
 
@@ -43,11 +38,7 @@ def _secret(name: str, default: str | None = None) -> str | None:
 
 
 def normalize_database_url(url: str) -> tuple[str, dict[str, Any]]:
-    """Convert a PostgreSQL URL into an SQLAlchemy pg8000 URL plus connect args.
-
-    Accepts ``postgres://``, ``postgresql://`` and ``postgresql+<driver>://``
-    URLs. ``sslmode=require`` (and stricter) is translated into an SSL context.
-    """
+    """Convert a PostgreSQL URL into an SQLAlchemy pg8000 URL plus connect args."""
     parsed = make_url(url)
     if not parsed.drivername.startswith(("postgresql", "postgres")):
         raise ValueError("Only PostgreSQL connection strings are supported.")

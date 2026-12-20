@@ -1,7 +1,4 @@
-"""AI-Powered Text-to-SQL Analytics Platform - Streamlit entry point.
-
-    streamlit run app.py
-"""
+"""AI-Powered Text-to-SQL Analytics Platform - Streamlit entry point."""
 
 import streamlit as st
 
@@ -17,21 +14,19 @@ if "settings_overrides" not in st.session_state:
     st.session_state.settings_overrides = {}
 
 pages = {
-    "": [
-        st.Page("app_pages/dashboard.py", title="Dashboard", icon=":material/space_dashboard:", default=True),
+    "Analyze": [
+        st.Page("app_pages/ask_ai.py", title="Ask AI", icon=":material/auto_awesome:", default=True),
+        st.Page("app_pages/sql_editor.py", title="SQL editor", icon=":material/code:"),
+        st.Page("app_pages/query_history.py", title="Query history", icon=":material/history:"),
     ],
     "Data": [
         st.Page("app_pages/upload_dataset.py", title="Upload dataset", icon=":material/upload_file:"),
         st.Page("app_pages/create_table.py", title="Create table", icon=":material/table_edit:"),
         st.Page("app_pages/database_explorer.py", title="Database explorer", icon=":material/database:"),
     ],
-    "Analyze": [
-        st.Page("app_pages/ask_ai.py", title="Ask AI", icon=":material/auto_awesome:"),
-        st.Page("app_pages/sql_editor.py", title="SQL editor", icon=":material/code:"),
-        st.Page("app_pages/query_history.py", title="Query history", icon=":material/history:"),
-    ],
     "System": [
         st.Page("app_pages/settings.py", title="Settings", icon=":material/settings:"),
+        st.Page("app_pages/dashboard.py", title="Dashboard", icon=":material/space_dashboard:"),
     ],
 }
 

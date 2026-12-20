@@ -85,7 +85,6 @@ def render_assistant(message: dict, index: int) -> None:
         st.error(ask.error, icon=":material/error:")
 
 
-# ------------------------------------------------------------------ layout
 with st.container(horizontal=True, horizontal_alignment="right"):
     if chat and st.button("New conversation", icon=":material/restart_alt:"):
         st.session_state.chat = []

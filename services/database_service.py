@@ -1,15 +1,4 @@
-"""PostgreSQL access layer.
-
-Two engines are used:
-
-* the **admin engine** (``DATABASE_URL``) creates tables, inserts uploaded
-  data and stores application metadata;
-* the **read-only engine** (``READONLY_DATABASE_URL``) runs every user/AI query.
-  It should log in as a role that only has ``SELECT`` on the data schema (see
-  ``scripts/init_db.py``). If it is not configured the admin engine is used,
-  but queries still run inside ``READ ONLY`` transactions with a statement
-  timeout, and the SQL validator still applies.
-"""
+"""PostgreSQL access layer."""
 
 from __future__ import annotations
 
@@ -133,7 +122,6 @@ class DatabaseService:
         self.data_schema = settings.data_schema
         self.meta_schema = settings.meta_schema
 
-    # ------------------------------------------------------------------ setup
     def quote(self, identifier: str) -> str:
         return self.engine.dialect.identifier_preparer.quote(identifier)
 
@@ -171,7 +159,6 @@ class DatabaseService:
             message, _ = describe_db_error(error)
             raise DatabaseConnectionError(f"Could not initialise the database: {message}") from error
 
-    # -------------------------------------------------------- query execution
     def execute_read_only(self, sql: str, max_rows: int, timeout_seconds: int) -> QueryResult:
         """Run a validated SELECT in a read-only transaction with a timeout and a row cap."""
         timeout_ms = int(timeout_seconds * 1000)
@@ -206,7 +193,6 @@ class DatabaseService:
         df = _coerce_decimal_columns(df)
         return QueryResult(df, len(df), truncated, elapsed["ms"], columns)
 
-    # ------------------------------------------------------ schema inspection
     def list_tables(self, with_counts: bool = True) -> list[TableInfo]:
         sql = text(
             """
@@ -325,7 +311,6 @@ class DatabaseService:
                 )
             )
 
-    # --------------------------------------------------------------- metadata
     def register_dataset(
         self,
         table_name: str,
@@ -391,7 +376,6 @@ class DatabaseService:
             result = conn.execute(stmt)
             return pd.DataFrame(result.mappings().all(), columns=list(result.keys()))
 
-    # ---------------------------------------------------------- relationships
     def save_relationships(self, relationships: Iterable[dict[str, Any]], source: str, replace_source: bool = False) -> int:
         rows = [dict(r, source=source) for r in relationships]
         with self.engine.begin() as conn:
@@ -432,7 +416,6 @@ class DatabaseService:
         with self.engine.begin() as conn:
             conn.execute(delete(table_relationships).where(table_relationships.c.id == relationship_id))
 
-    # ---------------------------------------------------------- query history
     def record_query(
         self,
         *,

@@ -19,7 +19,6 @@ OVERRIDABLE_SETTINGS = ("openai_model", "max_result_rows", "query_timeout_second
                         "max_repair_attempts")
 
 
-# ---------------------------------------------------------------- settings
 def get_settings() -> Settings:
     """Settings from env/secrets with this session's overrides from the Settings page."""
     settings = load_settings()
@@ -31,7 +30,6 @@ def set_setting_override(name: str, value: Any) -> None:
     st.session_state.setdefault("settings_overrides", {})[name] = value
 
 
-# ---------------------------------------------------------------- services
 @st.cache_resource(show_spinner=False)
 def _database(database_url: str, readonly_url: str | None, data_schema: str, meta_schema: str,
               _settings: Settings) -> DatabaseService:
@@ -89,7 +87,6 @@ def refresh_data_caches() -> None:
     st.cache_data.clear()
 
 
-# --------------------------------------------------------------- rendering
 def render_sql(sql: str) -> None:
     st.code(sql, language="sql", wrap_lines=True)
 

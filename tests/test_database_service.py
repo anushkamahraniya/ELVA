@@ -14,7 +14,6 @@ from services.database_service import (
 from services.schema_service import SchemaService
 
 
-# ----------------------------------------------------------------- config
 def test_normalize_database_url_translates_ssl_and_driver():
     url, connect_args = normalize_database_url(
         "postgres://user:p%40ss@db.example.com:5432/app?sslmode=require&channel_binding=require"
@@ -46,7 +45,6 @@ def test_unreachable_database_reports_failure(settings):
     assert not ok and "Could not connect" in message
 
 
-# --------------------------------------------------------------- execution
 def test_connection_and_initialize(db):
     ok, message = db.test_connection()
     assert ok and message.startswith("PostgreSQL")
@@ -90,7 +88,6 @@ def test_sql_errors_are_reported(sample_db):
         sample_db.execute_read_only("SELECT nope FROM customers", 10, 10)
 
 
-# ------------------------------------------------------- schema + metadata
 def test_schema_inspection(sample_db):
     tables = {t.name: t for t in sample_db.list_tables()}
     assert set(tables) == {"customers", "orders", "order_items", "products", "employees", "departments"}

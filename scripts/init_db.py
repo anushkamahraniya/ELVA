@@ -1,17 +1,4 @@
-"""Initialise the PostgreSQL database for the platform.
-
-* creates the data schema (uploaded tables) and the metadata schema
-* creates the metadata tables (datasets, columns, relationships, query history)
-* optionally creates a **read-only role** for query execution and prints the
-  READONLY_DATABASE_URL to put in your .env
-* optionally loads the demo datasets
-
-    python scripts/init_db.py                       # schemas + metadata tables
-    python scripts/init_db.py --readonly-user t2s_reader --readonly-password '...'
-    python scripts/init_db.py --load-sample-data
-
-Run it with an admin/owner connection in DATABASE_URL.
-"""
+"""Initialise the PostgreSQL database for the platform."""
 
 from __future__ import annotations
 

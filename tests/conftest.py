@@ -1,13 +1,4 @@
-"""Shared pytest fixtures.
-
-Database tests run against a **real PostgreSQL** server:
-
-* ``TEST_DATABASE_URL`` if set (e.g. a Docker container in CI), otherwise
-* a throw-away server started with ``pgserver`` (pip install -r requirements-dev.txt).
-
-Tests use their own schemas (``test_user_data`` / ``test_app_meta``) which are
-dropped before and after the session, so an existing app database is never touched.
-"""
+"""Shared pytest fixtures."""
 
 from __future__ import annotations
 

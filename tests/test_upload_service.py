@@ -22,7 +22,6 @@ from services.upload_service import (
 from utils.validators import ValidationError, deduplicate_names, sanitize_identifier
 
 
-# ------------------------------------------------------------------ reading
 def test_reads_csv_with_semicolon_delimiter_and_bom():
     content = "\ufeffid;name;amount\n1;Alice;10.5\n2;Bob;20\n".encode("utf-8")
     df = read_file(content, "data.csv")
@@ -72,7 +71,6 @@ def test_rejects_corrupt_excel():
         read_file(b"this is not a workbook", "broken.xlsx")
 
 
-# ----------------------------------------------------------------- cleaning
 def test_cleans_duplicate_missing_and_unsafe_column_names():
     raw = pd.DataFrame([[1, 2, 3, 4, 5]], columns=["Order ID", "order id", "", "Unnamed: 3", "Total ($)"])
     df, originals, _ = clean_dataframe(raw)
@@ -100,7 +98,6 @@ def test_deduplicate_names():
     assert deduplicate_names(["a", "a", "a", "b"]) == ["a", "a_2", "a_3", "b"]
 
 
-# ----------------------------------------------------------- type inference
 @pytest.mark.parametrize(
     ("values", "expected"),
     [
@@ -130,7 +127,6 @@ def test_suggest_primary_key_and_table_name():
     assert suggest_table_name("Sales Report 2024.xlsx") == "sales_report_2024"
 
 
-# ----------------------------------------------------------- table creation
 CSV = b"""Order ID,Customer,Order Date,Amount,Paid,Notes
 1,Alice,2024-01-05,10.50,yes,
 2,Bob,2024-02-10,20,no,first order

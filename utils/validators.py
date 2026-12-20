@@ -34,11 +34,7 @@ def is_valid_identifier(name: str) -> bool:
 
 
 def sanitize_identifier(raw: str, fallback: str = "column") -> str:
-    """Turn arbitrary text (a CSV header, a file name) into a safe snake_case identifier.
-
-    The result only contains ``[a-z0-9_]``, never starts with a digit, is at
-    most 63 characters long and is not a reserved word.
-    """
+    """Turn arbitrary text (a CSV header, a file name) into a safe snake_case identifier."""
     text = unicodedata.normalize("NFKD", str(raw or "")).encode("ascii", "ignore").decode("ascii")
     text = re.sub(r"([a-z0-9])([A-Z])", r"\1_\2", text)  # camelCase -> camel_Case
     text = re.sub(r"[^0-9a-zA-Z]+", "_", text).strip("_").lower()

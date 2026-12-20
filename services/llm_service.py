@@ -1,11 +1,4 @@
-"""Thin wrapper around the OpenAI API.
-
-All model calls go through :class:`OpenAILLM.complete_json`, which uses
-Structured Outputs (``response_format`` with a strict JSON schema) so replies
-are always parseable. Any object with the same method signature can be used
-instead (the tests use a scripted fake), which keeps the SQL engine
-independent from the provider.
-"""
+"""Thin wrapper around the OpenAI API."""
 
 from __future__ import annotations
 
@@ -31,8 +24,7 @@ class LLMClient(Protocol):
 
 
 class OpenAILLM:
-    """OpenAI client. Also works with OpenAI-compatible providers (Groq, Google Gemini, Ollama ...)
-    by setting ``base_url``; providers/models without strict JSON-schema support fall back to JSON mode."""
+    """OpenAI client. Also works with OpenAI-compatible providers (Groq, Google Gemini, Ollama ...) by setting ``base_url``; providers/models without strict JSON-schema support fall back to JSON mode."""
 
     def __init__(self, api_key: str | None, model: str, timeout_seconds: float = 60.0, base_url: str | None = None):
         if not api_key:
@@ -59,6 +51,7 @@ class OpenAILLM:
             model=self.model,
             messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
             response_format=response_format,
+            max_tokens=2000,  # stops runaway generations (local models can loop on whitespace)
         )
 
     def complete_json(self, system: str, user: str, schema_name: str, schema: dict[str, Any]) -> dict[str, Any]:

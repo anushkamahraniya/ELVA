@@ -1,10 +1,4 @@
-"""End-to-end workflow: upload related CSVs -> detect relationships -> ask -> join -> history.
-
-The LLM is replaced by a deterministic stand-in that writes the SQL a model
-would, using only the schema it is shown; everything else (upload pipeline,
-PostgreSQL, validation, execution, history) is the real implementation.
-An optional live test calls the real OpenAI API when RUN_LIVE_LLM_TESTS=1.
-"""
+"""End-to-end workflow: upload related CSVs -> detect relationships -> ask -> join -> history."""
 
 import os
 import re

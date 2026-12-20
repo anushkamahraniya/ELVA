@@ -1,21 +1,4 @@
-"""Static validation of SQL before it reaches the database.
-
-Defence in depth for the AI / editor query path:
-
-1. The query is parsed with sqlglot (PostgreSQL dialect). Unparseable SQL is rejected.
-2. Exactly one statement is allowed, and it must be a SELECT / WITH ... SELECT /
-   set operation. Any write, DDL, COPY, SET, GRANT etc. node anywhere in the
-   tree is rejected, as are ``SELECT ... INTO`` and ``FOR UPDATE`` locks.
-3. Dangerous server functions (``pg_sleep``, ``pg_read_file``, ``dblink`` ...)
-   are blocked.
-4. Every referenced table must exist in the data schema (system catalogs and
-   other schemas are rejected), and qualified column references are checked
-   against the real columns.
-5. A row limit is enforced on the outermost query.
-
-The database layer adds the remaining guarantees: a read-only role, READ ONLY
-transactions and a statement timeout.
-"""
+"""Static validation of SQL before it reaches the database."""
 
 from __future__ import annotations
 
@@ -106,7 +89,6 @@ class SQLValidator:
         self.data_schema = data_schema.lower()
         self.max_rows = max_rows
 
-    # ----------------------------------------------------------------- public
     def validate(self, sql: str) -> ValidationResult:
         cleaned = _strip_sql(sql)
         result = ValidationResult(is_valid=False, sql=cleaned)
@@ -143,12 +125,7 @@ class SQLValidator:
         return result
 
     def enforce_row_limit(self, sql: str, tree: exp.Expression | None = None) -> str:
-        """Ensure the outermost query returns at most ``max_rows + 1`` rows.
-
-        The extra row lets the caller detect truncation. The original SQL text is
-        kept when possible (a LIMIT clause is appended); it is only re-generated
-        by sqlglot when an existing LIMIT is larger than the cap.
-        """
+        """Ensure the outermost query returns at most ``max_rows + 1`` rows."""
         tree = tree or sqlglot.parse_one(sql, read=DIALECT)
         cap = self.max_rows + 1
         limit_node = tree.args.get("limit")
@@ -161,7 +138,6 @@ class SQLValidator:
             return sql
         return tree.limit(cap).sql(dialect=DIALECT)
 
-    # ---------------------------------------------------------------- checks
     @staticmethod
     def _short_parse_error(error: Exception) -> str:
         errors = getattr(error, "errors", None)

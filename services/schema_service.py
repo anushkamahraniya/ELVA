@@ -1,16 +1,4 @@
-"""Schema awareness for the Text-to-SQL engine.
-
-* Builds a snapshot of every table, column, type, primary key and row count.
-* Discovers relationships between tables: declared foreign keys, plus
-  relationships inferred from naming conventions (``orders.customer_id`` ->
-  ``customers.customer_id``) that are confirmed by checking that the values
-  actually overlap. Uploaded CSVs have no foreign keys, so inference is what
-  lets the LLM write correct multi-table joins.
-* Picks the tables relevant to a question and renders a compact schema
-  description for the prompt. Only metadata is sent to the LLM; sample values
-  are limited to low-cardinality text columns whose names do not look
-  sensitive, and can be switched off entirely.
-"""
+"""Schema awareness for the Text-to-SQL engine."""
 
 from __future__ import annotations
 
@@ -27,6 +15,7 @@ SENSITIVE_NAME_PATTERN = re.compile(
 )
 TEXT_TYPES = {"text", "character varying", "character", "varchar", "char"}
 INTEGER_TYPES = {"integer", "bigint", "smallint"}
+SAMPLE_TYPES = TEXT_TYPES | INTEGER_TYPES | {"numeric", "double precision", "real"}
 MAX_CATEGORICAL_VALUES = 12
 MIN_RELATIONSHIP_CONFIDENCE = 0.8
 
@@ -85,7 +74,6 @@ class SchemaSnapshot:
         return {name: table.column_names for name, table in self.tables.items()}
 
 
-# --------------------------------------------------------------------- helpers
 def _singular_forms(word: str) -> set[str]:
     forms = {word}
     if word.endswith("ies"):
@@ -123,7 +111,6 @@ def _type_family(data_type: str) -> str:
     return data_type
 
 
-# --------------------------------------------------------------------- service
 class SchemaService:
     def __init__(self, db: DatabaseService):
         self.db = db
@@ -142,19 +129,21 @@ class SchemaService:
         return SchemaSnapshot(tables=tables, relationships=relationships)
 
     def categorical_samples(self, table: TableSchema) -> dict[str, list[Any]]:
-        """Distinct values of low-cardinality, non-sensitive text columns."""
+        """Distinct values of low-cardinality, non-sensitive text and numeric columns."""
         samples: dict[str, list[Any]] = {}
         for column in table.columns:
-            if column.data_type.lower() not in TEXT_TYPES or SENSITIVE_NAME_PATTERN.search(column.name):
+            if column.data_type.lower() not in SAMPLE_TYPES or SENSITIVE_NAME_PATTERN.search(column.name):
                 continue
             if column.is_primary_key or column.name.endswith("_id"):
                 continue
             values = self.db.distinct_values(table.name, column.name, MAX_CATEGORICAL_VALUES + 1)
             if 0 < len(values) <= MAX_CATEGORICAL_VALUES:
-                samples[column.name] = sorted(str(v) for v in values)
+                if column.data_type.lower() in TEXT_TYPES:
+                    samples[column.name] = sorted(str(v) for v in values)
+                else:
+                    samples[column.name] = sorted(float(v) if "." in str(v) else int(v) for v in values)
         return samples
 
-    # ------------------------------------------------------------ relationships
     def get_relationships(self, tables: dict[str, TableSchema]) -> list[Relationship]:
         """Declared FKs plus stored (inferred/manual) relationships for existing tables."""
         found: dict[tuple[str, str, str, str], Relationship] = {}
@@ -221,7 +210,6 @@ class SchemaService:
             self.db.save_relationships([r.as_dict() for r in confirmed], source="inferred", replace_source=True)
         return confirmed
 
-    # -------------------------------------------------------- relevance + prompt
     @staticmethod
     def select_relevant_tables(question: str, snapshot: SchemaSnapshot, max_tables: int = 8) -> list[str]:
         """Rank tables by overlap with the question, then add directly related tables for joins."""
@@ -235,7 +223,7 @@ class SchemaService:
             for column in table.column_names:
                 score += 1.0 * len(question_tokens & _tokens(column.replace("_", " ")))
             for values in table.sample_values.values():
-                score += 0.5 * len(question_tokens & _tokens(" ".join(values)))
+                score += 0.5 * len(question_tokens & _tokens(" ".join(map(str, values))))
             scores[name] = score
 
         ranked = [name for name, score in sorted(scores.items(), key=lambda kv: -kv[1]) if score > 0]
@@ -280,7 +268,7 @@ class SchemaService:
                 if (name, column.name) in references:
                     tags.append(f"REFERENCES {references[(name, column.name)]}")
                 if include_samples and column.name in table.sample_values:
-                    values = ", ".join(repr(v) for v in table.sample_values[column.name])
+                    values = ", ".join(repr(v) if isinstance(v, str) else str(v) for v in table.sample_values[column.name])
                     tags.append(f"values: {values}")
                 suffix = f"  -- {'; '.join(tags)}" if tags else ""
                 lines.append(f"  {column.name} {column.data_type.upper()}{suffix}")
