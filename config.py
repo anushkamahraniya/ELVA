@@ -85,6 +85,7 @@ class Settings:
     readonly_database_url: str | None
     openai_api_key: str | None
     openai_model: str
+    openai_base_url: str | None
     data_schema: str
     meta_schema: str
     query_timeout_seconds: int
@@ -141,6 +142,7 @@ def load_settings() -> Settings:
         readonly_database_url=_secret("READONLY_DATABASE_URL"),
         openai_api_key=_secret("OPENAI_API_KEY"),
         openai_model=_secret("OPENAI_MODEL", "gpt-4o-mini") or "gpt-4o-mini",
+        openai_base_url=_secret("OPENAI_BASE_URL"),
         data_schema=data_schema,
         meta_schema=meta_schema,
         query_timeout_seconds=_int("QUERY_TIMEOUT_SECONDS", 15, 1, 300),

@@ -20,8 +20,8 @@ PostgreSQL tables, works out how they relate, and lets an LLM act as your data a
   transactions, statement timeouts and row caps. Details are under [Security model](#security-model).
 - **Full analytics workflow.** Dashboard, upload, manual table builder, database explorer, AI chat, SQL editor,
   query history, AI query explanations, Plotly charts with automatic chart recommendation, and CSV/Excel export.
-- **Tested against real PostgreSQL.** 116 tests: validator, upload pipeline, database layer, AI engine
-  (scripted LLM) and an end-to-end upload → join → history workflow. CI runs them on GitHub Actions.
+- **Tested against real PostgreSQL.** 118 tests: validator, upload pipeline, database layer, AI engine
+  (scripted LLM, provider fallback) and an end-to-end upload → join → history workflow. CI runs them on GitHub Actions.
 
 ## Architecture
 
@@ -103,7 +103,7 @@ text-to-sql-platform/
 |---|---|
 | Frontend | Streamlit 1.68 (multipage `st.navigation`, custom theme) |
 | Backend | Python 3.11 |
-| LLM | OpenAI API (Chat Completions + Structured Outputs), default model `gpt-4o-mini` |
+| LLM | OpenAI API (Chat Completions + Structured Outputs), default `gpt-4o-mini`; also Groq / Ollama / other OpenAI-compatible APIs |
 | Database | PostgreSQL 16 via SQLAlchemy 2 + pg8000 (pure-Python driver, no native build needed) |
 | SQL parsing | sqlglot (PostgreSQL dialect) |
 | Data / charts | Pandas, Plotly |
@@ -155,13 +155,25 @@ on first start, and the demo data can be loaded from the Dashboard or Settings p
 | `DATABASE_URL` | yes | Admin/owner connection (creates tables, stores metadata) |
 | `READONLY_DATABASE_URL` | recommended | Read-only role used for every AI/editor query |
 | `OPENAI_API_KEY` | for AI features | OpenAI API key |
-| `OPENAI_MODEL` | no | Default `gpt-4o-mini`; any chat model with Structured Outputs |
+| `OPENAI_MODEL` | no | Default `gpt-4o-mini` |
+| `OPENAI_BASE_URL` | no | Use any OpenAI-compatible provider instead of OpenAI (see below) |
 | `DATA_SCHEMA` / `META_SCHEMA` | no | Defaults `user_data` / `app_meta` |
 | `QUERY_TIMEOUT_SECONDS` | no | Statement timeout (default 15) |
 | `MAX_RESULT_ROWS` | no | Row cap per query (default 1000) |
 | `MAX_UPLOAD_MB` | no | Upload size limit (default 50) |
 | `SHARE_SAMPLE_VALUES` | no | Share distinct values of non-sensitive categorical columns with the LLM (default true) |
 | `MAX_REPAIR_ATTEMPTS` | no | AI self-correction retries (default 2) |
+
+### Free LLM options
+
+The app talks to any OpenAI-compatible API. Models without strict JSON-schema support automatically fall back to
+JSON mode, and the reply is checked against the schema.
+
+| Provider | Cost | Settings |
+|---|---|---|
+| OpenAI | paid | `OPENAI_API_KEY=sk-...` |
+| [Groq](https://console.groq.com/keys) | free tier | `OPENAI_BASE_URL=https://api.groq.com/openai/v1`, `OPENAI_API_KEY=gsk_...`, `OPENAI_MODEL=<a Groq model>` |
+| [Ollama](https://ollama.com) (runs on your PC) | free, local only | `OPENAI_BASE_URL=http://localhost:11434/v1`, `OPENAI_API_KEY=ollama`, `OPENAI_MODEL=<pulled model>` |
 
 On Streamlit Community Cloud, put the same keys in **App settings → Secrets** (see
 `.streamlit/secrets.toml.example`).

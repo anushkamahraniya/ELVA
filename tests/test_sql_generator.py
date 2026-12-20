@@ -124,3 +124,50 @@ def test_generation_schema_is_strict():
 def test_openai_client_requires_key():
     with pytest.raises(LLMNotConfiguredError, match="OPENAI_API_KEY"):
         OpenAILLM(None, "gpt-4o-mini")
+
+
+class _FakeCompletions:
+    """Mimics a provider that rejects strict json_schema but supports JSON mode."""
+
+    def __init__(self):
+        self.formats = []
+
+    def create(self, model, messages, response_format):
+        import httpx2 as httpx
+        import openai
+        from types import SimpleNamespace
+
+        self.formats.append(response_format["type"])
+        if response_format["type"] == "json_schema":
+            request = httpx.Request("POST", "https://example.test/v1/chat/completions")
+            raise openai.BadRequestError("response_format json_schema is not supported by this model",
+                                         response=httpx.Response(400, request=request), body=None)
+        assert "matching this JSON schema" in messages[0]["content"]
+        content = '```json\n{"can_answer": true, "sql": "SELECT 1", "explanation": "x", "tables_used": [], ' \
+                  '"assumptions": "", "chart_type": "table"}\n```'
+        message = SimpleNamespace(content=content, refusal=None)
+        return SimpleNamespace(choices=[SimpleNamespace(message=message, finish_reason="stop")])
+
+
+def test_compatible_provider_falls_back_to_json_mode():
+    from types import SimpleNamespace
+
+    llm = OpenAILLM("free-key", "some-open-model", base_url="https://api.example.test/openai/v1")
+    completions = _FakeCompletions()
+    llm._client = SimpleNamespace(chat=SimpleNamespace(completions=completions))
+    reply = llm.complete_json("system", "user", "sql_query", GENERATION_SCHEMA)
+    assert reply["sql"] == "SELECT 1"
+    llm.complete_json("system", "user", "sql_query", GENERATION_SCHEMA)
+    assert completions.formats == ["json_schema", "json_object", "json_object"]  # remembers the fallback
+    assert llm.provider == "api.example.test"
+
+
+def test_missing_fields_are_reported():
+    from types import SimpleNamespace
+
+    llm = OpenAILLM("k", "m")
+    message = SimpleNamespace(content='{"sql": "SELECT 1"}', refusal=None)
+    response = SimpleNamespace(choices=[SimpleNamespace(message=message, finish_reason="stop")])
+    llm._client = SimpleNamespace(chat=SimpleNamespace(completions=SimpleNamespace(create=lambda **_: response)))
+    with pytest.raises(LLMError, match="missing fields"):
+        llm.complete_json("s", "u", "sql_query", GENERATION_SCHEMA)

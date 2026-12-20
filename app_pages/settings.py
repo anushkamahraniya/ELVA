@@ -28,7 +28,8 @@ with connection_col:
 
 with ai_col:
     with st.container(border=True):
-        st.markdown("**:material/auto_awesome: OpenAI**")
+        st.markdown("**:material/auto_awesome: AI provider**")
+        st.caption(f"Endpoint: `{settings.openai_base_url or 'OpenAI (default)'}`")
         if settings.openai_api_key:
             key = settings.openai_api_key
             st.success(f"API key configured (`{key[:3]}…{key[-4:]}`)")
@@ -49,9 +50,10 @@ with ai_col:
         if st.button("Test connection / list models", icon=":material/network_check:",
                      disabled=not settings.openai_api_key):
             try:
-                with st.spinner("Contacting OpenAI…"):
-                    models = OpenAILLM(settings.openai_api_key, model).list_models()
-                st.session_state.available_models = [m for m in models if m.startswith(("gpt", "o"))]
+                with st.spinner("Contacting the AI provider…"):
+                    models = OpenAILLM(settings.openai_api_key, model, base_url=settings.openai_base_url).list_models()
+                st.session_state.available_models = (models if settings.openai_base_url
+                                                     else [m for m in models if m.startswith(("gpt", "o"))])
                 st.success(f"Connected. {len(models)} models available.")
                 st.rerun()
             except LLMError as error:

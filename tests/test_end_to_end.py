@@ -76,7 +76,7 @@ def test_upload_join_and_history_workflow(db, settings, fake_llm_factory):
                     reason="Set RUN_LIVE_LLM_TESTS=1 and OPENAI_API_KEY to call the real OpenAI API.")
 def test_live_openai_generates_join(sample_db, settings):
     live = load_settings()
-    engine = TextToSQLEngine(sample_db, OpenAILLM(live.openai_api_key, live.openai_model), settings)
+    engine = TextToSQLEngine(sample_db, OpenAILLM(live.openai_api_key, live.openai_model, base_url=live.openai_base_url), settings)
     result = engine.ask("What are the top 5 customers by revenue?")
     assert result.status == "success", result.error
     assert len(result.result.dataframe) == 5

@@ -63,19 +63,20 @@ def get_db(stop_on_error: bool = True) -> DatabaseService | None:
 
 
 @st.cache_resource(show_spinner=False)
-def _llm(api_key: str, model: str) -> OpenAILLM:
-    return OpenAILLM(api_key, model)
+def _llm(api_key: str, model: str, base_url: str | None) -> OpenAILLM:
+    return OpenAILLM(api_key, model, base_url=base_url)
 
 
 def get_engine(db: DatabaseService) -> TextToSQLEngine | None:
     """Text-to-SQL engine, or None (with an explanatory message) when no API key is set."""
     settings = get_settings()
     if not settings.openai_api_key:
-        st.warning("**OpenAI API key missing.** Set `OPENAI_API_KEY` in `.env` or Streamlit secrets to enable AI "
-                   "features. You can still use the SQL editor.", icon=":material/key_off:")
+        st.warning("**AI API key missing.** Set `OPENAI_API_KEY` in `.env` or Streamlit secrets to enable AI "
+                   "features (free options such as Groq or Gemini work too, see the README). "
+                   "You can still use the SQL editor.", icon=":material/key_off:")
         return None
     try:
-        llm = _llm(settings.openai_api_key, settings.openai_model)
+        llm = _llm(settings.openai_api_key, settings.openai_model, settings.openai_base_url)
     except LLMError as error:
         st.error(str(error))
         return None
