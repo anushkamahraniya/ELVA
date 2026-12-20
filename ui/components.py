@@ -64,7 +64,8 @@ def get_db(stop_on_error: bool = True) -> DatabaseService | None:
 
 @st.cache_resource(show_spinner=False)
 def _llm(api_key: str, model: str, base_url: str | None) -> OpenAILLM:
-    return OpenAILLM(api_key, model, base_url=base_url)
+    # Local models (Ollama) can take a minute+ to load on the first request.
+    return OpenAILLM(api_key, model, base_url=base_url, timeout_seconds=300 if base_url else 60)
 
 
 def get_engine(db: DatabaseService) -> TextToSQLEngine | None:

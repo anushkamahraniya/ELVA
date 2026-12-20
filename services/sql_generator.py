@@ -80,6 +80,8 @@ Rules:
 - Only SELECT (WITH ... SELECT is fine). Never write INSERT/UPDATE/DELETE/DDL or call system functions.
 - When the question needs data from several tables, JOIN them using the RELATIONSHIPS / REFERENCES listed.
   Give every table a short alias and qualify every column with it when more than one table is used.
+- If several tables have a column with the same name (e.g. region), use the one belonging to the entity the
+  question is about (sales/revenue by region -> the customer's region) and state the choice in assumptions.
 - Use clear column aliases in snake_case for computed values (e.g. total_revenue, order_month).
 - Revenue / sales amounts are usually quantity * unit price (minus discounts when such a column exists),
   unless an explicit amount column exists.
