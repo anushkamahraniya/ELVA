@@ -171,3 +171,31 @@ def test_missing_fields_are_reported():
     llm._client = SimpleNamespace(chat=SimpleNamespace(completions=SimpleNamespace(create=lambda **_: response)))
     with pytest.raises(LLMError, match="missing fields"):
         llm.complete_json("s", "u", "sql_query", GENERATION_SCHEMA)
+
+
+def test_retired_model_switches_to_available_llama():
+    from types import SimpleNamespace
+
+    import httpx2 as httpx
+    import openai
+    from services.llm_service import OpenAILLM
+
+    llm = OpenAILLM("key", "retired-model", base_url="https://api.groq.com/openai/v1")
+    calls = []
+    ok = SimpleNamespace(choices=[SimpleNamespace(finish_reason="stop", message=SimpleNamespace(
+        refusal=None, content='{"answer": "x"}'))])
+
+    def create(model, **_):
+        calls.append(model)
+        if model == "retired-model":
+            request = httpx.Request("POST", "https://api.groq.com/openai/v1/chat/completions")
+            raise openai.NotFoundError("not found", response=httpx.Response(404, request=request), body=None)
+        return ok
+
+    llm._client = SimpleNamespace(
+        chat=SimpleNamespace(completions=SimpleNamespace(create=create)),
+        models=SimpleNamespace(list=lambda: [SimpleNamespace(id=i) for i in
+                                             ["whisper-large-v3", "llama-guard-4", "llama-4-scout", "gpt-oss-20b"]]),
+    )
+    assert llm.complete_json("s", "u", "t", {"type": "object", "required": ["answer"]}) == {"answer": "x"}
+    assert calls == ["retired-model", "llama-4-scout"] and llm.model == "llama-4-scout"

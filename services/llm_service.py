@@ -71,6 +71,10 @@ class OpenAILLM:
         except openai.PermissionDeniedError as error:
             raise LLMError(f"Your {name} key has no access to model '{self.model}'.") from error
         except openai.NotFoundError as error:
+            replacement = self._pick_available_model()
+            if replacement and replacement != self.model:
+                self.model = replacement  # configured model was retired: switch to one the key can use
+                return self.complete_json(system, user, schema_name, schema)
             raise LLMError(f"Model '{self.model}' was not found on {name}. Pick another model in Settings.") from error
         except openai.RateLimitError as error:
             raise LLMError(f"{name} rate limit or quota exceeded. Wait a moment and try again.") from error
@@ -100,6 +104,22 @@ class OpenAILLM:
         if missing:
             raise LLMError(f"The model's answer was missing fields ({', '.join(missing)}). Try again or pick another model.")
         return data
+
+    def _pick_available_model(self) -> str | None:
+        """Best chat model the key can use: a large Llama first, then other capable open models."""
+        try:
+            models = self.list_models()
+        except LLMError:
+            return None
+        skip = ("whisper", "guard", "tts", "embed", "vision", "audio", "playai", "orpheus", "prompt")
+        chat = [m for m in models if not any(word in m.lower() for word in skip)]
+        preferences = [("llama", "70b"), ("llama", "maverick"), ("llama", "scout"), ("gpt-oss", "120b"),
+                       ("llama",), ("qwen",), ("gpt-oss",), ("",)]
+        for words in preferences:
+            for model in chat:
+                if all(word in model.lower() for word in words):
+                    return model
+        return None
 
     def list_models(self) -> list[str]:
         try:
