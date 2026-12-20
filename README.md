@@ -3,7 +3,7 @@
 Ask questions about your data in plain English. ELVA writes safe SQL, runs it on PostgreSQL and shows the
 answer as a table, a chart and a plain-English explanation.
 
-![ELVA](docs/screenshots/home.png)
+
 
 ## Features
 
