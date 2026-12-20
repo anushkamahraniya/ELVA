@@ -1,0 +1,301 @@
+customer_id,customer_name,email,city,region,segment,signup_date
+1,Grace Martinez,grace.martinez.1@example.com,Chennai,South,Small Business,2022-02-20
+2,Valentina Kim,valentina.kim.2@example.com,Kochi,South,Corporate,2023-05-24
+3,Olivia Clark,olivia.clark.3@example.com,Kolkata,East,Consumer,2022-03-21
+4,Sofia Tanaka,sofia.tanaka.4@example.com,Goa,West,Consumer,2023-04-12
+5,Aarav Gupta,aarav.gupta.5@example.com,Chennai,South,Consumer,2023-07-25
+6,Ivan Haddad,ivan.haddad.6@example.com,Lucknow,North,Corporate,2024-03-29
+7,Aarav Johnson,aarav.johnson.7@example.com,Patna,East,Consumer,2023-06-28
+8,Emma Okafor,emma.okafor.8@example.com,Jaipur,North,Consumer,2023-10-05
+9,Mei Novak,mei.novak.9@example.com,Mumbai,West,Consumer,2025-03-26
+10,Yuki Patel,yuki.patel.10@example.com,Kochi,South,Consumer,2025-01-07
+11,Layla Wilson,layla.wilson.11@example.com,Bengaluru,South,Small Business,2023-11-08
+12,Amara Johnson,amara.johnson.12@example.com,Patna,East,Consumer,2024-04-16
+13,Ethan Clark,ethan.clark.13@example.com,Patna,East,Corporate,2023-01-28
+14,Amara Brown,amara.brown.14@example.com,Pune,West,Corporate,2023-09-09
+15,Ananya Sharma,ananya.sharma.15@example.com,Ahmedabad,West,Consumer,2024-05-30
+16,Lucas Rossi,lucas.rossi.16@example.com,Guwahati,East,Corporate,2024-11-12
+17,Elena Lopez,elena.lopez.17@example.com,Pune,West,Corporate,2023-08-05
+18,Liam Sato,liam.sato.18@example.com,Patna,East,Consumer,2023-02-12
+19,Aarav Patel,aarav.patel.19@example.com,Chennai,South,Small Business,2025-06-05
+20,Lucas Wilson,lucas.wilson.20@example.com,Chandigarh,North,Corporate,2024-02-26
+21,Ethan Sato,ethan.sato.21@example.com,Pune,West,Corporate,2022-01-12
+22,Ivan Wilson,ivan.wilson.22@example.com,Chandigarh,North,Consumer,2024-11-26
+23,Priya Kowalski,priya.kowalski.23@example.com,Pune,West,Small Business,2022-09-06
+24,Noah Rossi,noah.rossi.24@example.com,Ahmedabad,West,Small Business,2024-06-25
+25,Samuel Kowalski,samuel.kowalski.25@example.com,Goa,West,Small Business,2024-08-30
+26,Yuki Sato,yuki.sato.26@example.com,Ahmedabad,West,Corporate,2024-12-03
+27,Kwame Sato,kwame.sato.27@example.com,Ahmedabad,West,Consumer,2023-08-09
+28,Yuki Kim,yuki.kim.28@example.com,Hyderabad,South,Small Business,2022-06-15
+29,Noah Sato,noah.sato.29@example.com,Kochi,South,Corporate,2023-03-15
+30,Ava Wilson,ava.wilson.30@example.com,Lucknow,North,Consumer,2024-05-01
+31,Mateo Wilson,mateo.wilson.31@example.com,Jaipur,North,Small Business,2025-04-11
+32,Grace Nguyen,grace.nguyen.32@example.com,Jaipur,North,Consumer,2023-12-22
+33,Ivan Brown,ivan.brown.33@example.com,Guwahati,East,Consumer,2025-01-23
+34,Mia Sato,mia.sato.34@example.com,Hyderabad,South,Consumer,2022-03-01
+35,Omar Gupta,omar.gupta.35@example.com,Goa,West,Corporate,2024-08-15
+36,Mei Kowalski,mei.kowalski.36@example.com,Bengaluru,South,Small Business,2025-04-27
+37,Liam Singh,liam.singh.37@example.com,Jaipur,North,Consumer,2024-08-03
+38,Priya Haddad,priya.haddad.38@example.com,Kochi,South,Consumer,2024-07-20
+39,Omar Brown,omar.brown.39@example.com,Patna,East,Corporate,2024-05-13
+40,Samuel Smith,samuel.smith.40@example.com,Guwahati,East,Consumer,2025-01-09
+41,Layla Sato,layla.sato.41@example.com,Delhi,North,Corporate,2022-03-24
+42,Sofia Tanaka,sofia.tanaka.42@example.com,Delhi,North,Corporate,2023-05-04
+43,Mia Gupta,mia.gupta.43@example.com,Bengaluru,South,Corporate,2023-03-23
+44,Diego Haddad,diego.haddad.44@example.com,Ahmedabad,West,Consumer,2025-05-28
+45,Ivan Martinez,ivan.martinez.45@example.com,Lucknow,North,Consumer,2022-02-22
+46,Chen Gupta,chen.gupta.46@example.com,Guwahati,East,Consumer,2023-02-11
+47,Chen Clark,chen.clark.47@example.com,Chandigarh,North,Consumer,2023-09-10
+48,Elena Nguyen,elena.nguyen.48@example.com,Delhi,North,Consumer,2024-05-27
+49,Liam Novak,liam.novak.49@example.com,Patna,East,Consumer,2024-05-10
+50,Emma Wilson,emma.wilson.50@example.com,Ahmedabad,West,Corporate,2024-07-30
+51,Ava Martinez,ava.martinez.51@example.com,Hyderabad,South,Corporate,2025-01-07
+52,Lucas Wilson,lucas.wilson.52@example.com,Ahmedabad,West,Consumer,2023-05-18
+53,Yuki Rossi,yuki.rossi.53@example.com,Chandigarh,North,Corporate,2025-03-13
+54,Omar Sharma,omar.sharma.54@example.com,Goa,West,Small Business,2023-01-08
+55,Mateo Lee,mateo.lee.55@example.com,Ahmedabad,West,Consumer,2025-05-05
+56,Ananya Sharma,ananya.sharma.56@example.com,Bhubaneswar,East,Consumer,2024-04-12
+57,Ananya Sato,ananya.sato.57@example.com,Goa,West,Corporate,2024-10-02
+58,Elena Sharma,elena.sharma.58@example.com,Mumbai,West,Consumer,2024-04-08
+59,Hana Gupta,hana.gupta.59@example.com,Hyderabad,South,Consumer,2024-12-23
+60,Ava Lopez,ava.lopez.60@example.com,Patna,East,Consumer,2024-07-18
+61,Hana Haddad,hana.haddad.61@example.com,Bhubaneswar,East,Consumer,2023-01-30
+62,Emma Lopez,emma.lopez.62@example.com,Bhubaneswar,East,Consumer,2024-09-18
+63,Valentina Nguyen,valentina.nguyen.63@example.com,Patna,East,Small Business,2023-02-02
+64,Sofia Lee,sofia.lee.64@example.com,Bhubaneswar,East,Consumer,2024-12-29
+65,Yuki Patel,yuki.patel.65@example.com,Bengaluru,South,Corporate,2022-09-16
+66,Emma Sharma,emma.sharma.66@example.com,Ahmedabad,West,Consumer,2024-06-21
+67,Olivia Patel,olivia.patel.67@example.com,Patna,East,Small Business,2024-09-05
+68,Samuel Smith,samuel.smith.68@example.com,Jaipur,North,Consumer,2025-03-27
+69,Noah Garcia,noah.garcia.69@example.com,Lucknow,North,Consumer,2023-05-24
+70,Ananya Wilson,ananya.wilson.70@example.com,Chandigarh,North,Corporate,2024-02-19
+71,Isha Rossi,isha.rossi.71@example.com,Ahmedabad,West,Small Business,2024-05-28
+72,Chen Okafor,chen.okafor.72@example.com,Kolkata,East,Corporate,2022-07-23
+73,Kwame Tanaka,kwame.tanaka.73@example.com,Hyderabad,South,Corporate,2022-11-18
+74,Olivia Kowalski,olivia.kowalski.74@example.com,Bengaluru,South,Consumer,2024-04-16
+75,Diego Okafor,diego.okafor.75@example.com,Goa,West,Consumer,2023-04-20
+76,Diego Mensah,diego.mensah.76@example.com,Guwahati,East,Consumer,2023-04-24
+77,Elena Singh,elena.singh.77@example.com,Bhubaneswar,East,Consumer,2025-01-20
+78,Kwame Garcia,kwame.garcia.78@example.com,Hyderabad,South,Corporate,2022-05-27
+79,Olivia Mensah,olivia.mensah.79@example.com,Lucknow,North,Consumer,2024-08-17
+80,Diego Brown,diego.brown.80@example.com,Patna,East,Consumer,2024-10-08
+81,Liam Okafor,liam.okafor.81@example.com,Mumbai,West,Small Business,2023-10-23
+82,Aarav Smith,aarav.smith.82@example.com,Bhubaneswar,East,Small Business,2025-03-24
+83,Ivan Gupta,ivan.gupta.83@example.com,Lucknow,North,Corporate,2022-12-25
+84,Arjun Singh,arjun.singh.84@example.com,Goa,West,Small Business,2023-01-07
+85,Kwame Silva,kwame.silva.85@example.com,Mumbai,West,Consumer,2024-04-16
+86,Omar Gupta,omar.gupta.86@example.com,Kolkata,East,Small Business,2023-11-07
+87,Diego Silva,diego.silva.87@example.com,Ahmedabad,West,Corporate,2024-03-31
+88,Lucas Smith,lucas.smith.88@example.com,Lucknow,North,Consumer,2022-08-26
+89,Grace Novak,grace.novak.89@example.com,Mumbai,West,Corporate,2025-01-16
+90,Ava Patel,ava.patel.90@example.com,Pune,West,Consumer,2025-06-29
+91,Kwame Rossi,kwame.rossi.91@example.com,Mumbai,West,Consumer,2025-01-29
+92,Isha Mensah,isha.mensah.92@example.com,Kochi,South,Small Business,2024-09-19
+93,Aarav Singh,aarav.singh.93@example.com,Chandigarh,North,Corporate,2023-09-29
+94,Ananya Wilson,ananya.wilson.94@example.com,Delhi,North,Consumer,2022-08-21
+95,Emma Singh,emma.singh.95@example.com,Pune,West,Consumer,2023-08-21
+96,Ava Silva,ava.silva.96@example.com,Guwahati,East,Consumer,2025-02-02
+97,Ethan Tanaka,ethan.tanaka.97@example.com,Chennai,South,Small Business,2023-07-20
+98,Omar Novak,omar.novak.98@example.com,Ahmedabad,West,Corporate,2023-08-03
+99,Samuel Nguyen,samuel.nguyen.99@example.com,Guwahati,East,Small Business,2024-07-03
+100,Layla Kim,layla.kim.100@example.com,Goa,West,Consumer,2023-10-22
+101,Diego Sato,diego.sato.101@example.com,Kochi,South,Consumer,2024-04-21
+102,Omar Lopez,omar.lopez.102@example.com,Jaipur,North,Corporate,2024-02-20
+103,Amara Singh,amara.singh.103@example.com,Pune,West,Consumer,2022-03-17
+104,Arjun Nguyen,arjun.nguyen.104@example.com,Hyderabad,South,Small Business,2024-06-20
+105,Arjun Rossi,arjun.rossi.105@example.com,Delhi,North,Corporate,2024-04-19
+106,Liam Silva,liam.silva.106@example.com,Hyderabad,South,Consumer,2024-03-25
+107,Grace Kim,grace.kim.107@example.com,Jaipur,North,Small Business,2024-09-26
+108,Mei Smith,mei.smith.108@example.com,Chandigarh,North,Corporate,2023-08-12
+109,Valentina Smith,valentina.smith.109@example.com,Kochi,South,Small Business,2022-07-25
+110,Olivia Clark,olivia.clark.110@example.com,Ahmedabad,West,Small Business,2022-04-05
+111,Elena Patel,elena.patel.111@example.com,Patna,East,Consumer,2024-06-01
+112,Sofia Novak,sofia.novak.112@example.com,Kochi,South,Corporate,2023-01-04
+113,Olivia Smith,olivia.smith.113@example.com,Kochi,South,Corporate,2023-05-09
+114,Isha Nguyen,isha.nguyen.114@example.com,Pune,West,Consumer,2023-06-05
+115,Yuki Gupta,yuki.gupta.115@example.com,Mumbai,West,Small Business,2024-08-10
+116,Amara Kowalski,amara.kowalski.116@example.com,Bhubaneswar,East,Consumer,2023-12-09
+117,Kwame Wilson,kwame.wilson.117@example.com,Patna,East,Consumer,2023-09-11
+118,Ethan Silva,ethan.silva.118@example.com,Bengaluru,South,Consumer,2025-03-17
+119,Chen Mensah,chen.mensah.119@example.com,Patna,East,Consumer,2024-03-21
+120,Aarav Nguyen,aarav.nguyen.120@example.com,Kolkata,East,Small Business,2024-10-14
+121,Ivan Sato,ivan.sato.121@example.com,Patna,East,Consumer,2023-01-25
+122,Amara Lopez,amara.lopez.122@example.com,Bhubaneswar,East,Corporate,2022-03-22
+123,Elena Rossi,elena.rossi.123@example.com,Kolkata,East,Corporate,2022-09-27
+124,Isha Mensah,isha.mensah.124@example.com,Lucknow,North,Corporate,2022-12-26
+125,Noah Kowalski,noah.kowalski.125@example.com,Hyderabad,South,Consumer,2023-07-13
+126,Yuki Silva,yuki.silva.126@example.com,Hyderabad,South,Corporate,2023-11-25
+127,Lucas Smith,lucas.smith.127@example.com,Chandigarh,North,Corporate,2023-04-08
+128,Grace Kowalski,grace.kowalski.128@example.com,Ahmedabad,West,Consumer,2024-03-19
+129,Yuki Kowalski,yuki.kowalski.129@example.com,Delhi,North,Consumer,2023-06-21
+130,Samuel Singh,samuel.singh.130@example.com,Ahmedabad,West,Consumer,2023-04-24
+131,Aarav Okafor,aarav.okafor.131@example.com,Ahmedabad,West,Small Business,2023-03-30
+132,Kwame Rossi,kwame.rossi.132@example.com,Lucknow,North,Corporate,2022-08-27
+133,Priya Patel,priya.patel.133@example.com,Hyderabad,South,Small Business,2022-08-26
+134,Sofia Kowalski,sofia.kowalski.134@example.com,Chandigarh,North,Consumer,2024-01-30
+135,Chen Lopez,chen.lopez.135@example.com,Pune,West,Small Business,2022-07-22
+136,Mei Wilson,mei.wilson.136@example.com,Ahmedabad,West,Consumer,2024-01-29
+137,Lucas Rossi,lucas.rossi.137@example.com,Chennai,South,Small Business,2022-07-23
+138,Ananya Singh,ananya.singh.138@example.com,Patna,East,Consumer,2023-07-20
+139,Emma Rossi,emma.rossi.139@example.com,Bengaluru,South,Corporate,2025-05-07
+140,Priya Kim,priya.kim.140@example.com,Chandigarh,North,Small Business,2025-03-02
+141,Liam Kowalski,liam.kowalski.141@example.com,Chennai,South,Corporate,2023-04-23
+142,Ivan Garcia,ivan.garcia.142@example.com,Kolkata,East,Consumer,2022-10-24
+143,Ananya Haddad,ananya.haddad.143@example.com,Chennai,South,Consumer,2022-02-22
+144,Aarav Lee,aarav.lee.144@example.com,Chennai,South,Corporate,2022-02-02
+145,Yuki Patel,yuki.patel.145@example.com,Chennai,South,Corporate,2024-12-13
+146,Valentina Smith,valentina.smith.146@example.com,Jaipur,North,Consumer,2024-01-12
+147,Lucas Novak,lucas.novak.147@example.com,Chandigarh,North,Small Business,2022-03-30
+148,Lucas Singh,lucas.singh.148@example.com,Kolkata,East,Consumer,2024-09-07
+149,Ava Gupta,ava.gupta.149@example.com,Mumbai,West,Consumer,2024-06-27
+150,Rohan Smith,rohan.smith.150@example.com,Lucknow,North,Corporate,2022-05-15
+151,Yuki Okafor,yuki.okafor.151@example.com,Hyderabad,South,Consumer,2025-05-08
+152,Lucas Novak,lucas.novak.152@example.com,Guwahati,East,Consumer,2022-08-23
+153,Ava Rossi,ava.rossi.153@example.com,Chennai,South,Consumer,2024-07-17
+154,Ava Lopez,ava.lopez.154@example.com,Mumbai,West,Consumer,2023-10-03
+155,Layla Garcia,layla.garcia.155@example.com,Guwahati,East,Consumer,2022-06-24
+156,Ava Johnson,ava.johnson.156@example.com,Lucknow,North,Corporate,2025-02-13
+157,Chen Kowalski,chen.kowalski.157@example.com,Lucknow,North,Corporate,2024-04-21
+158,Grace Gupta,grace.gupta.158@example.com,Guwahati,East,Small Business,2022-04-16
+159,Mei Mensah,mei.mensah.159@example.com,Patna,East,Consumer,2024-11-05
+160,Noah Gupta,noah.gupta.160@example.com,Kochi,South,Consumer,2022-08-10
+161,Grace Kowalski,grace.kowalski.161@example.com,Patna,East,Consumer,2023-07-25
+162,Elena Wilson,elena.wilson.162@example.com,Bengaluru,South,Corporate,2023-07-02
+163,Olivia Haddad,olivia.haddad.163@example.com,Lucknow,North,Small Business,2023-12-20
+164,Olivia Garcia,olivia.garcia.164@example.com,Jaipur,North,Consumer,2022-03-04
+165,Valentina Novak,valentina.novak.165@example.com,Chandigarh,North,Consumer,2024-07-18
+166,Olivia Lee,olivia.lee.166@example.com,Patna,East,Corporate,2025-03-08
+167,Rohan Patel,rohan.patel.167@example.com,Chandigarh,North,Consumer,2025-06-19
+168,Amara Smith,amara.smith.168@example.com,Lucknow,North,Consumer,2024-05-18
+169,Mei Rossi,mei.rossi.169@example.com,Goa,West,Consumer,2024-11-15
+170,Layla Wilson,layla.wilson.170@example.com,Delhi,North,Consumer,2025-04-29
+171,Arjun Gupta,arjun.gupta.171@example.com,Ahmedabad,West,Consumer,2024-03-20
+172,Aarav Tanaka,aarav.tanaka.172@example.com,Lucknow,North,Small Business,2022-10-09
+173,Hana Kim,hana.kim.173@example.com,Kolkata,East,Consumer,2024-05-31
+174,Noah Brown,noah.brown.174@example.com,Chennai,South,Consumer,2023-12-27
+175,Ethan Lopez,ethan.lopez.175@example.com,Delhi,North,Consumer,2024-07-30
+176,Grace Kim,grace.kim.176@example.com,Jaipur,North,Corporate,2024-05-05
+177,Emma Brown,emma.brown.177@example.com,Kolkata,East,Small Business,2022-12-18
+178,Samuel Clark,samuel.clark.178@example.com,Ahmedabad,West,Consumer,2022-08-05
+179,Ava Nguyen,ava.nguyen.179@example.com,Kochi,South,Consumer,2024-03-21
+180,Valentina Kim,valentina.kim.180@example.com,Bhubaneswar,East,Consumer,2022-12-11
+181,Arjun Singh,arjun.singh.181@example.com,Delhi,North,Consumer,2023-02-02
+182,Layla Lopez,layla.lopez.182@example.com,Bhubaneswar,East,Consumer,2022-10-27
+183,Mateo Martinez,mateo.martinez.183@example.com,Bhubaneswar,East,Corporate,2022-06-04
+184,Ivan Singh,ivan.singh.184@example.com,Kochi,South,Consumer,2025-02-28
+185,Amara Nguyen,amara.nguyen.185@example.com,Ahmedabad,West,Small Business,2023-10-10
+186,Lucas Smith,lucas.smith.186@example.com,Kochi,South,Consumer,2023-09-13
+187,Chen Patel,chen.patel.187@example.com,Patna,East,Consumer,2023-09-28
+188,Lucas Patel,lucas.patel.188@example.com,Mumbai,West,Consumer,2023-08-11
+189,Kwame Smith,kwame.smith.189@example.com,Jaipur,North,Consumer,2025-02-09
+190,Lucas Nguyen,lucas.nguyen.190@example.com,Chandigarh,North,Consumer,2024-09-01
+191,Priya Rossi,priya.rossi.191@example.com,Bengaluru,South,Corporate,2023-12-05
+192,Arjun Singh,arjun.singh.192@example.com,Chandigarh,North,Consumer,2024-06-15
+193,Arjun Novak,arjun.novak.193@example.com,Pune,West,Consumer,2023-08-03
+194,Ava Kim,ava.kim.194@example.com,Mumbai,West,Corporate,2023-11-17
+195,Omar Johnson,omar.johnson.195@example.com,Jaipur,North,Consumer,2025-05-19
+196,Omar Smith,omar.smith.196@example.com,Chennai,South,Small Business,2023-09-28
+197,Noah Okafor,noah.okafor.197@example.com,Mumbai,West,Consumer,2024-02-11
+198,Samuel Garcia,samuel.garcia.198@example.com,Kolkata,East,Corporate,2024-05-17
+199,Aarav Lee,aarav.lee.199@example.com,Patna,East,Consumer,2023-03-15
+200,Ivan Silva,ivan.silva.200@example.com,Bhubaneswar,East,Consumer,2022-10-09
+201,Liam Mensah,liam.mensah.201@example.com,Bengaluru,South,Consumer,2025-01-10
+202,Amara Kim,amara.kim.202@example.com,Chandigarh,North,Corporate,2022-11-12
+203,Olivia Clark,olivia.clark.203@example.com,Chennai,South,Corporate,2022-03-31
+204,Layla Gupta,layla.gupta.204@example.com,Pune,West,Small Business,2025-06-04
+205,Ivan Lopez,ivan.lopez.205@example.com,Guwahati,East,Consumer,2023-05-05
+206,Elena Silva,elena.silva.206@example.com,Bhubaneswar,East,Consumer,2025-03-14
+207,Lucas Mensah,lucas.mensah.207@example.com,Goa,West,Consumer,2024-05-07
+208,Samuel Tanaka,samuel.tanaka.208@example.com,Chennai,South,Small Business,2022-04-17
+209,Grace Lee,grace.lee.209@example.com,Mumbai,West,Corporate,2024-11-22
+210,Hana Smith,hana.smith.210@example.com,Chandigarh,North,Consumer,2024-11-17
+211,Samuel Wilson,samuel.wilson.211@example.com,Bengaluru,South,Small Business,2023-03-31
+212,Rohan Lee,rohan.lee.212@example.com,Mumbai,West,Consumer,2024-03-22
+213,Sofia Brown,sofia.brown.213@example.com,Kolkata,East,Consumer,2022-02-27
+214,Isha Johnson,isha.johnson.214@example.com,Patna,East,Corporate,2022-10-09
+215,Hana Silva,hana.silva.215@example.com,Chandigarh,North,Corporate,2024-08-18
+216,Mei Sharma,mei.sharma.216@example.com,Mumbai,West,Consumer,2023-03-18
+217,Ananya Lopez,ananya.lopez.217@example.com,Kochi,South,Consumer,2023-08-14
+218,Hana Johnson,hana.johnson.218@example.com,Bengaluru,South,Consumer,2025-06-29
+219,Liam Johnson,liam.johnson.219@example.com,Goa,West,Corporate,2022-02-03
+220,Diego Garcia,diego.garcia.220@example.com,Hyderabad,South,Consumer,2025-06-13
+221,Sofia Nguyen,sofia.nguyen.221@example.com,Guwahati,East,Consumer,2022-06-25
+222,Liam Novak,liam.novak.222@example.com,Kolkata,East,Consumer,2024-08-20
+223,Kwame Brown,kwame.brown.223@example.com,Lucknow,North,Consumer,2022-02-03
+224,Elena Smith,elena.smith.224@example.com,Patna,East,Consumer,2022-08-01
+225,Noah Patel,noah.patel.225@example.com,Patna,East,Consumer,2022-12-25
+226,Diego Silva,diego.silva.226@example.com,Pune,West,Corporate,2022-05-10
+227,Priya Mensah,priya.mensah.227@example.com,Pune,West,Consumer,2023-02-13
+228,Omar Mensah,omar.mensah.228@example.com,Jaipur,North,Small Business,2025-01-17
+229,Yuki Patel,yuki.patel.229@example.com,Pune,West,Consumer,2022-04-08
+230,Yuki Johnson,yuki.johnson.230@example.com,Patna,East,Consumer,2024-03-30
+231,Rohan Brown,rohan.brown.231@example.com,Ahmedabad,West,Small Business,2024-10-13
+232,Layla Novak,layla.novak.232@example.com,Ahmedabad,West,Corporate,2024-05-19
+233,Ava Okafor,ava.okafor.233@example.com,Chandigarh,North,Consumer,2023-10-20
+234,Liam Kim,liam.kim.234@example.com,Lucknow,North,Consumer,2025-05-19
+235,Olivia Clark,olivia.clark.235@example.com,Goa,West,Consumer,2022-03-28
+236,Mei Wilson,mei.wilson.236@example.com,Patna,East,Corporate,2022-04-28
+237,Amara Singh,amara.singh.237@example.com,Jaipur,North,Consumer,2022-11-24
+238,Noah Okafor,noah.okafor.238@example.com,Jaipur,North,Consumer,2022-05-18
+239,Ivan Singh,ivan.singh.239@example.com,Hyderabad,South,Consumer,2025-03-07
+240,Mei Garcia,mei.garcia.240@example.com,Jaipur,North,Small Business,2024-02-01
+241,Ivan Smith,ivan.smith.241@example.com,Pune,West,Consumer,2024-03-26
+242,Kwame Haddad,kwame.haddad.242@example.com,Bhubaneswar,East,Small Business,2022-02-23
+243,Mia Novak,mia.novak.243@example.com,Kochi,South,Small Business,2022-08-30
+244,Ivan Haddad,ivan.haddad.244@example.com,Guwahati,East,Consumer,2025-06-07
+245,Diego Silva,diego.silva.245@example.com,Bhubaneswar,East,Consumer,2022-06-01
+246,Olivia Clark,olivia.clark.246@example.com,Goa,West,Small Business,2023-10-17
+247,Diego Smith,diego.smith.247@example.com,Patna,East,Small Business,2022-11-19
+248,Elena Lee,elena.lee.248@example.com,Chennai,South,Consumer,2023-02-16
+249,Sofia Silva,sofia.silva.249@example.com,Bengaluru,South,Consumer,2025-03-18
+250,Lucas Kowalski,lucas.kowalski.250@example.com,Bhubaneswar,East,Corporate,2022-06-26
+251,Hana Brown,hana.brown.251@example.com,Jaipur,North,Consumer,2024-04-18
+252,Noah Kim,noah.kim.252@example.com,Delhi,North,Consumer,2024-11-25
+253,Noah Kowalski,noah.kowalski.253@example.com,Bhubaneswar,East,Corporate,2022-09-22
+254,Arjun Patel,arjun.patel.254@example.com,Mumbai,West,Consumer,2023-09-15
+255,Olivia Kim,olivia.kim.255@example.com,Chennai,South,Consumer,2024-11-28
+256,Grace Smith,grace.smith.256@example.com,Patna,East,Consumer,2025-02-02
+257,Noah Singh,noah.singh.257@example.com,Patna,East,Corporate,2022-07-11
+258,Chen Nguyen,chen.nguyen.258@example.com,Chennai,South,Consumer,2025-05-24
+259,Samuel Nguyen,samuel.nguyen.259@example.com,Kolkata,East,Corporate,2022-02-28
+260,Priya Singh,priya.singh.260@example.com,Lucknow,North,Corporate,2025-03-17
+261,Mei Singh,mei.singh.261@example.com,Mumbai,West,Consumer,2025-01-22
+262,Kwame Mensah,kwame.mensah.262@example.com,Guwahati,East,Consumer,2024-04-11
+263,Lucas Smith,lucas.smith.263@example.com,Kolkata,East,Consumer,2024-05-01
+264,Lucas Tanaka,lucas.tanaka.264@example.com,Ahmedabad,West,Corporate,2023-10-03
+265,Valentina Lee,valentina.lee.265@example.com,Guwahati,East,Consumer,2024-01-29
+266,Omar Sato,omar.sato.266@example.com,Jaipur,North,Consumer,2024-07-09
+267,Noah Johnson,noah.johnson.267@example.com,Bengaluru,South,Consumer,2024-02-26
+268,Sofia Martinez,sofia.martinez.268@example.com,Ahmedabad,West,Small Business,2023-10-03
+269,Ivan Martinez,ivan.martinez.269@example.com,Kochi,South,Small Business,2024-08-14
+270,Rohan Mensah,rohan.mensah.270@example.com,Goa,West,Consumer,2024-03-16
+271,Sofia Tanaka,sofia.tanaka.271@example.com,Ahmedabad,West,Consumer,2023-07-31
+272,Mei Singh,mei.singh.272@example.com,Goa,West,Consumer,2022-01-17
+273,Ava Garcia,ava.garcia.273@example.com,Lucknow,North,Corporate,2024-04-05
+274,Priya Brown,priya.brown.274@example.com,Kolkata,East,Corporate,2023-02-03
+275,Ananya Mensah,ananya.mensah.275@example.com,Kolkata,East,Consumer,2024-07-11
+276,Samuel Okafor,samuel.okafor.276@example.com,Kolkata,East,Consumer,2022-07-18
+277,Layla Kim,layla.kim.277@example.com,Ahmedabad,West,Corporate,2023-02-12
+278,Arjun Patel,arjun.patel.278@example.com,Mumbai,West,Consumer,2023-11-14
+279,Arjun Rossi,arjun.rossi.279@example.com,Pune,West,Corporate,2024-11-21
+280,Omar Okafor,omar.okafor.280@example.com,Hyderabad,South,Consumer,2025-06-16
+281,Chen Kim,chen.kim.281@example.com,Guwahati,East,Corporate,2023-09-06
+282,Samuel Sharma,samuel.sharma.282@example.com,Ahmedabad,West,Consumer,2022-08-13
+283,Chen Mensah,chen.mensah.283@example.com,Mumbai,West,Corporate,2023-06-28
+284,Valentina Patel,valentina.patel.284@example.com,Kochi,South,Consumer,2025-06-23
+285,Noah Gupta,noah.gupta.285@example.com,Pune,West,Consumer,2022-08-14
+286,Aarav Rossi,aarav.rossi.286@example.com,Hyderabad,South,Consumer,2024-04-25
+287,Ava Novak,ava.novak.287@example.com,Kochi,South,Small Business,2022-05-08
+288,Arjun Tanaka,arjun.tanaka.288@example.com,Hyderabad,South,Small Business,2024-09-06
+289,Omar Martinez,omar.martinez.289@example.com,Goa,West,Small Business,2023-12-03
+290,Amara Lopez,amara.lopez.290@example.com,Patna,East,Corporate,2023-01-29
+291,Yuki Kowalski,yuki.kowalski.291@example.com,Hyderabad,South,Consumer,2023-09-02
+292,Diego Tanaka,diego.tanaka.292@example.com,Guwahati,East,Consumer,2023-12-16
+293,Hana Johnson,hana.johnson.293@example.com,Guwahati,East,Small Business,2024-03-19
+294,Ivan Garcia,ivan.garcia.294@example.com,Patna,East,Consumer,2022-06-11
+295,Isha Rossi,isha.rossi.295@example.com,Patna,East,Corporate,2023-03-15
+296,Samuel Kowalski,samuel.kowalski.296@example.com,Hyderabad,South,Small Business,2023-07-11
+297,Emma Okafor,emma.okafor.297@example.com,Chennai,South,Consumer,2024-12-23
+298,Kwame Sato,kwame.sato.298@example.com,Bengaluru,South,Consumer,2023-11-08
+299,Emma Gupta,emma.gupta.299@example.com,Pune,West,Consumer,2025-02-01
+300,Ava Singh,ava.singh.300@example.com,Kochi,South,Consumer,2023-02-13

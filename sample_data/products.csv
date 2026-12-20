@@ -1,0 +1,31 @@
+product_id,product_name,category,unit_price,unit_cost
+1,Wireless Earbuds,Electronics,2999.00,1916.29
+2,Smartwatch,Electronics,8999.00,4695.78
+3,Bluetooth Speaker,Electronics,3499.00,1824.22
+4,Laptop Stand,Electronics,1499.00,696.72
+5,USB-C Hub,Electronics,2299.00,1476.37
+6,Mechanical Keyboard,Electronics,5499.00,3371.30
+7,Webcam HD,Electronics,3999.00,2031.71
+8,Power Bank,Electronics,1799.00,1141.77
+9,Ergonomic Chair,Furniture,12999.00,8612.92
+10,Standing Desk,Furniture,24999.00,11482.65
+11,Bookshelf,Furniture,6999.00,4761.89
+12,Desk Lamp,Furniture,1999.00,1108.39
+13,Filing Cabinet,Furniture,8499.00,5604.25
+14,Office Sofa,Furniture,32999.00,22554.18
+15,Notebook Pack,Office Supplies,349.00,160.22
+16,Gel Pens (12),Office Supplies,299.00,197.06
+17,Stapler,Office Supplies,249.00,161.10
+18,Printer Paper,Office Supplies,599.00,297.45
+19,Whiteboard,Office Supplies,2499.00,1592.49
+20,Sticky Notes,Office Supplies,199.00,132.95
+21,Desk Organizer,Office Supplies,899.00,469.61
+22,Paper Shredder,Office Supplies,4999.00,2296.37
+23,Antivirus 1Y,Software,1499.00,786.37
+24,Office Suite 1Y,Software,5999.00,3603.57
+25,Cloud Backup 1Y,Software,2999.00,2045.66
+26,Design Tool 1Y,Software,9999.00,5337.07
+27,Company Hoodie,Apparel,1599.00,901.18
+28,Laptop Backpack,Apparel,2499.00,1525.21
+29,Running Shoes,Apparel,4499.00,2614.28
+30,Rain Jacket,Apparel,3299.00,2217.97

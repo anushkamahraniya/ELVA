@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest==9.2.0
+# Starts a real local PostgreSQL without installing it system-wide (tests + scripts/local_postgres.py)
+pgserver==0.1.4

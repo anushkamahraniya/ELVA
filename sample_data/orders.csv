@@ -1,0 +1,2501 @@
+order_id,customer_id,employee_id,order_date,status,sales_channel
+1,249,33,2025-04-28,Delivered,Online
+2,204,14,2025-06-25,Delivered,Online
+3,265,6,2025-08-28,Processing,Online
+4,101,40,2024-09-11,Delivered,Online
+5,297,18,2025-08-31,Cancelled,Online
+6,30,13,2024-10-05,Delivered,Retail Store
+7,118,18,2025-12-27,Delivered,Online
+8,101,13,2025-11-20,Delivered,Retail Store
+9,83,9,2024-11-28,Delivered,Online
+10,136,7,2025-10-21,Delivered,Online
+11,241,14,2025-02-26,Delivered,Phone
+12,154,9,2024-09-05,Delivered,Online
+13,53,1,2025-12-19,Cancelled,Online
+14,94,40,2024-09-15,Delivered,Online
+15,116,12,2024-02-07,Delivered,Retail Store
+16,162,37,2025-07-30,Delivered,Phone
+17,79,18,2025-05-05,Delivered,Online
+18,11,3,2024-04-17,Delivered,Phone
+19,146,15,2025-01-02,Delivered,Online
+20,257,4,2025-10-25,Delivered,Online
+21,14,15,2025-09-20,Delivered,Online
+22,58,16,2024-08-02,Delivered,Retail Store
+23,244,56,2025-12-04,Delivered,Retail Store
+24,42,17,2025-01-17,Delivered,Online
+25,52,5,2024-06-19,Delivered,Retail Store
+26,150,16,2025-10-30,Delivered,Online
+27,50,22,2025-11-10,Delivered,Retail Store
+28,247,15,2024-02-12,Delivered,Phone
+29,258,12,2025-06-01,Shipped,Online
+30,49,58,2024-09-29,Delivered,Online
+31,294,10,2024-10-26,Delivered,Phone
+32,21,33,2024-10-10,Delivered,Phone
+33,256,22,2025-08-22,Delivered,Retail Store
+34,35,40,2025-05-05,Cancelled,Online
+35,65,16,2025-03-15,Delivered,Retail Store
+36,234,52,2025-11-09,Delivered,Online
+37,271,10,2025-10-27,Delivered,Phone
+38,186,6,2025-10-26,Delivered,Retail Store
+39,193,58,2024-11-10,Delivered,Phone
+40,109,5,2024-11-02,Delivered,Retail Store
+41,219,15,2025-02-25,Shipped,Online
+42,106,5,2025-06-07,Delivered,Retail Store
+43,231,1,2025-10-01,Shipped,Retail Store
+44,113,2,2025-10-23,Delivered,Retail Store
+45,157,1,2025-10-13,Returned,Phone
+46,148,52,2024-12-04,Delivered,Phone
+47,18,13,2024-03-02,Delivered,Retail Store
+48,31,7,2025-05-21,Cancelled,Online
+49,194,14,2024-03-08,Delivered,Retail Store
+50,162,45,2024-02-26,Delivered,Online
+51,286,17,2025-10-12,Delivered,Retail Store
+52,212,1,2024-07-20,Delivered,Online
+53,21,6,2025-08-03,Delivered,Online
+54,73,5,2025-04-28,Delivered,Phone
+55,116,8,2024-11-25,Delivered,Retail Store
+56,191,56,2024-02-23,Delivered,Online
+57,123,22,2025-01-12,Delivered,Retail Store
+58,227,18,2024-07-19,Delivered,Online
+59,172,1,2025-12-11,Cancelled,Online
+60,134,5,2024-03-31,Delivered,Online
+61,152,5,2025-03-21,Delivered,Online
+62,101,3,2025-07-28,Cancelled,Online
+63,127,10,2024-12-02,Shipped,Retail Store
+64,206,2,2025-09-12,Delivered,Online
+65,66,12,2025-01-09,Delivered,Phone
+66,10,33,2025-02-09,Delivered,Online
+67,52,9,2024-08-07,Delivered,Phone
+68,138,3,2025-07-17,Delivered,Online
+69,298,13,2025-07-10,Delivered,Online
+70,99,2,2025-11-12,Delivered,Online
+71,38,58,2025-03-23,Delivered,Retail Store
+72,99,1,2025-07-05,Delivered,Online
+73,148,16,2024-12-05,Delivered,Online
+74,103,11,2024-06-30,Delivered,Online
+75,38,6,2025-05-25,Delivered,Online
+76,162,8,2024-12-31,Delivered,Retail Store
+77,212,13,2025-10-29,Shipped,Retail Store
+78,38,5,2025-12-10,Delivered,Online
+79,34,37,2025-12-26,Delivered,Phone
+80,1,14,2025-01-30,Cancelled,Phone
+81,179,6,2024-11-06,Delivered,Retail Store
+82,26,6,2025-02-28,Delivered,Online
+83,119,7,2024-10-14,Delivered,Online
+84,248,27,2025-10-02,Delivered,Online
+85,256,16,2025-07-09,Delivered,Retail Store
+86,113,9,2024-07-10,Delivered,Online
+87,157,2,2025-11-08,Shipped,Retail Store
+88,29,17,2024-02-05,Delivered,Retail Store
+89,56,37,2024-05-25,Delivered,Phone
+90,113,9,2025-02-10,Delivered,Phone
+91,116,22,2025-12-28,Delivered,Phone
+92,93,14,2025-07-02,Delivered,Retail Store
+93,113,11,2025-02-09,Delivered,Online
+94,256,8,2025-03-24,Delivered,Phone
+95,63,52,2025-02-20,Delivered,Online
+96,140,17,2025-05-10,Shipped,Online
+97,15,40,2024-07-20,Delivered,Online
+98,119,12,2025-07-19,Delivered,Retail Store
+99,113,52,2024-06-15,Cancelled,Phone
+100,226,5,2024-01-10,Delivered,Retail Store
+101,206,13,2025-08-01,Shipped,Online
+102,113,58,2024-12-14,Shipped,Online
+103,257,33,2024-09-24,Delivered,Online
+104,137,9,2024-10-29,Processing,Online
+105,191,6,2025-06-03,Shipped,Phone
+106,211,6,2025-07-26,Cancelled,Phone
+107,111,4,2025-03-29,Delivered,Phone
+108,148,5,2025-10-06,Returned,Online
+109,87,6,2024-09-19,Delivered,Retail Store
+110,117,2,2025-05-03,Delivered,Retail Store
+111,139,58,2025-07-24,Delivered,Phone
+112,299,12,2025-10-09,Delivered,Online
+113,111,27,2025-02-17,Delivered,Phone
+114,148,7,2025-05-07,Delivered,Retail Store
+115,166,4,2025-05-17,Delivered,Retail Store
+116,59,7,2025-05-06,Delivered,Online
+117,278,8,2024-12-04,Delivered,Retail Store
+118,94,2,2025-10-20,Shipped,Online
+119,46,6,2025-10-24,Delivered,Phone
+120,116,45,2024-12-19,Delivered,Phone
+121,152,13,2025-03-24,Delivered,Retail Store
+122,80,17,2025-12-17,Delivered,Online
+123,185,37,2024-09-11,Delivered,Online
+124,26,11,2025-08-11,Cancelled,Online
+125,29,15,2025-03-30,Delivered,Online
+126,113,1,2024-02-06,Shipped,Retail Store
+127,226,37,2025-09-06,Delivered,Online
+128,249,12,2025-08-14,Delivered,Online
+129,114,7,2024-09-17,Delivered,Phone
+130,39,58,2025-12-11,Delivered,Online
+131,254,52,2025-05-09,Processing,Online
+132,140,27,2025-09-14,Processing,Retail Store
+133,46,45,2025-02-26,Delivered,Retail Store
+134,206,5,2025-09-06,Returned,Retail Store
+135,255,14,2025-04-23,Delivered,Online
+136,83,37,2024-06-13,Delivered,Retail Store
+137,257,45,2025-07-29,Delivered,Online
+138,286,2,2025-03-11,Delivered,Online
+139,179,18,2025-11-13,Delivered,Online
+140,117,6,2025-07-23,Delivered,Online
+141,275,33,2024-09-01,Delivered,Retail Store
+142,54,6,2024-03-10,Delivered,Online
+143,101,52,2025-02-15,Delivered,Online
+144,162,2,2025-09-28,Delivered,Online
+145,179,4,2025-02-12,Delivered,Phone
+146,116,58,2024-04-16,Delivered,Phone
+147,237,9,2025-10-25,Delivered,Online
+148,23,12,2025-10-22,Processing,Online
+149,65,18,2025-02-04,Delivered,Retail Store
+150,212,1,2025-04-08,Delivered,Online
+151,148,10,2024-10-20,Delivered,Retail Store
+152,53,2,2025-12-28,Shipped,Phone
+153,38,11,2024-09-29,Delivered,Online
+154,50,8,2025-06-15,Delivered,Retail Store
+155,258,52,2025-09-19,Delivered,Online
+156,248,45,2025-07-05,Shipped,Online
+157,244,13,2025-11-02,Delivered,Online
+158,129,8,2024-06-01,Processing,Online
+159,163,5,2024-06-18,Delivered,Online
+160,145,15,2025-06-15,Shipped,Online
+161,156,6,2025-12-01,Delivered,Online
+162,113,16,2024-12-19,Delivered,Phone
+163,28,9,2025-10-20,Delivered,Online
+164,116,45,2024-12-04,Delivered,Retail Store
+165,157,2,2024-09-05,Processing,Online
+166,157,33,2025-11-19,Delivered,Retail Store
+167,65,56,2025-02-24,Delivered,Retail Store
+168,23,4,2025-01-22,Delivered,Online
+169,184,58,2025-12-01,Delivered,Phone
+170,280,56,2025-10-17,Delivered,Online
+171,92,18,2025-12-11,Delivered,Online
+172,39,9,2025-07-23,Delivered,Online
+173,149,12,2024-12-27,Delivered,Online
+174,140,27,2025-08-22,Delivered,Retail Store
+175,49,8,2025-11-28,Delivered,Retail Store
+176,135,37,2024-01-11,Cancelled,Online
+177,69,12,2024-06-22,Delivered,Online
+178,113,1,2025-08-23,Delivered,Online
+179,156,9,2025-08-09,Delivered,Phone
+180,139,56,2025-08-02,Delivered,Online
+181,73,52,2024-12-13,Delivered,Online
+182,193,14,2024-08-23,Cancelled,Online
+183,113,3,2024-12-16,Delivered,Online
+184,284,7,2025-12-14,Delivered,Online
+185,28,16,2025-11-10,Delivered,Retail Store
+186,264,16,2024-10-08,Delivered,Retail Store
+187,281,13,2024-02-03,Shipped,Retail Store
+188,113,27,2024-04-13,Shipped,Online
+189,109,14,2025-05-25,Delivered,Online
+190,148,13,2025-11-19,Delivered,Retail Store
+191,233,9,2024-11-03,Delivered,Online
+192,76,4,2025-10-06,Delivered,Online
+193,105,27,2025-12-14,Delivered,Online
+194,119,10,2024-06-09,Delivered,Phone
+195,67,40,2025-02-14,Delivered,Retail Store
+196,219,14,2025-06-17,Delivered,Phone
+197,203,13,2024-03-22,Delivered,Online
+198,277,8,2025-02-03,Delivered,Online
+199,186,16,2024-11-29,Delivered,Phone
+200,271,56,2025-05-08,Delivered,Online
+201,93,52,2025-11-01,Delivered,Online
+202,150,40,2025-02-08,Delivered,Online
+203,145,56,2025-10-22,Delivered,Online
+204,40,9,2025-08-30,Delivered,Online
+205,55,5,2025-05-31,Delivered,Retail Store
+206,116,15,2025-05-25,Delivered,Online
+207,229,6,2024-03-14,Delivered,Retail Store
+208,59,7,2025-02-09,Delivered,Retail Store
+209,217,9,2025-07-16,Delivered,Online
+210,40,14,2025-11-29,Delivered,Online
+211,290,16,2025-08-18,Delivered,Online
+212,177,18,2025-12-19,Delivered,Online
+213,242,1,2025-03-25,Delivered,Online
+214,150,7,2025-07-09,Delivered,Online
+215,273,6,2025-10-24,Delivered,Online
+216,229,6,2025-06-02,Shipped,Retail Store
+217,183,7,2025-07-05,Delivered,Online
+218,23,2,2024-05-12,Delivered,Online
+219,134,40,2025-10-29,Delivered,Online
+220,63,58,2025-05-18,Delivered,Retail Store
+221,247,2,2025-12-26,Shipped,Online
+222,64,8,2025-12-20,Delivered,Online
+223,39,12,2025-12-24,Delivered,Retail Store
+224,148,12,2025-07-11,Processing,Online
+225,108,13,2025-04-08,Delivered,Online
+226,94,8,2024-11-03,Delivered,Online
+227,49,22,2025-02-05,Delivered,Online
+228,212,6,2025-02-17,Delivered,Phone
+229,227,58,2024-12-22,Delivered,Phone
+230,157,33,2024-05-02,Delivered,Online
+231,202,13,2024-12-05,Cancelled,Retail Store
+232,131,9,2024-02-20,Delivered,Online
+233,74,14,2024-06-28,Delivered,Phone
+234,56,1,2025-03-30,Delivered,Online
+235,49,8,2024-06-24,Delivered,Online
+236,104,10,2024-10-11,Delivered,Online
+237,220,16,2025-10-31,Delivered,Phone
+238,21,27,2024-07-24,Delivered,Online
+239,140,16,2025-04-21,Shipped,Online
+240,206,17,2025-04-03,Delivered,Online
+241,168,58,2025-06-18,Returned,Phone
+242,154,27,2025-03-12,Delivered,Online
+243,59,40,2025-03-03,Processing,Phone
+244,149,6,2024-10-26,Delivered,Phone
+245,214,4,2024-06-04,Delivered,Online
+246,179,16,2024-09-25,Delivered,Online
+247,84,37,2025-02-26,Returned,Retail Store
+248,164,11,2025-12-05,Shipped,Phone
+249,280,27,2025-11-09,Delivered,Retail Store
+250,213,52,2025-07-25,Delivered,Online
+251,93,27,2024-06-19,Processing,Retail Store
+252,53,3,2025-06-24,Delivered,Retail Store
+253,285,2,2025-01-22,Delivered,Phone
+254,116,45,2024-11-12,Delivered,Online
+255,124,1,2025-05-25,Delivered,Online
+256,29,9,2025-12-06,Delivered,Online
+257,101,6,2024-11-19,Delivered,Online
+258,108,11,2024-11-06,Delivered,Online
+259,129,9,2024-05-04,Delivered,Online
+260,212,17,2025-12-26,Returned,Online
+261,148,5,2025-07-23,Delivered,Online
+262,237,14,2024-07-31,Delivered,Online
+263,94,52,2025-06-02,Delivered,Retail Store
+264,250,11,2024-07-17,Processing,Online
+265,263,14,2025-08-17,Processing,Online
+266,101,9,2025-10-18,Shipped,Online
+267,113,40,2025-11-01,Shipped,Retail Store
+268,121,7,2024-11-05,Delivered,Online
+269,119,17,2024-04-15,Delivered,Online
+270,296,5,2025-06-12,Delivered,Online
+271,277,27,2025-12-04,Shipped,Online
+272,56,52,2025-01-20,Delivered,Online
+273,150,12,2024-04-14,Delivered,Online
+274,113,6,2024-03-29,Delivered,Phone
+275,190,22,2025-11-01,Delivered,Retail Store
+276,54,11,2025-11-12,Delivered,Phone
+277,226,17,2025-09-10,Delivered,Retail Store
+278,49,11,2025-09-15,Delivered,Retail Store
+279,28,22,2025-12-29,Shipped,Online
+280,157,52,2025-12-22,Delivered,Online
+281,244,5,2025-12-17,Delivered,Online
+282,195,56,2025-08-08,Processing,Online
+283,289,58,2024-01-01,Cancelled,Online
+284,113,40,2024-11-21,Delivered,Online
+285,254,37,2024-06-06,Delivered,Online
+286,46,56,2025-03-01,Delivered,Phone
+287,116,45,2024-01-08,Delivered,Online
+288,40,3,2025-09-12,Delivered,Retail Store
+289,238,27,2024-11-15,Delivered,Online
+290,49,22,2025-03-17,Delivered,Retail Store
+291,133,56,2024-05-09,Delivered,Online
+292,158,37,2025-08-28,Delivered,Retail Store
+293,148,3,2024-09-23,Cancelled,Online
+294,212,52,2025-11-10,Delivered,Online
+295,196,5,2025-02-03,Delivered,Online
+296,288,4,2025-08-21,Processing,Retail Store
+297,212,52,2025-11-14,Delivered,Online
+298,37,37,2024-11-17,Delivered,Online
+299,21,58,2025-08-31,Delivered,Online
+300,112,22,2025-10-25,Delivered,Online
+301,280,15,2025-11-26,Processing,Online
+302,230,2,2025-04-25,Delivered,Retail Store
+303,161,4,2024-07-01,Delivered,Retail Store
+304,79,45,2024-12-03,Delivered,Online
+305,144,13,2025-05-17,Shipped,Retail Store
+306,101,33,2025-02-25,Returned,Retail Store
+307,124,33,2024-10-23,Delivered,Online
+308,12,8,2025-12-14,Delivered,Online
+309,17,45,2024-02-27,Delivered,Online
+310,213,16,2025-05-15,Processing,Retail Store
+311,21,58,2024-11-10,Delivered,Online
+312,41,8,2025-09-01,Delivered,Online
+313,101,18,2025-12-01,Delivered,Retail Store
+314,49,2,2025-01-14,Delivered,Retail Store
+315,274,33,2025-12-24,Delivered,Online
+316,120,27,2025-02-13,Delivered,Online
+317,294,52,2025-09-25,Returned,Online
+318,256,16,2025-10-02,Delivered,Retail Store
+319,75,52,2025-09-23,Delivered,Online
+320,133,45,2024-10-28,Delivered,Online
+321,71,13,2025-07-24,Processing,Online
+322,111,33,2025-09-12,Delivered,Online
+323,46,6,2025-04-21,Delivered,Online
+324,162,18,2024-06-23,Shipped,Online
+325,101,8,2025-12-05,Processing,Online
+326,21,17,2025-04-26,Delivered,Online
+327,6,5,2025-05-19,Delivered,Online
+328,54,40,2025-01-14,Delivered,Phone
+329,94,40,2024-10-03,Cancelled,Online
+330,21,27,2025-01-27,Delivered,Online
+331,148,52,2025-08-05,Delivered,Phone
+332,265,9,2025-06-27,Delivered,Online
+333,94,37,2025-09-27,Cancelled,Retail Store
+334,49,17,2024-12-05,Cancelled,Online
+335,10,58,2025-10-13,Cancelled,Retail Store
+336,255,22,2025-07-13,Delivered,Retail Store
+337,93,15,2024-11-18,Cancelled,Retail Store
+338,254,37,2025-12-10,Delivered,Online
+339,110,2,2024-07-29,Delivered,Phone
+340,94,16,2024-01-26,Delivered,Phone
+341,49,45,2025-12-09,Processing,Online
+342,113,3,2024-08-13,Delivered,Retail Store
+343,89,37,2025-11-27,Delivered,Online
+344,108,14,2024-05-31,Delivered,Online
+345,150,15,2024-08-08,Delivered,Online
+346,252,10,2025-10-27,Delivered,Phone
+347,59,16,2025-07-06,Delivered,Retail Store
+348,173,33,2024-10-05,Delivered,Online
+349,43,16,2024-10-10,Returned,Online
+350,154,2,2024-09-22,Delivered,Online
+351,21,17,2024-10-25,Delivered,Online
+352,221,11,2025-07-10,Shipped,Retail Store
+353,148,1,2025-03-06,Delivered,Online
+354,162,40,2025-06-22,Delivered,Retail Store
+355,46,10,2024-01-18,Delivered,Online
+356,244,5,2025-12-02,Delivered,Online
+357,40,52,2025-01-18,Delivered,Online
+358,42,37,2024-11-16,Delivered,Online
+359,54,1,2024-12-25,Delivered,Retail Store
+360,56,52,2025-01-25,Delivered,Phone
+361,130,22,2025-12-15,Delivered,Retail Store
+362,63,52,2024-08-21,Returned,Online
+363,93,4,2024-11-11,Delivered,Online
+364,241,37,2025-04-06,Delivered,Online
+365,215,6,2025-11-17,Delivered,Phone
+366,70,9,2025-04-28,Delivered,Retail Store
+367,285,5,2025-05-11,Delivered,Online
+368,14,16,2024-02-24,Delivered,Phone
+369,166,17,2025-04-16,Delivered,Retail Store
+370,148,18,2025-10-26,Delivered,Phone
+371,120,13,2025-12-24,Delivered,Online
+372,204,14,2025-10-07,Delivered,Retail Store
+373,131,13,2024-06-09,Delivered,Online
+374,100,5,2024-01-29,Shipped,Online
+375,73,22,2024-08-28,Delivered,Retail Store
+376,82,22,2025-11-19,Delivered,Online
+377,137,11,2025-11-14,Delivered,Online
+378,167,22,2025-07-12,Delivered,Online
+379,105,10,2024-07-06,Delivered,Online
+380,148,1,2025-12-02,Delivered,Online
+381,216,33,2025-04-23,Delivered,Retail Store
+382,225,58,2025-03-21,Processing,Retail Store
+383,74,18,2025-02-27,Returned,Online
+384,21,10,2024-03-26,Shipped,Phone
+385,47,17,2024-04-24,Cancelled,Online
+386,157,45,2025-05-25,Delivered,Online
+387,114,12,2025-12-26,Delivered,Online
+388,131,1,2025-01-11,Delivered,Phone
+389,199,8,2025-11-18,Delivered,Online
+390,119,13,2024-03-29,Processing,Phone
+391,63,33,2024-06-13,Delivered,Retail Store
+392,213,40,2024-12-06,Delivered,Phone
+393,106,45,2025-12-01,Delivered,Retail Store
+394,46,10,2025-02-14,Delivered,Online
+395,179,37,2024-08-01,Delivered,Phone
+396,91,6,2025-03-13,Delivered,Online
+397,58,14,2024-12-27,Delivered,Online
+398,257,16,2024-09-29,Delivered,Online
+399,193,56,2025-03-04,Delivered,Online
+400,156,3,2025-10-05,Delivered,Online
+401,113,9,2025-03-09,Delivered,Online
+402,299,40,2025-12-04,Delivered,Online
+403,190,18,2024-11-07,Delivered,Online
+404,46,40,2024-11-20,Delivered,Online
+405,292,45,2024-10-14,Delivered,Online
+406,274,56,2025-10-13,Delivered,Online
+407,204,2,2025-11-23,Delivered,Phone
+408,60,6,2025-05-04,Delivered,Retail Store
+409,53,16,2025-04-21,Delivered,Phone
+410,111,5,2024-09-17,Delivered,Online
+411,101,5,2025-11-24,Delivered,Online
+412,113,52,2024-07-01,Shipped,Online
+413,213,37,2024-11-13,Delivered,Online
+414,260,9,2025-11-15,Delivered,Online
+415,179,17,2024-08-26,Delivered,Online
+416,94,10,2024-05-10,Shipped,Online
+417,143,4,2025-06-06,Delivered,Retail Store
+418,113,40,2024-03-26,Delivered,Online
+419,55,9,2025-12-21,Shipped,Online
+420,257,10,2025-09-08,Delivered,Phone
+421,242,7,2024-10-28,Delivered,Online
+422,130,45,2024-10-23,Delivered,Phone
+423,21,14,2024-12-09,Cancelled,Retail Store
+424,269,16,2025-11-01,Delivered,Online
+425,262,4,2025-06-12,Delivered,Phone
+426,211,8,2025-04-25,Delivered,Online
+427,210,58,2025-06-04,Cancelled,Retail Store
+428,166,3,2025-07-30,Delivered,Online
+429,282,7,2025-05-20,Delivered,Phone
+430,249,2,2025-11-30,Delivered,Online
+431,79,52,2025-02-07,Delivered,Phone
+432,158,15,2024-04-16,Delivered,Phone
+433,42,6,2024-07-29,Delivered,Retail Store
+434,116,56,2024-01-07,Delivered,Online
+435,108,8,2025-11-11,Delivered,Retail Store
+436,257,12,2025-11-29,Cancelled,Online
+437,223,33,2025-11-07,Delivered,Online
+438,4,17,2024-10-13,Delivered,Online
+439,105,10,2025-06-07,Delivered,Online
+440,297,17,2025-05-17,Delivered,Online
+441,40,9,2025-02-08,Delivered,Online
+442,153,8,2024-07-22,Delivered,Phone
+443,188,40,2025-08-09,Delivered,Retail Store
+444,108,58,2024-11-10,Delivered,Online
+445,150,22,2025-02-08,Delivered,Online
+446,133,17,2025-12-13,Shipped,Online
+447,150,14,2024-05-01,Delivered,Online
+448,296,10,2024-11-06,Delivered,Retail Store
+449,94,7,2024-10-17,Delivered,Retail Store
+450,116,15,2025-08-09,Processing,Retail Store
+451,120,11,2025-12-28,Delivered,Retail Store
+452,119,33,2024-12-30,Delivered,Online
+453,150,3,2024-05-06,Delivered,Retail Store
+454,183,1,2025-06-28,Delivered,Online
+455,11,1,2025-03-23,Shipped,Online
+456,93,3,2024-07-06,Delivered,Phone
+457,38,14,2024-12-12,Processing,Online
+458,148,16,2024-10-10,Delivered,Retail Store
+459,60,12,2024-12-10,Delivered,Online
+460,19,15,2025-12-30,Cancelled,Retail Store
+461,193,58,2024-12-25,Delivered,Online
+462,43,9,2024-05-23,Shipped,Online
+463,205,8,2024-10-06,Delivered,Online
+464,46,1,2024-01-03,Processing,Retail Store
+465,179,58,2024-06-08,Delivered,Online
+466,113,1,2025-12-14,Delivered,Online
+467,91,58,2025-07-31,Delivered,Online
+468,174,22,2024-04-23,Delivered,Online
+469,151,45,2025-05-24,Delivered,Online
+470,297,37,2025-12-12,Delivered,Online
+471,280,14,2025-10-04,Delivered,Retail Store
+472,116,13,2025-04-04,Delivered,Online
+473,58,33,2025-03-11,Delivered,Online
+474,130,58,2024-12-14,Delivered,Online
+475,15,40,2025-04-15,Delivered,Online
+476,70,56,2025-10-24,Delivered,Online
+477,38,11,2024-08-15,Delivered,Online
+478,57,9,2025-12-22,Delivered,Online
+479,143,52,2025-10-29,Delivered,Online
+480,157,58,2024-12-16,Shipped,Phone
+481,200,11,2025-04-23,Shipped,Online
+482,122,1,2024-02-13,Delivered,Retail Store
+483,112,1,2025-02-13,Delivered,Online
+484,170,52,2025-12-18,Delivered,Phone
+485,209,8,2025-05-14,Delivered,Online
+486,122,37,2025-01-13,Delivered,Online
+487,113,14,2025-01-18,Cancelled,Online
+488,94,2,2024-06-01,Delivered,Online
+489,63,56,2024-03-24,Delivered,Online
+490,100,16,2025-01-17,Delivered,Online
+491,179,8,2024-10-19,Processing,Online
+492,153,3,2025-08-04,Delivered,Online
+493,128,16,2025-05-11,Delivered,Online
+494,266,17,2025-05-06,Delivered,Online
+495,18,37,2024-07-24,Delivered,Online
+496,80,10,2025-11-06,Delivered,Online
+497,130,18,2025-06-12,Delivered,Retail Store
+498,63,1,2025-04-05,Delivered,Online
+499,251,14,2025-03-31,Delivered,Online
+500,152,22,2025-09-09,Shipped,Phone
+501,130,22,2024-12-02,Cancelled,Retail Store
+502,15,1,2025-10-12,Delivered,Online
+503,45,3,2025-03-04,Delivered,Phone
+504,206,6,2025-11-12,Delivered,Phone
+505,23,8,2025-02-12,Delivered,Phone
+506,94,6,2025-09-19,Delivered,Online
+507,202,6,2024-02-14,Delivered,Retail Store
+508,267,52,2025-07-15,Delivered,Phone
+509,115,9,2024-11-02,Delivered,Online
+510,113,13,2025-02-12,Delivered,Online
+511,46,58,2024-10-12,Delivered,Retail Store
+512,6,12,2025-01-02,Delivered,Retail Store
+513,113,15,2024-11-11,Delivered,Online
+514,246,37,2025-11-27,Delivered,Phone
+515,49,58,2025-07-09,Delivered,Online
+516,117,12,2024-08-25,Delivered,Online
+517,167,14,2025-10-28,Delivered,Online
+518,291,5,2025-12-11,Delivered,Retail Store
+519,70,40,2025-10-12,Returned,Online
+520,21,7,2025-01-18,Delivered,Online
+521,119,33,2025-11-20,Delivered,Online
+522,270,56,2024-11-25,Delivered,Retail Store
+523,24,7,2025-10-08,Delivered,Online
+524,49,8,2024-11-28,Delivered,Retail Store
+525,86,13,2025-11-07,Delivered,Online
+526,224,52,2025-03-13,Processing,Online
+527,150,40,2025-10-07,Delivered,Online
+528,111,13,2025-07-20,Cancelled,Online
+529,277,14,2024-06-15,Cancelled,Retail Store
+530,73,12,2024-02-05,Delivered,Retail Store
+531,157,1,2024-10-03,Delivered,Online
+532,199,37,2025-05-27,Shipped,Online
+533,219,1,2025-02-11,Returned,Retail Store
+534,116,45,2024-10-22,Delivered,Online
+535,285,7,2025-04-06,Delivered,Online
+536,257,27,2025-03-27,Delivered,Retail Store
+537,104,37,2025-02-15,Delivered,Online
+538,20,1,2024-09-29,Delivered,Online
+539,113,11,2024-02-28,Delivered,Online
+540,244,37,2025-09-09,Delivered,Online
+541,108,45,2024-02-16,Delivered,Online
+542,277,40,2025-11-05,Processing,Retail Store
+543,258,40,2025-12-10,Delivered,Online
+544,148,52,2025-01-09,Cancelled,Retail Store
+545,101,8,2025-05-18,Delivered,Retail Store
+546,177,45,2025-01-21,Delivered,Online
+547,40,7,2025-07-02,Delivered,Online
+548,213,2,2024-11-14,Delivered,Online
+549,193,27,2024-05-09,Delivered,Online
+550,282,15,2024-08-12,Delivered,Online
+551,204,33,2025-10-04,Shipped,Online
+552,21,45,2024-07-02,Delivered,Phone
+553,296,17,2025-02-04,Delivered,Online
+554,155,10,2025-03-28,Processing,Online
+555,286,6,2025-07-06,Processing,Online
+556,198,33,2024-11-09,Delivered,Retail Store
+557,189,8,2025-10-27,Delivered,Online
+558,177,5,2025-03-20,Delivered,Online
+559,206,7,2025-05-16,Cancelled,Phone
+560,119,22,2025-10-05,Delivered,Online
+561,148,37,2025-04-11,Delivered,Online
+562,63,2,2024-04-11,Delivered,Online
+563,148,5,2025-07-06,Delivered,Online
+564,193,5,2025-12-12,Delivered,Online
+565,98,27,2025-03-20,Delivered,Online
+566,230,8,2024-08-26,Delivered,Online
+567,257,4,2025-07-18,Processing,Online
+568,143,5,2024-06-08,Delivered,Retail Store
+569,230,14,2025-12-13,Delivered,Online
+570,113,3,2024-11-16,Delivered,Online
+571,216,56,2025-07-21,Shipped,Phone
+572,260,27,2025-05-19,Delivered,Retail Store
+573,73,58,2025-11-08,Returned,Phone
+574,268,17,2024-10-28,Delivered,Online
+575,257,16,2024-04-30,Delivered,Online
+576,262,27,2025-10-23,Delivered,Online
+577,108,7,2024-04-13,Delivered,Online
+578,226,13,2024-09-13,Delivered,Online
+579,108,7,2025-12-27,Delivered,Online
+580,49,16,2024-11-29,Cancelled,Phone
+581,206,52,2025-08-27,Shipped,Online
+582,117,14,2025-09-03,Delivered,Online
+583,142,4,2024-09-12,Shipped,Phone
+584,232,17,2024-09-01,Delivered,Online
+585,59,17,2025-01-18,Delivered,Retail Store
+586,117,9,2024-02-22,Delivered,Phone
+587,270,9,2024-06-27,Cancelled,Online
+588,227,45,2024-05-13,Delivered,Retail Store
+589,39,58,2024-12-13,Delivered,Retail Store
+590,262,12,2025-11-05,Processing,Online
+591,289,2,2024-10-23,Cancelled,Online
+592,159,6,2025-02-18,Delivered,Online
+593,205,8,2025-06-21,Delivered,Online
+594,18,9,2024-05-31,Processing,Online
+595,284,9,2025-11-10,Delivered,Online
+596,90,18,2025-09-02,Delivered,Phone
+597,156,8,2025-09-03,Delivered,Online
+598,54,16,2024-06-29,Cancelled,Online
+599,113,5,2025-09-14,Delivered,Online
+600,278,3,2024-05-15,Delivered,Phone
+601,205,15,2024-12-26,Delivered,Online
+602,21,17,2025-07-11,Shipped,Online
+603,49,37,2025-02-27,Delivered,Phone
+604,108,27,2024-03-27,Delivered,Online
+605,188,27,2024-11-04,Delivered,Online
+606,82,5,2025-05-02,Delivered,Online
+607,132,45,2024-11-09,Delivered,Online
+608,74,18,2025-06-18,Delivered,Online
+609,108,1,2024-07-27,Delivered,Online
+610,257,5,2024-05-22,Shipped,Online
+611,21,3,2024-04-18,Delivered,Online
+612,28,14,2025-08-05,Delivered,Online
+613,40,2,2025-02-08,Delivered,Online
+614,258,40,2025-10-12,Shipped,Phone
+615,294,13,2024-05-08,Delivered,Online
+616,28,15,2025-12-10,Delivered,Retail Store
+617,38,11,2025-07-26,Delivered,Online
+618,173,3,2024-07-03,Cancelled,Online
+619,108,13,2024-10-16,Delivered,Online
+620,37,17,2025-09-24,Delivered,Retail Store
+621,257,5,2024-02-08,Delivered,Online
+622,49,17,2025-10-05,Returned,Retail Store
+623,281,52,2024-02-10,Delivered,Online
+624,33,6,2025-03-12,Cancelled,Online
+625,206,9,2025-11-04,Returned,Phone
+626,257,5,2025-11-27,Delivered,Online
+627,296,33,2024-02-13,Delivered,Retail Store
+628,257,15,2024-08-16,Delivered,Online
+629,287,7,2025-02-10,Delivered,Online
+630,131,15,2024-10-12,Delivered,Online
+631,280,16,2025-09-16,Delivered,Online
+632,172,13,2024-11-26,Delivered,Phone
+633,262,52,2025-06-23,Delivered,Online
+634,28,22,2025-11-14,Delivered,Online
+635,3,5,2025-04-06,Delivered,Retail Store
+636,157,12,2024-11-28,Delivered,Online
+637,257,16,2025-12-17,Delivered,Online
+638,52,18,2025-03-14,Delivered,Online
+639,172,27,2025-12-19,Cancelled,Phone
+640,179,14,2025-12-12,Delivered,Retail Store
+641,257,15,2024-08-04,Delivered,Online
+642,111,9,2025-01-16,Shipped,Online
+643,254,27,2025-06-15,Delivered,Online
+644,21,33,2025-08-14,Delivered,Retail Store
+645,42,58,2025-08-13,Delivered,Phone
+646,148,22,2024-10-17,Delivered,Retail Store
+647,55,8,2025-10-19,Delivered,Online
+648,80,9,2024-11-03,Delivered,Online
+649,275,4,2024-11-13,Delivered,Online
+650,253,14,2025-10-04,Delivered,Phone
+651,171,6,2025-06-24,Delivered,Phone
+652,298,6,2025-09-06,Delivered,Online
+653,143,12,2024-06-05,Delivered,Online
+654,43,16,2024-10-07,Delivered,Online
+655,197,13,2024-11-24,Delivered,Retail Store
+656,157,27,2025-01-24,Delivered,Online
+657,23,17,2024-06-20,Delivered,Online
+658,244,12,2025-09-24,Delivered,Online
+659,99,7,2024-07-14,Delivered,Retail Store
+660,243,3,2025-11-18,Delivered,Retail Store
+661,21,14,2024-10-08,Delivered,Online
+662,154,10,2024-01-05,Delivered,Phone
+663,177,58,2024-03-12,Delivered,Retail Store
+664,228,13,2025-09-26,Delivered,Phone
+665,21,40,2024-11-11,Delivered,Online
+666,267,2,2024-03-02,Delivered,Retail Store
+667,162,6,2025-01-23,Processing,Online
+668,260,33,2025-10-14,Delivered,Online
+669,66,40,2025-03-18,Delivered,Online
+670,128,4,2025-04-17,Delivered,Retail Store
+671,65,15,2025-01-07,Shipped,Online
+672,39,15,2024-09-02,Delivered,Online
+673,49,14,2025-10-06,Delivered,Online
+674,275,13,2025-01-25,Delivered,Online
+675,41,8,2024-02-06,Delivered,Online
+676,113,40,2024-08-13,Delivered,Online
+677,214,8,2025-12-05,Delivered,Retail Store
+678,6,1,2025-07-27,Delivered,Online
+679,107,16,2025-05-26,Shipped,Online
+680,252,52,2025-08-20,Delivered,Online
+681,106,9,2025-10-04,Delivered,Online
+682,257,9,2025-09-02,Delivered,Retail Store
+683,47,45,2025-12-24,Delivered,Online
+684,174,33,2024-10-07,Delivered,Phone
+685,157,2,2025-01-28,Delivered,Retail Store
+686,196,17,2025-04-22,Cancelled,Retail Store
+687,91,4,2025-11-28,Delivered,Online
+688,257,52,2025-11-12,Delivered,Phone
+689,193,4,2025-01-30,Processing,Phone
+690,226,7,2024-12-13,Delivered,Online
+691,46,17,2025-03-28,Cancelled,Retail Store
+692,286,27,2025-10-28,Processing,Retail Store
+693,256,1,2025-04-07,Delivered,Retail Store
+694,157,40,2025-02-12,Delivered,Online
+695,263,10,2024-10-06,Delivered,Retail Store
+696,140,10,2025-10-18,Delivered,Phone
+697,10,37,2025-03-20,Delivered,Online
+698,109,13,2024-10-08,Delivered,Retail Store
+699,156,37,2025-03-02,Delivered,Online
+700,143,12,2024-06-27,Delivered,Online
+701,23,16,2025-10-22,Delivered,Online
+702,101,12,2025-12-06,Delivered,Retail Store
+703,37,16,2024-11-19,Cancelled,Online
+704,116,4,2024-11-06,Delivered,Retail Store
+705,120,33,2024-12-21,Delivered,Online
+706,215,56,2025-03-28,Delivered,Online
+707,47,14,2024-01-06,Delivered,Phone
+708,176,7,2025-09-25,Delivered,Online
+709,240,13,2025-04-25,Shipped,Online
+710,68,11,2025-12-28,Delivered,Retail Store
+711,23,3,2024-06-10,Delivered,Online
+712,156,2,2025-06-27,Delivered,Online
+713,245,52,2024-12-03,Delivered,Phone
+714,161,3,2024-02-06,Cancelled,Online
+715,16,12,2025-07-29,Delivered,Online
+716,214,13,2025-07-19,Delivered,Retail Store
+717,109,2,2024-07-17,Delivered,Online
+718,236,45,2025-10-04,Delivered,Online
+719,105,10,2024-12-25,Delivered,Online
+720,244,10,2025-08-02,Cancelled,Retail Store
+721,99,4,2025-11-30,Delivered,Phone
+722,43,40,2024-10-25,Delivered,Retail Store
+723,113,13,2025-10-28,Delivered,Online
+724,280,52,2025-11-18,Processing,Phone
+725,39,37,2025-06-14,Delivered,Phone
+726,128,5,2024-11-17,Processing,Online
+727,18,12,2024-10-07,Delivered,Online
+728,256,15,2025-09-17,Delivered,Online
+729,21,27,2024-03-22,Delivered,Phone
+730,52,8,2025-09-24,Delivered,Online
+731,206,1,2025-07-24,Delivered,Phone
+732,39,15,2025-10-14,Delivered,Online
+733,116,14,2025-10-19,Shipped,Online
+734,264,10,2025-01-18,Delivered,Online
+735,39,56,2024-12-15,Delivered,Retail Store
+736,299,8,2025-03-13,Delivered,Phone
+737,159,17,2025-10-08,Delivered,Online
+738,73,11,2025-01-05,Delivered,Online
+739,29,12,2025-07-27,Delivered,Retail Store
+740,229,37,2025-02-21,Delivered,Online
+741,140,33,2025-05-16,Shipped,Online
+742,81,16,2025-07-21,Delivered,Online
+743,25,13,2025-05-20,Processing,Online
+744,157,2,2024-08-09,Delivered,Phone
+745,141,22,2024-06-04,Delivered,Retail Store
+746,70,22,2025-07-08,Delivered,Online
+747,20,9,2024-09-28,Delivered,Retail Store
+748,133,10,2024-08-17,Cancelled,Online
+749,141,18,2024-10-21,Delivered,Online
+750,119,10,2024-07-28,Processing,Retail Store
+751,66,17,2024-09-05,Delivered,Online
+752,99,33,2024-08-08,Delivered,Online
+753,49,45,2024-11-17,Delivered,Online
+754,149,2,2025-01-26,Delivered,Online
+755,148,10,2024-12-08,Shipped,Phone
+756,65,14,2024-10-21,Cancelled,Online
+757,204,16,2025-12-19,Shipped,Phone
+758,114,9,2025-07-29,Delivered,Online
+759,115,18,2025-05-30,Delivered,Retail Store
+760,181,18,2025-06-15,Delivered,Online
+761,64,2,2025-05-05,Shipped,Retail Store
+762,171,2,2024-11-28,Delivered,Online
+763,212,27,2024-12-11,Processing,Online
+764,216,9,2024-11-05,Delivered,Online
+765,297,13,2025-12-30,Cancelled,Retail Store
+766,101,7,2024-10-15,Shipped,Online
+767,147,2,2025-08-03,Delivered,Online
+768,199,1,2025-09-05,Delivered,Online
+769,133,45,2025-07-22,Delivered,Online
+770,119,16,2024-11-15,Delivered,Retail Store
+771,94,9,2025-11-23,Delivered,Retail Store
+772,196,12,2025-09-20,Delivered,Online
+773,148,16,2025-11-05,Delivered,Online
+774,204,18,2025-07-25,Delivered,Online
+775,6,9,2024-10-12,Delivered,Phone
+776,175,4,2025-10-22,Delivered,Online
+777,177,52,2025-01-27,Shipped,Retail Store
+778,131,2,2024-01-01,Delivered,Retail Store
+779,228,58,2025-09-16,Delivered,Online
+780,234,4,2025-11-10,Delivered,Online
+781,227,45,2024-12-20,Delivered,Retail Store
+782,157,9,2025-11-23,Delivered,Online
+783,21,40,2025-12-13,Delivered,Retail Store
+784,18,40,2024-01-30,Delivered,Retail Store
+785,89,45,2025-04-25,Delivered,Retail Store
+786,116,37,2025-11-14,Delivered,Online
+787,218,18,2025-06-29,Delivered,Online
+788,212,33,2024-09-28,Cancelled,Retail Store
+789,257,13,2024-05-15,Delivered,Online
+790,86,10,2024-07-23,Delivered,Online
+791,176,37,2025-08-08,Shipped,Online
+792,104,18,2025-11-17,Shipped,Retail Store
+793,80,17,2024-12-06,Delivered,Online
+794,183,4,2024-02-04,Delivered,Phone
+795,267,10,2024-09-04,Delivered,Online
+796,111,13,2025-05-12,Delivered,Phone
+797,49,10,2024-10-27,Shipped,Phone
+798,49,7,2024-05-10,Shipped,Online
+799,210,52,2025-02-03,Delivered,Online
+800,63,58,2025-04-28,Delivered,Online
+801,105,1,2025-12-10,Delivered,Retail Store
+802,55,3,2025-06-28,Delivered,Retail Store
+803,53,37,2025-10-02,Delivered,Online
+804,113,37,2025-12-10,Delivered,Retail Store
+805,243,52,2025-04-06,Delivered,Online
+806,192,1,2024-11-15,Delivered,Phone
+807,91,15,2025-04-01,Delivered,Phone
+808,52,14,2024-12-31,Delivered,Online
+809,31,33,2025-10-28,Delivered,Phone
+810,248,2,2025-06-20,Delivered,Online
+811,113,33,2024-03-21,Delivered,Online
+812,258,14,2025-12-24,Cancelled,Retail Store
+813,111,14,2025-09-28,Delivered,Retail Store
+814,271,10,2025-11-25,Delivered,Online
+815,126,11,2025-10-12,Delivered,Online
+816,113,11,2025-11-25,Delivered,Online
+817,15,18,2024-08-18,Returned,Online
+818,106,52,2025-06-09,Delivered,Phone
+819,43,4,2025-02-09,Delivered,Online
+820,148,14,2025-03-06,Processing,Online
+821,257,10,2025-05-21,Shipped,Online
+822,115,5,2025-10-01,Delivered,Online
+823,101,33,2025-01-01,Delivered,Online
+824,113,6,2025-06-07,Delivered,Retail Store
+825,100,3,2024-10-27,Processing,Online
+826,138,58,2024-04-23,Delivered,Phone
+827,219,37,2025-11-29,Delivered,Online
+828,207,40,2025-11-04,Delivered,Online
+829,119,52,2024-11-26,Shipped,Retail Store
+830,47,7,2024-09-05,Delivered,Online
+831,199,56,2024-12-04,Delivered,Online
+832,93,22,2024-08-14,Delivered,Online
+833,173,22,2024-06-28,Delivered,Online
+834,145,6,2025-08-14,Cancelled,Retail Store
+835,257,13,2025-05-08,Delivered,Phone
+836,160,12,2024-05-02,Delivered,Online
+837,215,13,2025-02-20,Delivered,Phone
+838,238,8,2025-04-02,Delivered,Retail Store
+839,199,27,2025-04-12,Delivered,Online
+840,156,4,2025-10-08,Delivered,Retail Store
+841,119,18,2025-07-21,Delivered,Online
+842,40,7,2025-08-23,Delivered,Retail Store
+843,177,8,2024-09-27,Delivered,Retail Store
+844,262,6,2025-09-14,Delivered,Retail Store
+845,57,52,2024-11-26,Delivered,Online
+846,94,37,2025-09-16,Delivered,Online
+847,116,8,2024-10-02,Cancelled,Online
+848,224,13,2024-01-06,Delivered,Online
+849,208,58,2024-10-28,Delivered,Online
+850,101,22,2025-08-25,Delivered,Phone
+851,204,27,2025-08-06,Delivered,Online
+852,274,45,2024-04-23,Delivered,Phone
+853,224,58,2024-09-23,Delivered,Online
+854,63,15,2024-11-24,Delivered,Online
+855,277,14,2024-11-23,Delivered,Online
+856,111,17,2025-08-22,Shipped,Online
+857,150,56,2024-04-25,Delivered,Phone
+858,245,45,2025-04-21,Delivered,Online
+859,200,13,2025-03-18,Delivered,Online
+860,187,40,2025-08-11,Shipped,Online
+861,23,8,2024-11-18,Delivered,Online
+862,227,4,2024-11-28,Shipped,Online
+863,61,4,2025-01-24,Delivered,Online
+864,239,17,2025-09-07,Delivered,Online
+865,38,58,2025-07-24,Delivered,Phone
+866,286,11,2025-01-31,Delivered,Retail Store
+867,201,45,2025-10-28,Delivered,Online
+868,244,4,2025-07-23,Delivered,Online
+869,82,11,2025-10-04,Delivered,Online
+870,264,3,2024-04-04,Delivered,Online
+871,109,4,2025-09-20,Delivered,Retail Store
+872,91,4,2025-12-09,Delivered,Online
+873,46,5,2025-03-08,Delivered,Phone
+874,237,2,2024-12-05,Shipped,Online
+875,105,13,2025-12-01,Delivered,Online
+876,103,56,2024-07-09,Shipped,Retail Store
+877,117,5,2024-01-27,Delivered,Phone
+878,257,58,2025-05-31,Cancelled,Phone
+879,58,52,2025-04-05,Delivered,Phone
+880,111,33,2024-09-11,Delivered,Retail Store
+881,113,14,2025-02-03,Processing,Online
+882,148,45,2025-02-13,Delivered,Phone
+883,49,6,2025-01-13,Delivered,Online
+884,285,4,2024-05-23,Delivered,Online
+885,146,27,2025-12-01,Delivered,Retail Store
+886,49,2,2025-04-24,Delivered,Phone
+887,206,52,2025-11-18,Delivered,Online
+888,108,16,2025-11-11,Shipped,Phone
+889,75,37,2025-06-04,Shipped,Phone
+890,157,22,2024-12-03,Delivered,Online
+891,176,4,2024-08-13,Cancelled,Online
+892,178,22,2025-03-26,Shipped,Online
+893,189,6,2025-02-22,Delivered,Phone
+894,123,37,2024-09-16,Delivered,Phone
+895,202,9,2025-10-12,Delivered,Online
+896,51,11,2025-09-19,Delivered,Online
+897,223,40,2024-07-26,Delivered,Online
+898,95,18,2025-06-02,Delivered,Online
+899,34,37,2025-09-04,Delivered,Online
+900,162,8,2024-03-25,Delivered,Online
+901,258,7,2025-09-13,Delivered,Online
+902,267,40,2025-03-28,Delivered,Online
+903,249,22,2025-07-22,Delivered,Phone
+904,294,22,2024-08-17,Shipped,Online
+905,179,40,2025-03-11,Delivered,Retail Store
+906,264,16,2024-01-29,Delivered,Retail Store
+907,148,8,2025-08-18,Delivered,Phone
+908,23,45,2025-02-27,Delivered,Phone
+909,285,13,2025-01-31,Delivered,Online
+910,117,6,2024-09-15,Delivered,Online
+911,220,9,2025-10-25,Delivered,Retail Store
+912,257,27,2024-06-25,Delivered,Online
+913,119,2,2025-12-18,Cancelled,Phone
+914,137,27,2025-09-09,Processing,Phone
+915,113,56,2025-11-01,Shipped,Retail Store
+916,113,10,2025-07-13,Delivered,Online
+917,30,11,2024-05-25,Delivered,Retail Store
+918,202,7,2025-06-24,Cancelled,Online
+919,21,13,2024-11-06,Delivered,Phone
+920,140,37,2025-06-01,Delivered,Phone
+921,25,16,2024-12-12,Delivered,Retail Store
+922,41,1,2024-10-24,Processing,Retail Store
+923,194,33,2025-12-28,Delivered,Phone
+924,256,16,2025-05-10,Delivered,Online
+925,41,16,2024-06-11,Delivered,Online
+926,277,10,2025-02-11,Delivered,Online
+927,59,16,2025-02-05,Delivered,Online
+928,251,3,2024-10-23,Delivered,Retail Store
+929,119,17,2024-05-02,Delivered,Online
+930,49,12,2025-01-21,Delivered,Phone
+931,23,11,2024-07-07,Delivered,Online
+932,23,27,2025-06-14,Delivered,Retail Store
+933,70,58,2025-10-15,Delivered,Online
+934,91,13,2025-12-10,Delivered,Retail Store
+935,49,12,2025-11-10,Delivered,Online
+936,258,8,2025-12-28,Returned,Online
+937,113,37,2025-01-07,Delivered,Retail Store
+938,284,37,2025-12-26,Delivered,Online
+939,129,10,2025-07-09,Processing,Phone
+940,119,13,2024-10-18,Delivered,Online
+941,133,27,2025-09-17,Delivered,Retail Store
+942,4,3,2024-02-24,Delivered,Phone
+943,23,22,2025-09-30,Processing,Online
+944,150,4,2024-06-04,Delivered,Retail Store
+945,91,37,2025-06-05,Cancelled,Phone
+946,113,22,2024-06-23,Delivered,Retail Store
+947,167,13,2025-12-09,Processing,Online
+948,297,7,2025-06-27,Delivered,Phone
+949,182,3,2025-11-06,Delivered,Online
+950,191,13,2025-12-14,Delivered,Retail Store
+951,273,11,2024-06-30,Shipped,Phone
+952,26,56,2025-12-12,Delivered,Online
+953,257,33,2025-12-24,Cancelled,Phone
+954,273,40,2024-06-27,Cancelled,Online
+955,136,45,2024-08-06,Delivered,Phone
+956,292,22,2024-12-26,Cancelled,Retail Store
+957,116,10,2025-10-17,Delivered,Online
+958,289,6,2024-09-14,Delivered,Online
+959,117,52,2025-11-21,Processing,Online
+960,108,10,2025-05-06,Delivered,Online
+961,265,45,2025-05-06,Delivered,Online
+962,257,1,2024-06-01,Delivered,Retail Store
+963,148,27,2025-01-01,Delivered,Online
+964,64,33,2025-11-06,Delivered,Retail Store
+965,243,16,2024-05-11,Delivered,Online
+966,266,56,2025-11-08,Delivered,Online
+967,71,16,2025-02-07,Processing,Online
+968,82,13,2025-11-09,Delivered,Retail Store
+969,130,11,2024-08-16,Delivered,Retail Store
+970,59,7,2025-11-18,Cancelled,Online
+971,147,56,2025-05-31,Delivered,Retail Store
+972,271,13,2024-05-31,Delivered,Online
+973,8,18,2024-02-23,Delivered,Online
+974,91,52,2025-11-14,Delivered,Phone
+975,275,5,2024-12-01,Delivered,Online
+976,148,40,2025-08-01,Delivered,Retail Store
+977,176,16,2024-12-21,Delivered,Online
+978,99,37,2025-08-03,Delivered,Online
+979,148,2,2024-09-27,Delivered,Online
+980,141,5,2024-06-17,Delivered,Phone
+981,265,15,2025-11-06,Delivered,Retail Store
+982,216,22,2024-07-29,Delivered,Online
+983,68,1,2025-08-03,Delivered,Online
+984,113,15,2024-12-01,Returned,Retail Store
+985,237,8,2025-11-14,Delivered,Online
+986,284,13,2025-06-23,Delivered,Phone
+987,116,33,2025-11-16,Delivered,Retail Store
+988,286,16,2024-05-26,Delivered,Online
+989,49,13,2024-07-15,Delivered,Online
+990,132,7,2024-11-28,Delivered,Online
+991,257,16,2025-07-26,Delivered,Retail Store
+992,148,11,2024-11-20,Delivered,Online
+993,226,52,2024-05-31,Shipped,Retail Store
+994,128,6,2025-09-22,Shipped,Online
+995,30,17,2025-07-04,Delivered,Online
+996,233,58,2025-12-15,Delivered,Online
+997,106,4,2025-05-16,Delivered,Retail Store
+998,1,16,2025-05-31,Delivered,Online
+999,229,4,2024-11-14,Delivered,Online
+1000,157,22,2025-08-23,Delivered,Online
+1001,130,52,2025-01-27,Delivered,Retail Store
+1002,269,3,2025-04-14,Delivered,Retail Store
+1003,204,14,2025-09-27,Delivered,Retail Store
+1004,88,18,2025-08-01,Delivered,Online
+1005,93,14,2024-12-05,Delivered,Online
+1006,54,37,2024-12-14,Delivered,Online
+1007,136,40,2025-12-13,Delivered,Online
+1008,258,12,2025-11-10,Delivered,Online
+1009,49,6,2025-12-15,Delivered,Online
+1010,204,17,2025-06-06,Delivered,Online
+1011,257,16,2024-08-06,Delivered,Online
+1012,241,17,2024-08-22,Delivered,Retail Store
+1013,280,52,2025-08-22,Delivered,Phone
+1014,132,33,2025-06-05,Shipped,Retail Store
+1015,118,18,2025-04-01,Delivered,Phone
+1016,90,56,2025-12-12,Returned,Online
+1017,201,27,2025-12-25,Delivered,Retail Store
+1018,104,27,2025-12-01,Delivered,Online
+1019,67,11,2025-12-23,Processing,Online
+1020,193,9,2024-10-12,Delivered,Retail Store
+1021,227,7,2024-10-29,Delivered,Online
+1022,258,8,2025-11-03,Delivered,Retail Store
+1023,103,9,2024-09-17,Delivered,Online
+1024,279,9,2025-08-29,Delivered,Online
+1025,39,4,2025-08-03,Delivered,Online
+1026,61,22,2025-11-07,Delivered,Online
+1027,157,6,2024-12-02,Delivered,Retail Store
+1028,153,4,2025-04-19,Delivered,Retail Store
+1029,273,37,2025-10-16,Delivered,Online
+1030,119,52,2025-04-18,Delivered,Online
+1031,258,16,2025-08-19,Delivered,Online
+1032,50,11,2025-09-16,Delivered,Online
+1033,121,12,2024-01-23,Delivered,Online
+1034,272,6,2024-09-23,Delivered,Online
+1035,68,18,2025-12-16,Delivered,Online
+1036,153,16,2025-01-13,Cancelled,Phone
+1037,28,56,2024-04-13,Delivered,Online
+1038,4,17,2024-06-24,Delivered,Online
+1039,90,40,2025-08-30,Delivered,Online
+1040,239,45,2025-09-25,Delivered,Online
+1041,17,12,2024-03-16,Shipped,Online
+1042,219,56,2025-10-26,Delivered,Online
+1043,113,15,2025-12-30,Delivered,Online
+1044,174,2,2024-04-13,Delivered,Phone
+1045,132,11,2024-12-26,Delivered,Phone
+1046,84,33,2024-01-26,Delivered,Online
+1047,145,52,2025-02-14,Delivered,Retail Store
+1048,140,13,2025-05-19,Delivered,Retail Store
+1049,94,22,2024-05-16,Delivered,Retail Store
+1050,133,6,2024-03-08,Processing,Online
+1051,211,9,2025-01-16,Delivered,Online
+1052,66,9,2024-07-13,Delivered,Online
+1053,248,56,2025-07-22,Delivered,Phone
+1054,116,10,2024-12-05,Delivered,Online
+1055,244,1,2025-07-16,Delivered,Online
+1056,287,14,2025-08-25,Shipped,Online
+1057,30,14,2024-05-09,Delivered,Online
+1058,108,10,2025-10-08,Delivered,Online
+1059,248,10,2025-12-17,Delivered,Online
+1060,66,37,2025-11-07,Delivered,Online
+1061,70,37,2024-12-31,Delivered,Online
+1062,258,5,2025-11-28,Delivered,Online
+1063,212,7,2025-01-25,Processing,Retail Store
+1064,14,58,2024-09-15,Delivered,Retail Store
+1065,244,40,2025-12-14,Delivered,Online
+1066,72,9,2025-09-10,Processing,Retail Store
+1067,2,17,2025-05-09,Delivered,Online
+1068,157,14,2024-11-08,Delivered,Retail Store
+1069,299,1,2025-11-22,Delivered,Retail Store
+1070,66,33,2025-03-19,Shipped,Retail Store
+1071,246,14,2024-09-01,Delivered,Online
+1072,94,16,2025-09-06,Returned,Online
+1073,101,33,2025-10-31,Delivered,Retail Store
+1074,38,10,2025-04-10,Delivered,Online
+1075,257,3,2024-01-04,Delivered,Retail Store
+1076,108,13,2024-04-04,Delivered,Online
+1077,290,6,2024-03-29,Delivered,Online
+1078,38,52,2025-12-26,Delivered,Online
+1079,201,52,2025-05-06,Delivered,Retail Store
+1080,17,1,2024-11-11,Returned,Phone
+1081,256,17,2025-12-03,Delivered,Online
+1082,224,2,2024-05-02,Delivered,Retail Store
+1083,257,37,2024-02-26,Cancelled,Online
+1084,257,12,2024-03-17,Delivered,Online
+1085,54,17,2024-04-05,Delivered,Phone
+1086,99,6,2024-11-06,Delivered,Online
+1087,148,3,2025-06-11,Delivered,Online
+1088,221,14,2024-02-11,Delivered,Online
+1089,148,18,2025-01-20,Processing,Online
+1090,257,56,2025-10-07,Delivered,Online
+1091,237,8,2024-07-11,Delivered,Online
+1092,272,9,2024-10-21,Delivered,Phone
+1093,1,7,2024-04-27,Delivered,Retail Store
+1094,69,45,2024-09-12,Delivered,Online
+1095,233,14,2025-01-12,Delivered,Online
+1096,62,37,2025-03-17,Shipped,Retail Store
+1097,260,17,2025-04-16,Delivered,Online
+1098,94,40,2024-08-17,Shipped,Retail Store
+1099,49,17,2025-02-08,Delivered,Online
+1100,244,37,2025-12-17,Cancelled,Phone
+1101,287,52,2024-12-01,Delivered,Online
+1102,75,22,2024-10-05,Delivered,Online
+1103,129,16,2024-09-03,Delivered,Phone
+1104,69,14,2024-02-14,Delivered,Retail Store
+1105,214,2,2024-08-11,Delivered,Phone
+1106,70,56,2024-11-19,Delivered,Retail Store
+1107,260,8,2025-12-07,Processing,Online
+1108,37,7,2024-08-24,Delivered,Online
+1109,14,52,2024-07-28,Shipped,Online
+1110,111,6,2025-11-28,Delivered,Phone
+1111,116,58,2025-03-21,Delivered,Retail Store
+1112,49,37,2025-11-06,Delivered,Phone
+1113,212,10,2024-04-11,Delivered,Online
+1114,156,18,2025-10-23,Shipped,Retail Store
+1115,259,3,2024-09-04,Delivered,Online
+1116,21,7,2025-05-17,Delivered,Retail Store
+1117,29,15,2024-11-25,Delivered,Online
+1118,100,22,2025-10-14,Delivered,Retail Store
+1119,170,12,2025-10-28,Delivered,Retail Store
+1120,131,52,2025-05-17,Delivered,Online
+1121,2,13,2024-09-24,Delivered,Online
+1122,113,5,2024-05-05,Delivered,Online
+1123,115,27,2025-10-22,Delivered,Retail Store
+1124,241,9,2024-07-29,Shipped,Online
+1125,52,8,2025-04-30,Delivered,Online
+1126,211,37,2025-06-18,Delivered,Online
+1127,208,17,2025-01-12,Delivered,Online
+1128,258,8,2025-07-10,Delivered,Online
+1129,128,9,2025-01-28,Shipped,Online
+1130,46,2,2025-09-16,Delivered,Online
+1131,72,52,2024-08-09,Shipped,Online
+1132,243,15,2024-12-02,Delivered,Retail Store
+1133,177,2,2024-11-19,Delivered,Phone
+1134,262,7,2024-04-21,Shipped,Phone
+1135,148,27,2025-11-09,Delivered,Online
+1136,157,27,2025-06-20,Delivered,Online
+1137,257,52,2025-10-16,Delivered,Online
+1138,253,7,2025-11-23,Delivered,Retail Store
+1139,45,45,2025-07-02,Delivered,Online
+1140,113,45,2025-03-21,Delivered,Retail Store
+1141,280,2,2025-08-04,Delivered,Online
+1142,224,15,2025-01-30,Delivered,Phone
+1143,103,17,2024-02-23,Delivered,Online
+1144,150,17,2024-05-26,Shipped,Online
+1145,213,7,2025-10-25,Delivered,Online
+1146,156,10,2025-03-18,Delivered,Phone
+1147,167,37,2025-09-23,Delivered,Online
+1148,260,22,2025-11-15,Delivered,Phone
+1149,227,22,2024-11-13,Delivered,Phone
+1150,254,5,2024-08-16,Delivered,Online
+1151,175,52,2025-11-10,Delivered,Phone
+1152,159,27,2025-04-20,Processing,Retail Store
+1153,288,37,2025-12-04,Delivered,Online
+1154,157,5,2025-04-23,Delivered,Online
+1155,191,5,2025-12-03,Delivered,Retail Store
+1156,75,13,2024-07-15,Delivered,Online
+1157,1,17,2025-11-14,Delivered,Online
+1158,102,13,2024-10-17,Delivered,Retail Store
+1159,214,52,2024-02-25,Delivered,Retail Store
+1160,169,45,2024-12-10,Delivered,Retail Store
+1161,91,5,2025-11-22,Delivered,Retail Store
+1162,134,58,2025-10-31,Delivered,Online
+1163,23,37,2024-12-26,Delivered,Online
+1164,46,12,2024-11-17,Delivered,Online
+1165,29,6,2024-01-11,Delivered,Online
+1166,71,37,2025-11-04,Delivered,Online
+1167,94,45,2024-09-27,Cancelled,Phone
+1168,20,10,2024-06-01,Returned,Online
+1169,148,5,2025-12-25,Processing,Retail Store
+1170,258,22,2025-12-20,Delivered,Online
+1171,249,8,2025-10-28,Delivered,Phone
+1172,257,11,2024-06-30,Delivered,Online
+1173,117,4,2025-11-28,Delivered,Retail Store
+1174,7,5,2024-01-03,Delivered,Retail Store
+1175,32,37,2025-02-06,Delivered,Retail Store
+1176,147,5,2024-12-27,Delivered,Online
+1177,166,10,2025-12-10,Delivered,Phone
+1178,208,10,2024-09-13,Delivered,Online
+1179,105,17,2025-10-29,Delivered,Retail Store
+1180,12,52,2025-07-22,Delivered,Retail Store
+1181,137,5,2024-06-06,Delivered,Online
+1182,176,40,2025-01-03,Delivered,Online
+1183,90,6,2025-11-14,Delivered,Online
+1184,125,12,2025-02-07,Shipped,Retail Store
+1185,148,56,2025-06-28,Delivered,Phone
+1186,101,52,2025-10-18,Delivered,Phone
+1187,66,27,2025-02-03,Delivered,Online
+1188,109,16,2024-01-27,Delivered,Phone
+1189,192,58,2025-11-21,Delivered,Phone
+1190,59,11,2025-12-18,Delivered,Online
+1191,33,11,2025-06-22,Shipped,Online
+1192,245,17,2025-05-02,Delivered,Retail Store
+1193,257,52,2024-04-21,Delivered,Online
+1194,299,17,2025-11-30,Delivered,Online
+1195,113,18,2024-05-20,Delivered,Retail Store
+1196,148,6,2025-01-28,Delivered,Retail Store
+1197,288,11,2025-10-18,Delivered,Retail Store
+1198,272,14,2024-03-25,Returned,Online
+1199,259,11,2024-04-28,Delivered,Online
+1200,116,10,2024-07-05,Delivered,Phone
+1201,199,33,2024-08-15,Delivered,Retail Store
+1202,109,40,2025-06-11,Delivered,Online
+1203,52,4,2025-07-10,Delivered,Online
+1204,177,10,2025-10-03,Delivered,Online
+1205,49,40,2025-09-04,Delivered,Online
+1206,49,2,2025-12-15,Delivered,Retail Store
+1207,212,40,2025-10-27,Delivered,Online
+1208,274,22,2025-11-02,Cancelled,Phone
+1209,257,8,2024-03-18,Delivered,Online
+1210,94,33,2025-12-03,Delivered,Retail Store
+1211,257,52,2025-08-14,Delivered,Retail Store
+1212,257,6,2025-12-25,Delivered,Online
+1213,148,7,2025-05-19,Delivered,Phone
+1214,145,52,2025-12-17,Cancelled,Online
+1215,148,2,2024-12-04,Shipped,Online
+1216,152,37,2024-12-23,Delivered,Retail Store
+1217,235,9,2024-02-11,Cancelled,Online
+1218,154,12,2024-04-22,Shipped,Online
+1219,36,5,2025-11-12,Delivered,Online
+1220,3,3,2025-03-01,Delivered,Online
+1221,49,4,2024-10-12,Delivered,Online
+1222,227,3,2025-11-20,Delivered,Online
+1223,210,37,2025-11-03,Delivered,Online
+1224,56,18,2025-05-06,Delivered,Online
+1225,52,56,2024-04-02,Delivered,Online
+1226,157,7,2025-12-10,Delivered,Online
+1227,200,52,2025-05-23,Delivered,Phone
+1228,148,10,2025-06-10,Delivered,Online
+1229,163,16,2025-05-05,Delivered,Online
+1230,116,17,2024-11-13,Delivered,Phone
+1231,258,33,2025-11-01,Delivered,Retail Store
+1232,121,10,2025-03-09,Delivered,Online
+1233,132,15,2024-11-18,Delivered,Online
+1234,272,4,2025-02-26,Delivered,Online
+1235,39,15,2025-04-28,Delivered,Online
+1236,244,17,2025-08-19,Cancelled,Online
+1237,11,12,2025-08-01,Delivered,Online
+1238,136,11,2024-10-25,Delivered,Retail Store
+1239,119,3,2024-12-20,Delivered,Retail Store
+1240,95,33,2024-12-04,Delivered,Retail Store
+1241,70,22,2025-12-06,Delivered,Phone
+1242,232,27,2024-07-01,Delivered,Retail Store
+1243,273,17,2025-12-16,Returned,Retail Store
+1244,149,4,2025-11-22,Delivered,Online
+1245,156,15,2025-04-12,Delivered,Online
+1246,246,4,2025-07-07,Delivered,Online
+1247,184,56,2025-12-10,Delivered,Online
+1248,293,18,2024-04-10,Delivered,Online
+1249,257,9,2025-07-13,Delivered,Online
+1250,277,56,2025-07-06,Delivered,Online
+1251,150,27,2024-11-02,Delivered,Retail Store
+1252,49,17,2025-07-17,Delivered,Retail Store
+1253,172,8,2024-11-28,Delivered,Online
+1254,192,13,2025-01-30,Delivered,Retail Store
+1255,21,40,2025-09-11,Delivered,Retail Store
+1256,162,17,2024-01-27,Delivered,Online
+1257,49,8,2025-05-09,Shipped,Online
+1258,148,8,2025-06-06,Delivered,Phone
+1259,296,22,2025-06-23,Delivered,Online
+1260,296,58,2025-10-17,Delivered,Retail Store
+1261,209,11,2024-11-22,Delivered,Online
+1262,81,33,2025-11-23,Delivered,Online
+1263,256,16,2025-09-30,Processing,Phone
+1264,148,2,2025-09-27,Delivered,Phone
+1265,38,27,2025-03-08,Delivered,Online
+1266,148,8,2025-10-24,Delivered,Online
+1267,257,11,2024-12-01,Delivered,Phone
+1268,74,2,2025-05-11,Delivered,Online
+1269,157,56,2025-11-10,Delivered,Online
+1270,156,2,2025-07-30,Delivered,Online
+1271,46,9,2025-06-27,Delivered,Online
+1272,267,14,2025-09-18,Delivered,Online
+1273,148,56,2024-09-21,Cancelled,Retail Store
+1274,54,10,2025-03-04,Delivered,Online
+1275,4,14,2025-11-22,Delivered,Online
+1276,121,16,2025-05-04,Delivered,Online
+1277,52,4,2025-12-27,Delivered,Phone
+1278,39,13,2025-10-23,Delivered,Online
+1279,277,9,2024-01-14,Delivered,Phone
+1280,273,9,2024-05-29,Delivered,Retail Store
+1281,21,58,2025-07-21,Delivered,Online
+1282,190,17,2025-08-22,Delivered,Online
+1283,257,5,2024-10-19,Cancelled,Phone
+1284,294,27,2025-11-29,Delivered,Phone
+1285,193,1,2024-06-19,Delivered,Retail Store
+1286,148,3,2025-10-22,Delivered,Online
+1287,57,56,2025-04-17,Cancelled,Online
+1288,94,40,2024-02-06,Delivered,Retail Store
+1289,256,9,2025-07-28,Delivered,Phone
+1290,39,27,2025-04-06,Delivered,Online
+1291,225,16,2025-11-05,Delivered,Online
+1292,34,13,2025-09-04,Delivered,Online
+1293,157,17,2024-10-04,Delivered,Online
+1294,138,6,2025-02-05,Cancelled,Online
+1295,2,13,2024-03-05,Delivered,Online
+1296,190,37,2025-06-13,Delivered,Online
+1297,113,45,2024-04-05,Delivered,Online
+1298,94,37,2025-08-25,Delivered,Online
+1299,220,11,2025-11-28,Cancelled,Online
+1300,189,3,2025-09-13,Delivered,Retail Store
+1301,163,27,2025-08-28,Delivered,Online
+1302,116,5,2024-07-26,Delivered,Retail Store
+1303,118,17,2025-12-26,Processing,Online
+1304,157,12,2024-10-22,Delivered,Online
+1305,118,33,2025-09-16,Delivered,Online
+1306,46,12,2024-03-15,Delivered,Online
+1307,177,27,2024-05-28,Delivered,Online
+1308,282,17,2024-12-08,Delivered,Online
+1309,111,52,2024-07-17,Delivered,Online
+1310,280,8,2025-11-28,Processing,Phone
+1311,297,18,2025-09-06,Delivered,Phone
+1312,208,3,2024-11-03,Delivered,Phone
+1313,293,6,2025-12-04,Shipped,Phone
+1314,117,8,2024-02-14,Cancelled,Phone
+1315,157,9,2024-11-06,Processing,Retail Store
+1316,67,17,2025-12-01,Delivered,Online
+1317,41,56,2024-03-31,Delivered,Phone
+1318,161,3,2024-08-15,Delivered,Online
+1319,294,15,2025-11-21,Delivered,Online
+1320,290,13,2024-11-01,Processing,Online
+1321,89,15,2025-02-10,Delivered,Online
+1322,212,18,2024-03-31,Cancelled,Phone
+1323,212,4,2025-11-26,Shipped,Online
+1324,113,1,2025-09-07,Delivered,Retail Store
+1325,70,40,2024-11-19,Cancelled,Retail Store
+1326,223,2,2025-12-17,Delivered,Online
+1327,105,9,2025-12-12,Delivered,Phone
+1328,134,5,2025-04-27,Delivered,Online
+1329,166,1,2025-08-10,Delivered,Phone
+1330,258,40,2025-12-10,Cancelled,Online
+1331,286,27,2025-04-04,Processing,Phone
+1332,197,13,2025-11-24,Delivered,Online
+1333,230,16,2024-12-02,Delivered,Retail Store
+1334,153,40,2025-05-08,Cancelled,Online
+1335,223,1,2024-06-09,Delivered,Retail Store
+1336,77,2,2025-11-14,Delivered,Retail Store
+1337,7,33,2024-02-02,Processing,Online
+1338,142,3,2024-10-05,Delivered,Online
+1339,299,56,2025-11-12,Returned,Online
+1340,256,6,2025-09-04,Delivered,Phone
+1341,77,40,2025-09-14,Delivered,Online
+1342,53,40,2025-10-19,Cancelled,Online
+1343,3,14,2025-01-09,Delivered,Online
+1344,152,16,2025-04-19,Delivered,Retail Store
+1345,297,16,2025-06-14,Delivered,Retail Store
+1346,156,9,2025-05-12,Delivered,Phone
+1347,94,58,2024-05-10,Cancelled,Online
+1348,286,27,2025-12-07,Delivered,Retail Store
+1349,89,5,2025-04-02,Delivered,Online
+1350,73,17,2024-10-17,Delivered,Online
+1351,296,56,2024-02-28,Delivered,Phone
+1352,226,1,2025-12-01,Delivered,Phone
+1353,216,27,2025-04-25,Delivered,Phone
+1354,215,9,2025-10-12,Delivered,Online
+1355,280,16,2025-10-01,Delivered,Online
+1356,286,40,2024-06-05,Delivered,Online
+1357,232,15,2025-03-22,Cancelled,Online
+1358,66,10,2025-08-21,Delivered,Online
+1359,94,56,2024-05-30,Delivered,Online
+1360,286,45,2025-10-23,Delivered,Phone
+1361,65,8,2025-07-27,Shipped,Retail Store
+1362,72,12,2024-03-21,Shipped,Online
+1363,199,9,2025-11-22,Delivered,Retail Store
+1364,273,12,2025-03-14,Cancelled,Online
+1365,288,14,2024-10-08,Delivered,Online
+1366,202,58,2024-01-09,Cancelled,Phone
+1367,113,12,2024-05-26,Delivered,Online
+1368,157,13,2024-08-20,Delivered,Retail Store
+1369,156,6,2025-06-19,Cancelled,Retail Store
+1370,244,8,2025-09-30,Delivered,Online
+1371,148,16,2025-08-24,Cancelled,Retail Store
+1372,90,17,2025-08-13,Delivered,Online
+1373,193,17,2025-12-09,Delivered,Online
+1374,128,2,2024-07-11,Delivered,Online
+1375,145,16,2025-10-05,Shipped,Online
+1376,256,27,2025-10-12,Delivered,Phone
+1377,32,7,2024-06-17,Delivered,Online
+1378,52,6,2024-01-28,Delivered,Retail Store
+1379,257,7,2025-11-30,Processing,Online
+1380,202,27,2024-07-13,Delivered,Online
+1381,232,8,2025-01-01,Delivered,Online
+1382,35,15,2024-09-09,Delivered,Online
+1383,18,5,2024-01-15,Delivered,Online
+1384,134,14,2025-11-05,Processing,Retail Store
+1385,49,40,2024-12-17,Returned,Online
+1386,222,5,2025-01-16,Delivered,Phone
+1387,21,27,2024-07-06,Returned,Online
+1388,264,8,2025-05-05,Delivered,Retail Store
+1389,133,8,2024-11-18,Shipped,Phone
+1390,141,37,2024-10-20,Delivered,Online
+1391,239,14,2025-04-10,Cancelled,Online
+1392,117,37,2024-01-18,Delivered,Retail Store
+1393,131,1,2024-01-01,Delivered,Online
+1394,136,3,2024-06-16,Delivered,Online
+1395,284,15,2025-10-04,Delivered,Retail Store
+1396,69,6,2025-09-08,Delivered,Retail Store
+1397,131,8,2025-07-11,Shipped,Phone
+1398,191,6,2025-08-15,Delivered,Online
+1399,228,9,2025-09-22,Returned,Online
+1400,150,18,2025-02-09,Delivered,Online
+1401,244,14,2025-09-13,Delivered,Online
+1402,86,15,2025-03-12,Delivered,Online
+1403,200,1,2025-08-30,Delivered,Online
+1404,117,11,2024-08-28,Delivered,Phone
+1405,116,11,2025-03-21,Delivered,Phone
+1406,73,9,2025-12-23,Delivered,Online
+1407,8,58,2025-11-23,Delivered,Online
+1408,44,16,2025-11-29,Delivered,Online
+1409,38,4,2024-12-28,Cancelled,Phone
+1410,145,40,2025-03-21,Delivered,Online
+1411,90,10,2025-10-17,Delivered,Online
+1412,212,13,2025-07-07,Shipped,Online
+1413,148,3,2025-04-15,Processing,Retail Store
+1414,259,6,2024-10-30,Delivered,Online
+1415,206,17,2025-10-12,Delivered,Retail Store
+1416,285,40,2024-11-17,Delivered,Online
+1417,260,7,2025-04-18,Returned,Online
+1418,283,6,2025-03-08,Delivered,Online
+1419,46,4,2025-02-14,Delivered,Phone
+1420,119,14,2024-07-24,Delivered,Online
+1421,21,33,2024-10-11,Delivered,Online
+1422,21,3,2025-07-07,Cancelled,Retail Store
+1423,258,45,2025-06-07,Delivered,Retail Store
+1424,172,9,2025-05-22,Delivered,Retail Store
+1425,49,11,2025-09-02,Delivered,Phone
+1426,157,52,2025-04-07,Delivered,Retail Store
+1427,43,2,2025-04-13,Delivered,Online
+1428,265,58,2025-05-08,Delivered,Retail Store
+1429,99,16,2024-10-23,Delivered,Online
+1430,100,33,2024-09-23,Delivered,Phone
+1431,138,11,2025-09-05,Delivered,Online
+1432,55,15,2025-10-26,Delivered,Retail Store
+1433,237,22,2024-06-12,Delivered,Online
+1434,157,7,2024-11-18,Delivered,Online
+1435,119,56,2025-07-08,Delivered,Online
+1436,12,11,2025-11-01,Delivered,Online
+1437,21,8,2025-08-10,Delivered,Online
+1438,272,18,2024-04-25,Delivered,Online
+1439,101,18,2025-11-11,Delivered,Online
+1440,20,17,2025-03-29,Processing,Online
+1441,173,13,2025-03-15,Delivered,Retail Store
+1442,183,40,2024-04-24,Cancelled,Retail Store
+1443,23,6,2024-10-18,Delivered,Online
+1444,129,58,2025-09-21,Delivered,Online
+1445,59,14,2025-10-28,Delivered,Online
+1446,148,18,2024-12-15,Delivered,Phone
+1447,85,8,2025-10-10,Delivered,Online
+1448,244,22,2025-07-20,Delivered,Online
+1449,257,7,2024-06-30,Shipped,Online
+1450,41,18,2025-10-08,Processing,Retail Store
+1451,49,56,2025-10-09,Delivered,Phone
+1452,212,11,2024-05-25,Delivered,Retail Store
+1453,278,58,2025-12-19,Delivered,Retail Store
+1454,40,14,2025-11-08,Delivered,Online
+1455,52,1,2025-11-22,Returned,Retail Store
+1456,247,6,2025-06-30,Delivered,Online
+1457,157,1,2025-07-10,Delivered,Retail Store
+1458,299,22,2025-03-05,Delivered,Online
+1459,107,10,2025-08-08,Delivered,Online
+1460,93,33,2025-04-14,Delivered,Online
+1461,82,6,2025-12-01,Delivered,Online
+1462,252,6,2024-12-11,Delivered,Phone
+1463,22,18,2025-08-31,Shipped,Online
+1464,154,56,2024-07-13,Delivered,Online
+1465,298,8,2025-07-20,Delivered,Phone
+1466,113,13,2025-11-26,Delivered,Phone
+1467,56,37,2025-07-04,Shipped,Phone
+1468,42,33,2025-04-28,Delivered,Online
+1469,94,2,2024-12-15,Delivered,Online
+1470,246,2,2025-01-18,Delivered,Retail Store
+1471,119,52,2025-11-23,Delivered,Phone
+1472,277,37,2025-10-25,Delivered,Retail Store
+1473,148,12,2025-08-23,Delivered,Retail Store
+1474,148,5,2025-10-14,Delivered,Retail Store
+1475,157,13,2024-04-24,Delivered,Online
+1476,129,5,2025-10-17,Delivered,Online
+1477,212,12,2025-12-14,Delivered,Retail Store
+1478,94,58,2025-11-28,Delivered,Retail Store
+1479,134,3,2025-10-20,Delivered,Online
+1480,227,15,2024-10-31,Shipped,Retail Store
+1481,59,27,2025-05-20,Delivered,Online
+1482,233,7,2025-12-05,Delivered,Retail Store
+1483,58,14,2025-01-25,Delivered,Retail Store
+1484,101,11,2024-11-24,Delivered,Online
+1485,113,15,2024-03-30,Delivered,Phone
+1486,46,13,2025-09-11,Delivered,Online
+1487,148,37,2025-01-04,Delivered,Online
+1488,144,52,2025-06-13,Cancelled,Retail Store
+1489,229,40,2025-05-17,Delivered,Retail Store
+1490,21,22,2024-12-26,Delivered,Online
+1491,55,15,2025-10-07,Processing,Online
+1492,49,4,2025-06-14,Delivered,Retail Store
+1493,30,16,2025-01-07,Shipped,Online
+1494,39,12,2025-09-04,Delivered,Online
+1495,183,1,2025-05-31,Delivered,Online
+1496,233,5,2024-12-22,Shipped,Phone
+1497,73,40,2025-10-12,Delivered,Retail Store
+1498,113,40,2024-12-17,Delivered,Online
+1499,29,12,2025-12-07,Delivered,Online
+1500,148,52,2025-11-28,Shipped,Online
+1501,179,8,2025-04-20,Delivered,Online
+1502,93,27,2025-02-06,Delivered,Online
+1503,116,13,2025-10-27,Delivered,Online
+1504,77,37,2025-02-24,Delivered,Online
+1505,172,58,2024-07-28,Delivered,Online
+1506,48,5,2025-07-30,Cancelled,Online
+1507,41,11,2025-08-15,Delivered,Phone
+1508,273,33,2025-12-17,Cancelled,Phone
+1509,225,52,2024-11-23,Cancelled,Online
+1510,9,56,2025-10-29,Delivered,Online
+1511,246,7,2024-02-05,Delivered,Retail Store
+1512,6,4,2024-12-11,Delivered,Online
+1513,56,6,2025-06-15,Delivered,Online
+1514,81,6,2025-11-01,Shipped,Online
+1515,126,9,2024-01-08,Delivered,Online
+1516,111,33,2025-02-01,Delivered,Retail Store
+1517,149,45,2024-11-28,Delivered,Online
+1518,63,58,2025-12-05,Delivered,Online
+1519,63,13,2025-12-01,Delivered,Retail Store
+1520,157,13,2024-12-19,Processing,Online
+1521,148,16,2024-11-22,Delivered,Online
+1522,150,7,2024-11-13,Delivered,Online
+1523,129,16,2024-03-18,Delivered,Online
+1524,49,1,2024-07-19,Delivered,Online
+1525,46,13,2025-12-04,Delivered,Online
+1526,286,10,2024-05-12,Delivered,Online
+1527,274,33,2025-04-26,Delivered,Retail Store
+1528,46,4,2024-04-18,Delivered,Phone
+1529,204,27,2025-12-08,Delivered,Phone
+1530,295,14,2025-11-21,Delivered,Online
+1531,153,10,2025-12-01,Delivered,Online
+1532,213,52,2025-06-25,Processing,Phone
+1533,233,9,2024-08-23,Delivered,Online
+1534,49,45,2025-09-25,Delivered,Online
+1535,72,1,2024-04-23,Delivered,Online
+1536,221,5,2025-10-04,Shipped,Online
+1537,211,18,2025-10-24,Delivered,Online
+1538,79,2,2024-12-20,Delivered,Phone
+1539,30,3,2024-08-07,Delivered,Retail Store
+1540,94,9,2024-01-19,Delivered,Retail Store
+1541,116,13,2024-01-31,Cancelled,Retail Store
+1542,113,4,2025-10-28,Delivered,Online
+1543,66,52,2025-09-21,Delivered,Online
+1544,291,8,2025-02-25,Delivered,Online
+1545,227,11,2024-05-22,Delivered,Online
+1546,93,2,2025-10-11,Delivered,Online
+1547,44,15,2025-07-29,Delivered,Online
+1548,43,9,2025-11-01,Cancelled,Retail Store
+1549,66,45,2025-03-12,Delivered,Phone
+1550,113,11,2024-10-26,Delivered,Online
+1551,30,6,2025-06-24,Cancelled,Retail Store
+1552,244,56,2025-09-04,Delivered,Online
+1553,119,15,2025-05-13,Delivered,Retail Store
+1554,293,10,2024-07-08,Delivered,Online
+1555,86,10,2024-08-02,Delivered,Phone
+1556,49,6,2025-01-27,Delivered,Online
+1557,162,3,2024-07-19,Delivered,Online
+1558,103,17,2025-08-23,Shipped,Online
+1559,240,13,2025-11-03,Delivered,Retail Store
+1560,53,12,2025-06-03,Delivered,Retail Store
+1561,14,13,2025-12-26,Delivered,Retail Store
+1562,202,18,2024-04-17,Shipped,Retail Store
+1563,38,52,2025-11-09,Delivered,Online
+1564,294,9,2024-02-22,Delivered,Retail Store
+1565,103,17,2024-12-11,Delivered,Online
+1566,129,2,2025-04-24,Delivered,Online
+1567,157,16,2025-05-19,Delivered,Online
+1568,267,18,2024-08-30,Delivered,Retail Store
+1569,78,7,2024-10-27,Delivered,Online
+1570,256,16,2025-06-14,Delivered,Retail Store
+1571,273,5,2025-04-13,Delivered,Online
+1572,113,1,2024-01-05,Delivered,Online
+1573,46,17,2025-07-08,Delivered,Online
+1574,244,8,2025-06-10,Delivered,Online
+1575,163,8,2024-12-03,Delivered,Online
+1576,89,52,2025-09-28,Returned,Online
+1577,257,3,2024-05-20,Processing,Phone
+1578,225,11,2025-05-24,Delivered,Online
+1579,94,14,2025-01-13,Delivered,Online
+1580,60,15,2025-12-12,Delivered,Online
+1581,221,2,2025-05-07,Delivered,Online
+1582,260,58,2025-08-15,Delivered,Retail Store
+1583,295,17,2025-04-06,Shipped,Phone
+1584,48,40,2024-08-04,Delivered,Online
+1585,252,2,2025-10-01,Delivered,Retail Store
+1586,297,37,2025-10-21,Delivered,Online
+1587,105,58,2024-05-15,Delivered,Online
+1588,101,9,2025-07-25,Delivered,Online
+1589,127,11,2025-12-28,Delivered,Online
+1590,113,7,2024-05-13,Delivered,Retail Store
+1591,224,33,2025-04-20,Shipped,Online
+1592,231,18,2025-01-01,Delivered,Online
+1593,157,6,2024-10-21,Delivered,Online
+1594,193,16,2024-10-02,Shipped,Online
+1595,243,7,2024-03-23,Delivered,Retail Store
+1596,112,56,2024-08-17,Delivered,Online
+1597,80,12,2024-12-27,Delivered,Retail Store
+1598,262,8,2024-08-09,Delivered,Online
+1599,94,9,2024-07-29,Delivered,Retail Store
+1600,148,14,2025-02-08,Delivered,Phone
+1601,157,6,2024-10-07,Delivered,Phone
+1602,265,8,2025-01-19,Delivered,Online
+1603,111,2,2025-05-06,Delivered,Phone
+1604,195,13,2025-05-27,Delivered,Retail Store
+1605,113,5,2024-06-16,Delivered,Online
+1606,68,56,2025-05-30,Delivered,Online
+1607,220,27,2025-09-21,Delivered,Online
+1608,58,22,2025-08-13,Delivered,Online
+1609,113,4,2024-03-18,Delivered,Online
+1610,170,4,2025-08-09,Processing,Online
+1611,225,6,2024-12-28,Delivered,Phone
+1612,63,4,2024-12-22,Delivered,Retail Store
+1613,125,27,2024-05-23,Cancelled,Online
+1614,148,22,2024-11-02,Delivered,Phone
+1615,118,7,2025-09-28,Cancelled,Phone
+1616,187,17,2025-03-19,Delivered,Online
+1617,46,9,2024-12-25,Delivered,Online
+1618,213,13,2024-03-23,Delivered,Online
+1619,54,33,2025-11-10,Delivered,Retail Store
+1620,87,6,2025-01-19,Delivered,Retail Store
+1621,113,11,2024-09-25,Shipped,Online
+1622,208,52,2025-12-21,Delivered,Online
+1623,49,8,2025-12-27,Delivered,Online
+1624,133,9,2024-02-08,Delivered,Phone
+1625,5,15,2025-08-09,Delivered,Online
+1626,66,7,2024-10-12,Returned,Phone
+1627,59,9,2025-02-11,Processing,Online
+1628,235,27,2025-09-10,Cancelled,Retail Store
+1629,135,6,2025-09-22,Delivered,Online
+1630,117,56,2024-12-09,Delivered,Retail Store
+1631,148,58,2025-09-23,Delivered,Online
+1632,23,1,2024-01-13,Delivered,Online
+1633,157,2,2024-05-07,Delivered,Online
+1634,213,8,2024-10-27,Delivered,Phone
+1635,121,12,2025-10-29,Shipped,Online
+1636,244,3,2025-12-24,Delivered,Online
+1637,49,6,2025-09-08,Delivered,Online
+1638,116,8,2025-10-14,Delivered,Online
+1639,148,6,2024-11-15,Delivered,Online
+1640,118,11,2025-07-06,Delivered,Retail Store
+1641,60,40,2025-01-07,Delivered,Retail Store
+1642,153,58,2024-12-06,Delivered,Online
+1643,225,37,2025-07-12,Delivered,Online
+1644,113,37,2024-06-15,Processing,Online
+1645,252,3,2025-10-06,Delivered,Online
+1646,226,15,2024-08-26,Delivered,Phone
+1647,61,22,2025-12-13,Delivered,Phone
+1648,286,33,2025-02-28,Delivered,Online
+1649,120,3,2025-04-26,Delivered,Retail Store
+1650,69,9,2025-06-08,Delivered,Online
+1651,247,18,2024-03-18,Delivered,Online
+1652,156,9,2025-12-11,Shipped,Online
+1653,21,14,2025-09-05,Delivered,Online
+1654,113,14,2025-06-25,Delivered,Retail Store
+1655,156,6,2025-08-05,Delivered,Online
+1656,280,4,2025-12-08,Delivered,Phone
+1657,113,17,2024-01-16,Delivered,Online
+1658,191,7,2024-09-27,Delivered,Online
+1659,266,45,2024-09-30,Delivered,Retail Store
+1660,4,22,2025-07-18,Delivered,Retail Store
+1661,94,12,2024-12-26,Delivered,Retail Store
+1662,119,9,2025-04-01,Delivered,Phone
+1663,299,9,2025-06-08,Cancelled,Online
+1664,18,27,2025-02-16,Delivered,Phone
+1665,272,6,2025-11-13,Delivered,Online
+1666,288,1,2025-06-21,Delivered,Online
+1667,213,11,2025-07-15,Delivered,Retail Store
+1668,43,2,2024-09-17,Delivered,Phone
+1669,59,52,2025-09-19,Delivered,Online
+1670,93,37,2024-02-20,Delivered,Phone
+1671,286,37,2025-03-03,Delivered,Online
+1672,42,22,2024-07-28,Delivered,Online
+1673,251,45,2025-05-15,Delivered,Phone
+1674,206,8,2025-10-28,Delivered,Online
+1675,150,22,2025-09-27,Cancelled,Retail Store
+1676,3,8,2025-04-30,Delivered,Online
+1677,223,45,2025-10-29,Delivered,Retail Store
+1678,182,11,2025-05-08,Shipped,Online
+1679,26,3,2025-11-28,Delivered,Retail Store
+1680,166,27,2025-12-31,Delivered,Online
+1681,299,10,2025-06-21,Delivered,Online
+1682,148,5,2025-11-24,Delivered,Online
+1683,116,27,2024-03-19,Delivered,Online
+1684,293,8,2024-06-18,Cancelled,Online
+1685,244,56,2025-10-27,Delivered,Online
+1686,37,9,2025-11-08,Delivered,Retail Store
+1687,274,58,2024-02-18,Delivered,Online
+1688,208,10,2024-11-22,Delivered,Online
+1689,206,56,2025-05-29,Delivered,Retail Store
+1690,111,18,2025-12-10,Delivered,Phone
+1691,100,3,2025-09-14,Cancelled,Online
+1692,46,27,2024-02-26,Returned,Online
+1693,133,2,2024-02-13,Cancelled,Retail Store
+1694,91,37,2025-10-22,Shipped,Online
+1695,148,56,2025-10-21,Delivered,Online
+1696,298,37,2025-12-01,Returned,Online
+1697,131,12,2024-10-06,Delivered,Online
+1698,220,3,2025-08-26,Shipped,Online
+1699,101,13,2025-12-02,Processing,Online
+1700,113,58,2024-12-04,Delivered,Online
+1701,21,3,2025-06-27,Delivered,Online
+1702,215,5,2025-11-11,Delivered,Online
+1703,111,12,2025-09-22,Delivered,Online
+1704,257,58,2025-04-19,Cancelled,Phone
+1705,93,10,2025-07-24,Delivered,Phone
+1706,150,12,2025-07-15,Delivered,Online
+1707,113,6,2025-02-19,Delivered,Retail Store
+1708,203,4,2025-11-24,Delivered,Retail Store
+1709,119,13,2024-08-25,Delivered,Online
+1710,211,56,2024-04-02,Delivered,Online
+1711,53,22,2025-10-14,Delivered,Online
+1712,217,40,2024-11-06,Cancelled,Phone
+1713,277,22,2025-10-14,Delivered,Online
+1714,100,33,2025-09-13,Delivered,Online
+1715,218,16,2025-10-29,Delivered,Online
+1716,150,14,2024-11-16,Delivered,Online
+1717,79,18,2024-11-20,Processing,Online
+1718,119,27,2024-11-18,Cancelled,Online
+1719,1,8,2025-03-09,Delivered,Online
+1720,184,17,2025-12-27,Delivered,Retail Store
+1721,273,22,2025-07-02,Delivered,Retail Store
+1722,251,7,2025-02-03,Delivered,Online
+1723,260,40,2025-12-01,Cancelled,Phone
+1724,108,2,2024-08-31,Delivered,Online
+1725,129,10,2025-12-26,Delivered,Online
+1726,49,12,2025-08-17,Delivered,Online
+1727,286,45,2025-01-18,Delivered,Online
+1728,38,40,2025-02-27,Delivered,Retail Store
+1729,16,27,2025-11-25,Shipped,Retail Store
+1730,62,14,2025-11-13,Delivered,Online
+1731,78,6,2025-10-25,Delivered,Online
+1732,54,40,2025-04-06,Returned,Phone
+1733,204,10,2025-08-20,Delivered,Phone
+1734,143,5,2025-05-28,Delivered,Online
+1735,146,45,2025-02-08,Delivered,Retail Store
+1736,257,13,2024-10-04,Delivered,Retail Store
+1737,193,27,2024-09-04,Shipped,Online
+1738,21,13,2024-05-24,Delivered,Online
+1739,101,13,2025-10-08,Delivered,Retail Store
+1740,51,1,2025-09-04,Delivered,Online
+1741,21,12,2024-03-14,Delivered,Online
+1742,227,10,2025-08-25,Delivered,Retail Store
+1743,257,8,2024-03-06,Delivered,Online
+1744,52,11,2025-12-11,Delivered,Online
+1745,118,16,2025-04-19,Delivered,Phone
+1746,99,12,2024-08-15,Delivered,Online
+1747,286,9,2025-12-02,Delivered,Phone
+1748,208,33,2024-09-13,Shipped,Phone
+1749,128,8,2025-02-01,Delivered,Retail Store
+1750,41,3,2024-11-12,Delivered,Online
+1751,59,45,2025-09-05,Delivered,Retail Store
+1752,65,12,2025-12-15,Delivered,Online
+1753,38,7,2025-10-17,Delivered,Online
+1754,273,56,2024-07-02,Delivered,Phone
+1755,116,1,2025-07-15,Cancelled,Phone
+1756,130,22,2025-04-06,Delivered,Online
+1757,16,52,2025-12-24,Cancelled,Online
+1758,119,9,2025-10-07,Delivered,Phone
+1759,60,58,2024-10-05,Shipped,Online
+1760,23,18,2025-05-20,Delivered,Online
+1761,287,16,2025-12-02,Delivered,Online
+1762,171,18,2025-02-24,Shipped,Online
+1763,176,5,2024-08-13,Delivered,Online
+1764,46,22,2025-05-07,Delivered,Online
+1765,94,8,2025-04-10,Delivered,Online
+1766,299,40,2025-05-09,Delivered,Retail Store
+1767,38,2,2025-06-22,Delivered,Retail Store
+1768,192,40,2025-01-28,Shipped,Online
+1769,27,16,2024-03-06,Cancelled,Retail Store
+1770,41,52,2025-10-04,Delivered,Phone
+1771,119,5,2024-05-14,Delivered,Phone
+1772,224,14,2024-08-25,Delivered,Online
+1773,46,16,2024-11-22,Delivered,Online
+1774,49,37,2024-10-07,Delivered,Online
+1775,17,11,2025-08-01,Delivered,Phone
+1776,257,33,2025-11-16,Delivered,Online
+1777,113,13,2025-04-27,Delivered,Online
+1778,41,11,2024-03-06,Delivered,Online
+1779,148,10,2025-08-03,Processing,Online
+1780,200,45,2025-04-05,Returned,Online
+1781,116,12,2025-10-11,Cancelled,Retail Store
+1782,116,27,2025-04-08,Delivered,Phone
+1783,52,5,2024-10-02,Delivered,Phone
+1784,296,18,2025-03-24,Delivered,Online
+1785,121,33,2024-03-14,Delivered,Retail Store
+1786,74,13,2025-11-09,Processing,Online
+1787,39,52,2025-06-09,Delivered,Online
+1788,102,52,2025-10-08,Delivered,Online
+1789,64,11,2025-10-05,Delivered,Online
+1790,77,13,2025-10-28,Delivered,Online
+1791,197,22,2024-12-06,Shipped,Online
+1792,148,11,2025-05-03,Delivered,Online
+1793,116,40,2025-06-10,Delivered,Online
+1794,288,10,2024-10-19,Delivered,Online
+1795,148,33,2024-12-03,Delivered,Retail Store
+1796,148,11,2025-04-11,Delivered,Retail Store
+1797,58,9,2024-06-20,Delivered,Retail Store
+1798,54,11,2025-05-29,Cancelled,Retail Store
+1799,250,4,2024-06-21,Delivered,Retail Store
+1800,27,45,2024-11-23,Delivered,Online
+1801,61,5,2025-10-15,Delivered,Online
+1802,186,5,2024-02-18,Delivered,Online
+1803,94,7,2024-08-16,Delivered,Online
+1804,63,9,2024-09-06,Delivered,Phone
+1805,94,1,2025-03-29,Delivered,Online
+1806,75,16,2025-04-09,Delivered,Phone
+1807,108,8,2025-09-28,Delivered,Retail Store
+1808,288,22,2025-03-14,Shipped,Online
+1809,82,13,2025-09-29,Shipped,Retail Store
+1810,85,11,2025-05-24,Delivered,Online
+1811,260,7,2025-07-22,Shipped,Retail Store
+1812,168,7,2025-01-02,Cancelled,Online
+1813,113,16,2025-12-05,Delivered,Online
+1814,66,3,2025-11-15,Delivered,Phone
+1815,130,6,2025-12-23,Delivered,Retail Store
+1816,46,13,2024-05-05,Delivered,Online
+1817,176,58,2024-09-29,Delivered,Online
+1818,243,10,2025-10-07,Delivered,Online
+1819,204,22,2025-09-10,Delivered,Retail Store
+1820,157,4,2024-11-24,Delivered,Retail Store
+1821,15,8,2024-08-21,Delivered,Online
+1822,148,10,2024-10-28,Delivered,Online
+1823,271,10,2024-10-03,Delivered,Retail Store
+1824,262,18,2024-05-20,Shipped,Online
+1825,165,5,2024-08-27,Delivered,Retail Store
+1826,94,2,2024-09-24,Delivered,Online
+1827,157,18,2024-11-17,Delivered,Online
+1828,195,58,2025-12-21,Delivered,Online
+1829,94,40,2024-05-19,Delivered,Phone
+1830,134,14,2024-11-26,Delivered,Online
+1831,296,10,2024-05-05,Delivered,Retail Store
+1832,71,2,2025-05-06,Delivered,Retail Store
+1833,2,12,2025-10-10,Delivered,Retail Store
+1834,204,12,2025-08-13,Delivered,Retail Store
+1835,203,14,2024-12-14,Delivered,Phone
+1836,180,9,2025-02-18,Delivered,Online
+1837,181,4,2024-10-08,Shipped,Online
+1838,3,58,2025-10-15,Delivered,Online
+1839,38,18,2024-12-05,Delivered,Online
+1840,257,6,2025-11-06,Delivered,Online
+1841,148,5,2025-05-06,Delivered,Online
+1842,83,8,2025-09-11,Delivered,Retail Store
+1843,119,33,2024-08-17,Delivered,Online
+1844,157,1,2025-08-09,Delivered,Online
+1845,101,17,2024-08-28,Delivered,Online
+1846,44,33,2025-06-06,Delivered,Online
+1847,206,8,2025-03-26,Delivered,Online
+1848,165,9,2025-10-16,Cancelled,Phone
+1849,157,1,2025-02-28,Delivered,Online
+1850,199,17,2025-01-02,Delivered,Online
+1851,116,52,2024-09-03,Delivered,Online
+1852,35,14,2024-12-07,Delivered,Online
+1853,132,6,2025-02-12,Delivered,Retail Store
+1854,257,56,2024-07-03,Delivered,Online
+1855,63,9,2025-10-08,Delivered,Retail Store
+1856,258,4,2025-10-24,Delivered,Online
+1857,113,12,2024-06-15,Delivered,Online
+1858,100,5,2025-07-04,Delivered,Online
+1859,113,27,2025-12-07,Delivered,Online
+1860,249,14,2025-03-31,Delivered,Phone
+1861,52,7,2025-02-19,Delivered,Phone
+1862,220,22,2025-10-07,Delivered,Online
+1863,21,8,2025-08-13,Delivered,Retail Store
+1864,156,13,2025-08-06,Delivered,Retail Store
+1865,23,27,2025-01-12,Delivered,Retail Store
+1866,211,3,2024-10-10,Cancelled,Retail Store
+1867,212,15,2024-11-27,Delivered,Retail Store
+1868,190,14,2025-05-14,Delivered,Online
+1869,116,6,2024-12-08,Delivered,Retail Store
+1870,49,13,2025-10-16,Delivered,Online
+1871,25,13,2024-11-08,Delivered,Online
+1872,137,5,2024-03-26,Delivered,Online
+1873,227,18,2024-09-08,Delivered,Retail Store
+1874,63,18,2025-05-05,Delivered,Online
+1875,103,5,2024-08-03,Delivered,Online
+1876,107,10,2025-09-19,Delivered,Online
+1877,288,8,2025-12-15,Delivered,Retail Store
+1878,119,6,2025-01-15,Delivered,Retail Store
+1879,4,22,2025-02-27,Delivered,Online
+1880,214,1,2025-12-20,Delivered,Online
+1881,25,56,2025-11-20,Delivered,Phone
+1882,125,40,2025-12-07,Delivered,Retail Store
+1883,127,17,2024-05-20,Delivered,Retail Store
+1884,194,7,2024-05-27,Delivered,Retail Store
+1885,84,13,2024-03-06,Delivered,Retail Store
+1886,294,1,2025-06-16,Delivered,Phone
+1887,83,52,2025-02-01,Cancelled,Online
+1888,192,6,2025-12-10,Cancelled,Retail Store
+1889,102,27,2024-11-05,Processing,Phone
+1890,55,52,2025-07-10,Shipped,Phone
+1891,207,2,2024-07-07,Delivered,Online
+1892,91,12,2025-06-17,Delivered,Phone
+1893,146,4,2025-11-12,Delivered,Retail Store
+1894,38,11,2025-09-05,Delivered,Online
+1895,49,37,2025-08-26,Delivered,Phone
+1896,109,56,2025-02-02,Delivered,Online
+1897,119,45,2025-11-04,Delivered,Online
+1898,209,11,2024-12-06,Cancelled,Online
+1899,157,40,2025-06-27,Delivered,Online
+1900,157,6,2025-09-24,Delivered,Retail Store
+1901,150,18,2024-03-09,Delivered,Phone
+1902,49,11,2025-10-19,Delivered,Phone
+1903,98,12,2025-10-15,Delivered,Retail Store
+1904,94,1,2024-04-19,Delivered,Online
+1905,274,58,2024-05-08,Delivered,Online
+1906,41,11,2025-05-28,Delivered,Retail Store
+1907,30,40,2024-10-14,Shipped,Online
+1908,288,16,2025-03-03,Shipped,Retail Store
+1909,278,22,2025-11-25,Delivered,Online
+1910,113,2,2025-04-11,Delivered,Retail Store
+1911,82,12,2025-04-01,Delivered,Phone
+1912,253,8,2025-11-16,Returned,Retail Store
+1913,102,22,2025-12-06,Delivered,Phone
+1914,113,1,2024-06-04,Delivered,Online
+1915,256,18,2025-07-24,Processing,Online
+1916,134,4,2024-04-30,Delivered,Online
+1917,296,37,2025-01-31,Shipped,Retail Store
+1918,135,14,2024-05-22,Delivered,Online
+1919,296,10,2025-05-25,Delivered,Retail Store
+1920,94,11,2025-01-21,Delivered,Online
+1921,201,11,2025-04-21,Processing,Retail Store
+1922,157,17,2024-06-27,Delivered,Online
+1923,223,37,2025-10-01,Delivered,Retail Store
+1924,116,14,2024-03-31,Delivered,Online
+1925,146,52,2025-01-03,Delivered,Retail Store
+1926,33,7,2025-07-20,Delivered,Retail Store
+1927,158,5,2025-09-25,Delivered,Online
+1928,70,12,2025-04-11,Delivered,Retail Store
+1929,257,13,2025-06-05,Shipped,Online
+1930,188,13,2024-12-26,Shipped,Retail Store
+1931,54,17,2025-03-18,Shipped,Online
+1932,101,18,2024-10-29,Processing,Retail Store
+1933,103,5,2025-05-03,Delivered,Phone
+1934,274,10,2025-12-28,Delivered,Online
+1935,257,3,2025-02-09,Delivered,Online
+1936,21,9,2025-09-09,Delivered,Retail Store
+1937,168,22,2024-06-04,Delivered,Online
+1938,222,33,2024-08-31,Delivered,Online
+1939,63,1,2024-05-01,Delivered,Phone
+1940,46,13,2024-09-24,Delivered,Online
+1941,128,10,2025-12-29,Returned,Retail Store
+1942,176,37,2025-02-12,Cancelled,Online
+1943,234,9,2025-08-19,Cancelled,Online
+1944,263,37,2025-11-01,Shipped,Online
+1945,275,14,2025-09-23,Shipped,Online
+1946,94,33,2024-06-11,Delivered,Retail Store
+1947,299,2,2025-07-23,Delivered,Retail Store
+1948,247,9,2024-02-22,Delivered,Phone
+1949,270,11,2025-11-10,Delivered,Retail Store
+1950,150,11,2024-10-28,Delivered,Online
+1951,3,1,2024-12-17,Delivered,Phone
+1952,46,52,2025-04-20,Delivered,Retail Store
+1953,251,56,2025-03-22,Delivered,Phone
+1954,88,6,2024-06-19,Shipped,Retail Store
+1955,54,12,2025-11-14,Delivered,Online
+1956,193,10,2024-12-22,Delivered,Online
+1957,101,10,2024-07-10,Delivered,Online
+1958,122,13,2024-09-10,Delivered,Retail Store
+1959,78,14,2024-04-13,Delivered,Online
+1960,6,2,2025-12-25,Delivered,Online
+1961,285,2,2025-03-22,Delivered,Online
+1962,273,40,2024-08-11,Delivered,Online
+1963,148,2,2025-06-18,Delivered,Online
+1964,210,5,2025-01-10,Delivered,Retail Store
+1965,11,33,2024-10-19,Delivered,Phone
+1966,273,37,2024-06-30,Delivered,Online
+1967,232,15,2025-05-01,Delivered,Online
+1968,216,58,2025-05-30,Delivered,Online
+1969,125,12,2025-10-10,Delivered,Online
+1970,212,2,2025-04-08,Delivered,Online
+1971,113,16,2025-06-17,Delivered,Online
+1972,51,15,2025-06-17,Delivered,Online
+1973,196,10,2025-04-15,Delivered,Online
+1974,52,11,2024-02-19,Delivered,Online
+1975,2,18,2024-08-28,Delivered,Retail Store
+1976,212,45,2025-04-22,Delivered,Online
+1977,204,27,2025-08-05,Delivered,Retail Store
+1978,45,4,2024-09-20,Delivered,Phone
+1979,124,52,2025-06-25,Delivered,Retail Store
+1980,105,27,2025-05-22,Delivered,Online
+1981,41,17,2025-11-22,Delivered,Retail Store
+1982,65,16,2024-01-26,Delivered,Online
+1983,46,33,2025-12-04,Processing,Retail Store
+1984,233,14,2025-01-25,Delivered,Online
+1985,116,6,2024-04-09,Delivered,Online
+1986,296,14,2025-03-07,Delivered,Online
+1987,113,1,2025-06-06,Delivered,Online
+1988,256,6,2025-07-28,Delivered,Online
+1989,280,3,2025-07-23,Delivered,Online
+1990,201,58,2025-08-03,Delivered,Retail Store
+1991,262,27,2025-11-27,Delivered,Retail Store
+1992,43,18,2024-10-12,Shipped,Retail Store
+1993,196,11,2025-12-24,Delivered,Online
+1994,157,18,2025-06-15,Delivered,Online
+1995,49,33,2024-10-27,Shipped,Online
+1996,241,14,2024-10-11,Processing,Retail Store
+1997,83,2,2024-02-07,Delivered,Retail Store
+1998,220,11,2025-09-16,Delivered,Online
+1999,43,45,2025-05-08,Delivered,Retail Store
+2000,39,40,2025-12-15,Delivered,Online
+2001,268,6,2024-04-18,Delivered,Online
+2002,157,58,2025-04-22,Delivered,Retail Store
+2003,229,52,2025-09-09,Delivered,Online
+2004,185,22,2025-01-06,Delivered,Online
+2005,161,15,2024-06-29,Delivered,Retail Store
+2006,116,7,2025-10-04,Cancelled,Online
+2007,178,4,2024-10-03,Delivered,Online
+2008,266,18,2024-10-13,Delivered,Retail Store
+2009,257,5,2024-10-04,Delivered,Retail Store
+2010,109,27,2025-12-15,Delivered,Online
+2011,241,12,2025-11-11,Delivered,Online
+2012,171,58,2024-05-16,Delivered,Phone
+2013,83,6,2025-08-14,Delivered,Phone
+2014,186,52,2025-03-09,Delivered,Online
+2015,251,56,2025-10-24,Delivered,Retail Store
+2016,94,33,2024-10-14,Delivered,Online
+2017,55,56,2025-08-17,Delivered,Online
+2018,113,2,2025-09-18,Delivered,Retail Store
+2019,150,5,2025-01-27,Delivered,Online
+2020,223,17,2025-07-26,Delivered,Phone
+2021,243,14,2025-09-11,Delivered,Online
+2022,148,1,2024-12-19,Delivered,Online
+2023,93,37,2025-09-17,Delivered,Phone
+2024,123,1,2025-10-19,Shipped,Phone
+2025,288,56,2024-12-25,Delivered,Retail Store
+2026,283,4,2025-12-03,Delivered,Retail Store
+2027,92,12,2025-01-03,Delivered,Retail Store
+2028,271,11,2025-10-23,Delivered,Online
+2029,150,40,2024-03-14,Delivered,Online
+2030,256,8,2025-12-21,Delivered,Phone
+2031,154,2,2025-02-20,Delivered,Online
+2032,47,27,2025-07-16,Delivered,Phone
+2033,270,17,2025-07-30,Delivered,Online
+2034,169,52,2025-03-27,Delivered,Retail Store
+2035,206,8,2025-04-07,Shipped,Phone
+2036,117,14,2025-11-22,Processing,Online
+2037,228,37,2025-07-27,Delivered,Online
+2038,108,15,2024-07-13,Delivered,Phone
+2039,287,12,2025-05-06,Delivered,Online
+2040,129,7,2024-07-31,Delivered,Online
+2041,49,11,2025-03-03,Delivered,Phone
+2042,117,37,2024-02-02,Delivered,Phone
+2043,213,58,2024-10-12,Delivered,Phone
+2044,157,3,2025-06-03,Delivered,Online
+2045,119,52,2024-06-24,Delivered,Online
+2046,232,5,2025-06-15,Delivered,Online
+2047,157,27,2025-12-09,Delivered,Retail Store
+2048,90,37,2025-10-30,Delivered,Online
+2049,23,13,2024-03-31,Delivered,Online
+2050,138,10,2024-06-20,Shipped,Retail Store
+2051,7,6,2025-11-19,Processing,Online
+2052,203,16,2025-02-20,Delivered,Online
+2053,192,12,2024-12-23,Delivered,Phone
+2054,157,56,2025-04-07,Delivered,Retail Store
+2055,148,56,2025-03-18,Delivered,Phone
+2056,148,52,2025-12-26,Delivered,Online
+2057,113,58,2024-12-22,Delivered,Phone
+2058,217,2,2024-09-04,Shipped,Retail Store
+2059,268,3,2024-10-29,Returned,Online
+2060,21,2,2024-03-05,Delivered,Retail Store
+2061,206,45,2025-04-07,Delivered,Retail Store
+2062,215,45,2025-08-15,Delivered,Online
+2063,157,14,2025-04-05,Delivered,Online
+2064,113,13,2025-10-18,Delivered,Online
+2065,211,5,2025-10-13,Delivered,Online
+2066,108,13,2025-10-15,Delivered,Retail Store
+2067,32,8,2024-12-04,Delivered,Retail Store
+2068,21,1,2024-07-25,Delivered,Retail Store
+2069,56,5,2025-07-30,Delivered,Online
+2070,193,56,2025-06-08,Delivered,Retail Store
+2071,243,1,2024-02-14,Delivered,Phone
+2072,94,56,2025-05-03,Delivered,Phone
+2073,16,58,2025-05-30,Delivered,Retail Store
+2074,142,40,2025-01-25,Returned,Phone
+2075,259,1,2024-05-21,Shipped,Phone
+2076,258,22,2025-12-02,Delivered,Online
+2077,78,52,2025-06-17,Delivered,Online
+2078,157,56,2024-08-23,Delivered,Online
+2079,157,14,2024-07-25,Delivered,Retail Store
+2080,145,17,2025-10-29,Delivered,Online
+2081,257,6,2024-06-11,Delivered,Phone
+2082,211,58,2025-11-28,Delivered,Phone
+2083,132,45,2024-10-02,Delivered,Online
+2084,100,37,2024-12-18,Delivered,Online
+2085,89,10,2025-02-17,Cancelled,Online
+2086,116,8,2024-12-08,Delivered,Online
+2087,71,2,2024-06-05,Delivered,Online
+2088,131,5,2025-10-16,Delivered,Online
+2089,63,27,2025-11-09,Delivered,Online
+2090,30,2,2025-10-01,Delivered,Retail Store
+2091,257,8,2024-08-12,Delivered,Phone
+2092,101,1,2025-01-25,Delivered,Online
+2093,136,45,2024-03-18,Delivered,Phone
+2094,214,5,2025-11-30,Delivered,Online
+2095,290,58,2025-10-26,Delivered,Online
+2096,65,16,2025-09-13,Delivered,Online
+2097,150,27,2025-08-06,Delivered,Online
+2098,89,27,2025-03-06,Delivered,Online
+2099,73,11,2025-10-21,Delivered,Online
+2100,108,45,2024-11-06,Delivered,Retail Store
+2101,240,45,2024-07-28,Delivered,Online
+2102,157,37,2025-10-11,Delivered,Online
+2103,225,8,2025-09-21,Delivered,Retail Store
+2104,138,8,2025-02-14,Delivered,Retail Store
+2105,71,18,2024-10-23,Delivered,Online
+2106,218,12,2025-09-14,Processing,Online
+2107,175,8,2025-02-13,Delivered,Retail Store
+2108,172,16,2024-04-08,Delivered,Online
+2109,206,10,2025-11-24,Delivered,Retail Store
+2110,113,27,2024-11-20,Delivered,Retail Store
+2111,113,9,2025-08-09,Delivered,Online
+2112,204,12,2025-07-02,Delivered,Retail Store
+2113,299,8,2025-09-08,Delivered,Retail Store
+2114,21,7,2024-12-11,Delivered,Online
+2115,57,3,2024-10-05,Delivered,Online
+2116,113,8,2025-11-19,Delivered,Retail Store
+2117,257,1,2025-11-14,Delivered,Phone
+2118,49,11,2024-06-04,Delivered,Phone
+2119,23,17,2025-06-02,Delivered,Phone
+2120,57,6,2025-11-16,Delivered,Retail Store
+2121,274,33,2025-08-22,Delivered,Retail Store
+2122,113,15,2024-11-22,Cancelled,Retail Store
+2123,111,3,2025-04-21,Delivered,Online
+2124,8,5,2024-12-12,Delivered,Online
+2125,143,9,2024-04-12,Shipped,Phone
+2126,26,17,2025-11-06,Delivered,Online
+2127,119,13,2025-09-26,Delivered,Online
+2128,5,16,2025-03-07,Delivered,Phone
+2129,111,14,2025-10-08,Delivered,Retail Store
+2130,49,17,2025-02-22,Delivered,Online
+2131,21,6,2025-11-18,Delivered,Online
+2132,94,13,2025-08-25,Delivered,Retail Store
+2133,152,52,2025-08-01,Delivered,Online
+2134,204,15,2025-11-03,Delivered,Online
+2135,55,15,2025-11-21,Cancelled,Online
+2136,75,52,2025-02-11,Shipped,Phone
+2137,148,56,2025-05-26,Delivered,Online
+2138,254,3,2025-10-16,Delivered,Online
+2139,95,7,2024-09-16,Delivered,Retail Store
+2140,21,18,2024-03-31,Delivered,Online
+2141,133,11,2025-10-15,Delivered,Phone
+2142,105,2,2025-09-13,Processing,Online
+2143,101,56,2025-05-27,Delivered,Retail Store
+2144,121,37,2025-02-17,Delivered,Online
+2145,182,15,2025-08-24,Delivered,Retail Store
+2146,70,8,2024-10-09,Delivered,Online
+2147,295,4,2024-12-14,Delivered,Online
+2148,203,7,2025-03-25,Shipped,Online
+2149,261,4,2025-09-23,Delivered,Online
+2150,49,7,2025-12-21,Delivered,Online
+2151,113,6,2025-08-27,Processing,Phone
+2152,259,12,2025-04-12,Delivered,Retail Store
+2153,112,6,2025-05-23,Shipped,Retail Store
+2154,113,6,2025-10-30,Delivered,Online
+2155,64,8,2025-10-26,Delivered,Online
+2156,194,12,2024-01-03,Delivered,Online
+2157,105,2,2025-08-25,Delivered,Online
+2158,239,12,2025-03-12,Delivered,Online
+2159,119,12,2025-01-24,Delivered,Online
+2160,53,5,2025-07-08,Delivered,Online
+2161,166,14,2025-08-21,Processing,Phone
+2162,248,3,2025-12-17,Delivered,Online
+2163,245,22,2025-04-30,Delivered,Online
+2164,8,6,2024-03-21,Delivered,Online
+2165,30,12,2025-09-13,Cancelled,Online
+2166,201,9,2025-02-07,Delivered,Online
+2167,153,58,2025-04-01,Delivered,Phone
+2168,94,56,2025-07-09,Delivered,Online
+2169,119,5,2025-11-19,Delivered,Online
+2170,204,33,2025-11-09,Delivered,Online
+2171,295,1,2025-05-09,Delivered,Online
+2172,71,22,2024-10-27,Delivered,Online
+2173,157,4,2025-09-20,Delivered,Phone
+2174,158,6,2025-12-28,Cancelled,Phone
+2175,94,56,2024-07-06,Delivered,Online
+2176,24,56,2025-04-28,Processing,Retail Store
+2177,125,9,2024-06-24,Delivered,Retail Store
+2178,264,27,2025-06-15,Cancelled,Online
+2179,257,2,2025-10-25,Shipped,Retail Store
+2180,43,14,2025-04-27,Cancelled,Retail Store
+2181,50,40,2025-08-25,Shipped,Online
+2182,232,40,2025-10-10,Cancelled,Phone
+2183,206,6,2025-11-04,Delivered,Online
+2184,65,27,2024-12-03,Delivered,Retail Store
+2185,224,27,2024-11-26,Delivered,Online
+2186,8,52,2024-06-21,Processing,Retail Store
+2187,150,2,2025-12-11,Delivered,Retail Store
+2188,255,11,2025-11-24,Delivered,Retail Store
+2189,43,5,2025-09-26,Delivered,Retail Store
+2190,113,7,2024-01-20,Delivered,Retail Store
+2191,248,8,2024-04-10,Delivered,Online
+2192,62,8,2024-12-19,Delivered,Online
+2193,10,18,2025-10-25,Delivered,Retail Store
+2194,43,58,2024-05-15,Delivered,Retail Store
+2195,21,9,2025-08-24,Delivered,Retail Store
+2196,192,3,2025-05-30,Delivered,Retail Store
+2197,70,52,2024-03-26,Delivered,Online
+2198,76,16,2024-03-11,Delivered,Retail Store
+2199,179,14,2024-12-30,Delivered,Retail Store
+2200,183,5,2025-03-18,Delivered,Retail Store
+2201,113,14,2025-01-02,Delivered,Online
+2202,116,2,2025-12-01,Delivered,Online
+2203,21,16,2024-08-09,Shipped,Online
+2204,41,4,2024-09-05,Delivered,Online
+2205,16,13,2025-09-10,Delivered,Online
+2206,132,6,2024-06-08,Shipped,Retail Store
+2207,232,8,2025-11-16,Delivered,Online
+2208,175,27,2025-07-19,Delivered,Online
+2209,23,16,2025-07-28,Processing,Online
+2210,237,10,2025-02-15,Delivered,Retail Store
+2211,15,12,2025-05-22,Delivered,Retail Store
+2212,237,4,2024-01-19,Delivered,Retail Store
+2213,191,5,2024-01-13,Delivered,Online
+2214,273,22,2024-11-04,Shipped,Online
+2215,238,8,2024-10-15,Delivered,Retail Store
+2216,96,10,2025-12-13,Delivered,Online
+2217,119,22,2025-10-23,Cancelled,Online
+2218,230,5,2025-10-17,Delivered,Online
+2219,184,22,2025-11-20,Delivered,Retail Store
+2220,257,14,2024-01-13,Delivered,Online
+2221,227,2,2025-05-12,Delivered,Online
+2222,162,10,2025-07-18,Delivered,Online
+2223,49,18,2025-11-10,Shipped,Online
+2224,94,3,2024-02-12,Shipped,Phone
+2225,4,56,2024-11-28,Delivered,Phone
+2226,212,37,2025-04-13,Delivered,Phone
+2227,223,33,2025-12-12,Delivered,Online
+2228,1,56,2024-10-08,Delivered,Phone
+2229,124,4,2024-10-05,Delivered,Retail Store
+2230,235,1,2025-04-10,Delivered,Phone
+2231,290,6,2025-09-21,Delivered,Online
+2232,50,12,2025-11-03,Delivered,Online
+2233,17,27,2024-01-28,Delivered,Online
+2234,22,17,2025-07-09,Delivered,Online
+2235,265,13,2024-10-07,Delivered,Online
+2236,221,52,2025-03-31,Shipped,Retail Store
+2237,59,4,2025-01-10,Delivered,Phone
+2238,11,10,2024-04-05,Delivered,Phone
+2239,67,17,2025-01-02,Delivered,Online
+2240,133,1,2025-11-27,Delivered,Retail Store
+2241,21,22,2025-09-24,Delivered,Online
+2242,179,15,2025-07-01,Delivered,Online
+2243,140,7,2025-05-18,Delivered,Retail Store
+2244,113,9,2025-04-09,Delivered,Phone
+2245,38,15,2025-03-11,Delivered,Online
+2246,81,13,2024-11-05,Delivered,Online
+2247,108,8,2024-01-06,Delivered,Online
+2248,286,5,2025-12-13,Delivered,Online
+2249,287,45,2024-04-23,Delivered,Retail Store
+2250,289,3,2025-09-30,Delivered,Online
+2251,46,10,2024-07-16,Delivered,Online
+2252,257,7,2025-12-04,Delivered,Online
+2253,294,8,2025-10-05,Delivered,Online
+2254,220,45,2025-10-25,Returned,Retail Store
+2255,293,58,2024-11-02,Delivered,Online
+2256,71,7,2025-10-28,Delivered,Retail Store
+2257,232,45,2024-07-27,Delivered,Online
+2258,260,56,2025-10-08,Delivered,Online
+2259,158,22,2025-10-01,Delivered,Phone
+2260,226,4,2025-07-09,Shipped,Phone
+2261,116,17,2024-01-25,Delivered,Online
+2262,21,13,2025-10-17,Delivered,Online
+2263,49,8,2025-02-06,Delivered,Online
+2264,10,17,2025-03-22,Delivered,Online
+2265,157,8,2025-09-04,Delivered,Phone
+2266,244,9,2025-08-11,Delivered,Online
+2267,49,33,2025-05-08,Delivered,Online
+2268,257,56,2024-07-29,Delivered,Online
+2269,203,33,2025-08-14,Delivered,Retail Store
+2270,257,37,2024-11-23,Delivered,Online
+2271,296,18,2024-10-24,Delivered,Online
+2272,128,40,2024-05-29,Delivered,Retail Store
+2273,101,1,2025-12-26,Delivered,Online
+2274,148,5,2025-01-16,Delivered,Online
+2275,18,17,2025-10-31,Delivered,Retail Store
+2276,174,11,2024-07-21,Delivered,Online
+2277,116,16,2025-01-29,Delivered,Online
+2278,271,13,2024-03-06,Delivered,Online
+2279,38,16,2024-10-25,Delivered,Online
+2280,163,14,2025-12-23,Delivered,Retail Store
+2281,111,5,2025-02-06,Delivered,Phone
+2282,206,13,2025-11-23,Delivered,Online
+2283,140,58,2025-10-10,Delivered,Online
+2284,157,1,2024-12-20,Delivered,Phone
+2285,260,5,2025-08-22,Delivered,Phone
+2286,94,6,2025-01-08,Delivered,Retail Store
+2287,157,56,2024-10-20,Delivered,Online
+2288,258,37,2025-08-15,Delivered,Phone
+2289,289,2,2025-08-07,Delivered,Online
+2290,230,13,2024-10-22,Delivered,Online
+2291,124,45,2025-11-28,Delivered,Retail Store
+2292,136,45,2025-03-03,Delivered,Online
+2293,101,56,2025-05-29,Shipped,Online
+2294,143,18,2025-10-20,Shipped,Online
+2295,113,1,2024-12-05,Delivered,Online
+2296,248,11,2024-10-10,Delivered,Phone
+2297,156,5,2025-05-11,Delivered,Retail Store
+2298,250,1,2025-11-04,Cancelled,Retail Store
+2299,274,33,2025-06-12,Delivered,Phone
+2300,66,11,2025-11-11,Delivered,Phone
+2301,18,7,2025-12-11,Delivered,Online
+2302,197,1,2024-08-26,Delivered,Online
+2303,100,7,2024-01-14,Delivered,Online
+2304,212,3,2024-11-06,Delivered,Phone
+2305,157,5,2024-06-14,Delivered,Online
+2306,15,11,2025-02-02,Delivered,Retail Store
+2307,129,4,2025-10-05,Delivered,Online
+2308,116,13,2024-01-31,Delivered,Online
+2309,107,12,2025-11-04,Delivered,Retail Store
+2310,63,14,2024-12-06,Delivered,Online
+2311,154,58,2025-12-07,Delivered,Online
+2312,112,58,2025-11-07,Shipped,Phone
+2313,119,13,2025-03-01,Delivered,Retail Store
+2314,273,37,2024-06-12,Delivered,Online
+2315,15,6,2025-08-19,Processing,Online
+2316,215,22,2024-11-06,Processing,Retail Store
+2317,273,18,2024-05-18,Delivered,Online
+2318,121,27,2024-02-25,Delivered,Online
+2319,57,40,2024-12-22,Delivered,Retail Store
+2320,139,16,2025-11-28,Delivered,Retail Store
+2321,49,11,2025-01-28,Delivered,Online
+2322,119,9,2025-12-01,Delivered,Online
+2323,159,5,2025-01-22,Delivered,Online
+2324,176,15,2025-05-26,Delivered,Online
+2325,59,58,2025-12-11,Cancelled,Online
+2326,109,17,2024-12-06,Delivered,Online
+2327,196,37,2024-08-31,Delivered,Online
+2328,294,18,2025-07-23,Delivered,Online
+2329,210,16,2024-12-15,Shipped,Online
+2330,212,13,2025-11-23,Delivered,Online
+2331,137,1,2025-10-05,Delivered,Online
+2332,164,6,2024-12-03,Delivered,Phone
+2333,179,27,2025-02-25,Delivered,Online
+2334,215,2,2025-07-26,Delivered,Online
+2335,18,12,2025-11-27,Delivered,Phone
+2336,226,56,2025-03-30,Delivered,Retail Store
+2337,100,56,2025-05-23,Delivered,Online
+2338,88,17,2025-08-25,Delivered,Phone
+2339,155,9,2025-03-23,Delivered,Online
+2340,266,40,2024-10-09,Cancelled,Phone
+2341,264,45,2025-09-16,Delivered,Online
+2342,42,7,2025-11-12,Delivered,Retail Store
+2343,257,27,2024-09-28,Cancelled,Online
+2344,161,56,2024-03-06,Delivered,Phone
+2345,113,6,2024-10-28,Delivered,Phone
+2346,21,12,2024-10-04,Delivered,Retail Store
+2347,148,11,2025-05-01,Delivered,Online
+2348,70,5,2024-12-23,Delivered,Online
+2349,119,3,2025-06-28,Returned,Online
+2350,40,17,2025-05-31,Delivered,Online
+2351,295,13,2025-02-23,Delivered,Online
+2352,46,10,2024-05-13,Delivered,Online
+2353,49,12,2025-03-11,Delivered,Phone
+2354,148,2,2025-10-20,Processing,Online
+2355,142,8,2025-06-09,Delivered,Online
+2356,51,17,2025-12-12,Delivered,Online
+2357,159,10,2025-11-29,Delivered,Online
+2358,119,2,2024-04-26,Delivered,Retail Store
+2359,218,14,2025-07-03,Cancelled,Online
+2360,148,1,2025-09-20,Delivered,Online
+2361,286,37,2024-05-02,Delivered,Retail Store
+2362,223,40,2025-10-13,Delivered,Online
+2363,77,12,2025-05-09,Delivered,Online
+2364,172,12,2024-05-09,Delivered,Retail Store
+2365,235,8,2025-12-01,Returned,Retail Store
+2366,234,10,2025-09-03,Delivered,Retail Store
+2367,104,9,2024-06-30,Delivered,Phone
+2368,62,3,2025-09-17,Cancelled,Online
+2369,257,27,2024-06-14,Delivered,Online
+2370,61,2,2024-12-28,Delivered,Phone
+2371,223,8,2024-05-27,Delivered,Online
+2372,27,4,2025-07-07,Delivered,Online
+2373,120,15,2025-01-06,Delivered,Online
+2374,126,10,2025-08-18,Delivered,Online
+2375,179,13,2025-12-25,Delivered,Retail Store
+2376,261,18,2025-06-17,Delivered,Online
+2377,264,2,2024-05-26,Cancelled,Phone
+2378,54,58,2024-11-02,Processing,Online
+2379,258,17,2025-09-19,Delivered,Online
+2380,195,3,2025-07-19,Delivered,Retail Store
+2381,156,33,2025-09-24,Shipped,Retail Store
+2382,209,6,2025-10-25,Delivered,Online
+2383,33,8,2025-12-24,Processing,Online
+2384,239,17,2025-07-04,Delivered,Online
+2385,199,14,2025-04-17,Delivered,Online
+2386,12,27,2024-10-02,Delivered,Retail Store
+2387,93,18,2024-11-08,Delivered,Retail Store
+2388,154,3,2025-10-27,Delivered,Online
+2389,36,5,2025-12-28,Delivered,Online
+2390,6,40,2024-11-06,Delivered,Online
+2391,14,56,2024-09-01,Delivered,Retail Store
+2392,121,5,2025-12-21,Delivered,Phone
+2393,251,17,2025-09-09,Delivered,Online
+2394,113,15,2024-11-28,Delivered,Online
+2395,74,8,2024-09-03,Delivered,Online
+2396,246,3,2024-01-28,Delivered,Online
+2397,103,10,2025-07-01,Delivered,Retail Store
+2398,212,16,2025-11-03,Delivered,Online
+2399,257,4,2024-08-04,Processing,Phone
+2400,148,22,2025-05-15,Shipped,Online
+2401,132,9,2025-12-29,Delivered,Online
+2402,43,1,2025-01-01,Delivered,Online
+2403,23,4,2025-02-28,Delivered,Online
+2404,145,45,2025-03-08,Delivered,Online
+2405,271,17,2024-06-28,Cancelled,Online
+2406,93,9,2025-11-23,Delivered,Online
+2407,46,8,2025-05-23,Cancelled,Online
+2408,225,17,2024-07-31,Delivered,Online
+2409,207,3,2025-12-15,Delivered,Phone
+2410,241,52,2024-12-16,Delivered,Online
+2411,55,16,2025-11-11,Delivered,Online
+2412,258,6,2025-06-24,Delivered,Online
+2413,94,52,2024-03-27,Delivered,Retail Store
+2414,6,45,2025-05-27,Shipped,Phone
+2415,54,37,2024-11-16,Delivered,Online
+2416,271,40,2025-06-10,Delivered,Phone
+2417,182,3,2025-04-04,Delivered,Online
+2418,173,12,2025-02-06,Delivered,Retail Store
+2419,183,4,2025-08-10,Delivered,Online
+2420,123,16,2025-12-29,Delivered,Online
+2421,288,17,2024-09-25,Delivered,Online
+2422,289,8,2025-08-19,Delivered,Online
+2423,258,45,2025-09-26,Delivered,Retail Store
+2424,136,18,2024-12-02,Shipped,Retail Store
+2425,32,45,2025-10-27,Delivered,Retail Store
+2426,114,1,2025-02-19,Delivered,Online
+2427,208,45,2024-01-15,Delivered,Retail Store
+2428,116,40,2025-12-31,Delivered,Retail Store
+2429,49,10,2025-07-29,Delivered,Phone
+2430,113,9,2025-11-24,Delivered,Online
+2431,137,56,2025-08-14,Delivered,Online
+2432,256,9,2025-08-20,Delivered,Phone
+2433,272,15,2024-02-03,Delivered,Retail Store
+2434,217,40,2025-11-11,Delivered,Online
+2435,113,7,2025-02-21,Delivered,Online
+2436,108,52,2025-02-13,Delivered,Online
+2437,68,58,2025-11-23,Delivered,Retail Store
+2438,6,7,2024-10-17,Delivered,Retail Store
+2439,172,16,2024-12-25,Processing,Retail Store
+2440,147,33,2025-12-28,Delivered,Retail Store
+2441,294,13,2025-10-04,Delivered,Retail Store
+2442,37,37,2025-12-17,Delivered,Retail Store
+2443,248,27,2024-07-21,Delivered,Online
+2444,153,27,2025-02-28,Processing,Online
+2445,116,56,2024-12-19,Delivered,Online
+2446,179,52,2025-05-09,Delivered,Retail Store
+2447,257,18,2025-08-04,Delivered,Online
+2448,95,5,2025-04-25,Delivered,Online
+2449,103,7,2025-09-02,Delivered,Online
+2450,14,3,2024-06-02,Delivered,Online
+2451,125,58,2025-12-22,Delivered,Phone
+2452,63,13,2024-03-07,Delivered,Online
+2453,118,7,2025-03-28,Cancelled,Retail Store
+2454,199,16,2025-11-11,Delivered,Retail Store
+2455,190,4,2025-07-04,Processing,Online
+2456,252,56,2025-04-04,Delivered,Phone
+2457,217,11,2025-12-29,Delivered,Phone
+2458,296,18,2025-07-20,Delivered,Online
+2459,87,12,2024-12-26,Delivered,Retail Store
+2460,72,33,2025-06-07,Delivered,Retail Store
+2461,82,8,2025-07-15,Delivered,Online
+2462,70,18,2025-12-26,Delivered,Online
+2463,268,7,2025-08-24,Delivered,Online
+2464,183,6,2024-03-24,Delivered,Retail Store
+2465,194,11,2025-12-16,Cancelled,Online
+2466,20,4,2024-12-31,Delivered,Retail Store
+2467,206,1,2025-10-05,Delivered,Online
+2468,49,16,2025-04-21,Delivered,Online
+2469,257,15,2024-12-28,Delivered,Online
+2470,210,12,2024-12-05,Delivered,Online
+2471,30,16,2025-07-18,Delivered,Online
+2472,257,6,2025-12-25,Delivered,Phone
+2473,31,5,2025-08-01,Delivered,Online
+2474,19,58,2025-06-18,Delivered,Phone
+2475,148,15,2025-03-23,Delivered,Online
+2476,296,45,2025-02-28,Delivered,Online
+2477,250,16,2024-03-16,Delivered,Online
+2478,148,4,2025-12-11,Delivered,Online
+2479,57,22,2025-01-03,Shipped,Online
+2480,92,14,2025-08-24,Delivered,Retail Store
+2481,148,12,2025-02-01,Delivered,Online
+2482,149,45,2024-07-10,Delivered,Online
+2483,138,56,2024-04-14,Delivered,Retail Store
+2484,258,1,2025-05-31,Delivered,Retail Store
+2485,149,2,2025-06-18,Delivered,Online
+2486,257,52,2025-11-21,Delivered,Online
+2487,113,16,2024-10-19,Delivered,Phone
+2488,7,13,2025-12-03,Delivered,Retail Store
+2489,281,33,2025-07-15,Returned,Retail Store
+2490,246,2,2024-10-29,Delivered,Phone
+2491,104,1,2025-07-24,Delivered,Retail Store
+2492,286,5,2024-06-21,Delivered,Online
+2493,162,37,2025-09-30,Delivered,Online
+2494,66,56,2024-10-10,Delivered,Phone
+2495,143,56,2024-09-28,Shipped,Retail Store
+2496,21,14,2024-10-01,Cancelled,Online
+2497,194,33,2025-10-13,Delivered,Online
+2498,146,52,2025-10-04,Delivered,Retail Store
+2499,257,40,2025-03-03,Delivered,Online
+2500,94,7,2024-11-09,Delivered,Online
