@@ -13,6 +13,11 @@ answer as a table, a chart and a plain-English explanation.
 - **Bring your data:** upload CSV/Excel files; column types and table relationships are detected for you.
 - **Analytics workflow:** charts, SQL editor, query history, explanations and CSV/Excel export.
 
+## Accuracy
+
+On a 30-question benchmark over the demo data (`python scripts/evaluate.py`), with Qwen2.5-Coder 7B:
+**93% execution accuracy** with self-correction (87% without), median 2.6 s per answer.
+
 ## Tech stack
 
 Streamlit · Python · PostgreSQL · SQLAlchemy · OpenAI-compatible LLMs · sqlglot · Pandas · Plotly · pytest
