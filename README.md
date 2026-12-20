@@ -1,10 +1,10 @@
-# QueryMind: AI-Powered Text-to-SQL Analytics Platform
+# ELVA: AI-Powered Text-to-SQL Analytics Platform
 
 Ask questions about your data in plain English and get a safe SQL query, a table, a chart and an explanation.
-Upload CSV/Excel files, QueryMind loads them into PostgreSQL, detects how the tables relate, and an LLM writes
+Upload CSV/Excel files, ELVA loads them into PostgreSQL, detects how the tables relate, and an LLM writes
 the SQL.
 
-![Dashboard](docs/screenshots/dashboard.png)
+![ELVA](docs/screenshots/home.png)
 
 ## Features
 

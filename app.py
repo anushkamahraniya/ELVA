@@ -1,10 +1,10 @@
-"""AI-Powered Text-to-SQL Analytics Platform - Streamlit entry point."""
+"""ELVA: AI-powered Text-to-SQL analytics platform (Streamlit entry point)."""
 
 import streamlit as st
 
 st.set_page_config(
-    page_title="QueryMind · Text-to-SQL Analytics",
-    page_icon=":material/query_stats:",
+    page_title="ELVA · AI Data Analyst",
+    page_icon="assets/icon.svg",
     layout="wide",
 )
 
@@ -13,9 +13,14 @@ if "chat" not in st.session_state:
 if "settings_overrides" not in st.session_state:
     st.session_state.settings_overrides = {}
 
+st.logo("assets/logo.svg", icon_image="assets/icon.svg", size="large")
+
 pages = {
+    "": [
+        st.Page("app_pages/home.py", title="Home", icon=":material/home:", default=True),
+    ],
     "Analyze": [
-        st.Page("app_pages/ask_ai.py", title="Ask AI", icon=":material/auto_awesome:", default=True),
+        st.Page("app_pages/ask_ai.py", title="Ask AI", icon=":material/auto_awesome:"),
         st.Page("app_pages/sql_editor.py", title="SQL editor", icon=":material/code:"),
         st.Page("app_pages/query_history.py", title="Query history", icon=":material/history:"),
     ],
@@ -33,5 +38,6 @@ pages = {
 page = st.navigation(pages, position="sidebar")
 
 
-st.title(page.title)
+if page.title != "Home":
+    st.title(page.title)
 page.run()
