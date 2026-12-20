@@ -374,8 +374,10 @@ def create_table(
                 table.drop(conn)
             if not exists or if_exists == "replace":
                 table.create(conn)
-            for start in range(0, len(records), INSERT_CHUNK_SIZE):
-                conn.execute(insert(table), records[start : start + INSERT_CHUNK_SIZE])
+            # One multi-row INSERT per chunk: a round trip per chunk, not per row.
+            chunk = max(1, min(INSERT_CHUNK_SIZE, 30000 // max(1, len(table.columns))))
+            for start in range(0, len(records), chunk):
+                conn.execute(insert(table).values(records[start : start + chunk]))
     except SQLAlchemyError as error:
         message, _ = describe_db_error(error)
         raise UploadError(f"PostgreSQL rejected the data: {message}") from error

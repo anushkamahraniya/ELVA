@@ -30,9 +30,11 @@ def create_readonly_role(db: DatabaseService, user: str, password: str) -> str:
     role = quote(user)
     with db.engine.begin() as conn:
         exists = conn.execute(text("SELECT 1 FROM pg_roles WHERE rolname = :r"), {"r": user}).first()
-        verb = "ALTER" if exists else "CREATE"
-        conn.execute(text(f"{verb} ROLE {role} WITH LOGIN PASSWORD {_literal(password)} "
-                          "NOSUPERUSER NOCREATEDB NOCREATEROLE NOINHERIT"))
+        if exists:  # hosted Postgres (Neon, Supabase) only lets superusers touch the SUPERUSER flag
+            conn.execute(text(f"ALTER ROLE {role} WITH LOGIN PASSWORD {_literal(password)}"))
+        else:
+            conn.execute(text(f"CREATE ROLE {role} WITH LOGIN PASSWORD {_literal(password)} "
+                              "NOSUPERUSER NOCREATEDB NOCREATEROLE NOINHERIT"))
         database = conn.execute(text("SELECT current_database()")).scalar()
         owner = conn.execute(text("SELECT current_user")).scalar()
         statements = [
